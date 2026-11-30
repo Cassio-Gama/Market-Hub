@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 176573.34,
-      "change": -0.13,
-      "changeStr": "-0.13%"
+      "price": 178494.8,
+      "change": 1.09,
+      "changeStr": "\u002B1.09%"
     },
     {
       "symbol": "PETR4",
-      "price": 42.14,
-      "change": -2.43,
-      "changeStr": "-2.43%"
+      "price": 41.72,
+      "change": -1,
+      "changeStr": "-1.00%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.19,
-      "change": -2.62,
-      "changeStr": "-2.62%"
+      "price": 57.82,
+      "change": 1.1,
+      "changeStr": "\u002B1.10%"
     },
     {
       "symbol": "ITUB4",
-      "price": 42.73,
-      "change": 0.4,
-      "changeStr": "\u002B0.40%"
+      "price": 43.58,
+      "change": 1.99,
+      "changeStr": "\u002B1.99%"
     },
     {
       "symbol": "BBDC4",
-      "price": 16.07,
-      "change": 1.52,
-      "changeStr": "\u002B1.52%"
+      "price": 16.02,
+      "change": -0.31,
+      "changeStr": "-0.31%"
     },
     {
       "symbol": "BBAS3",
-      "price": 16.9,
-      "change": 2.18,
-      "changeStr": "\u002B2.18%"
+      "price": 16.83,
+      "change": -0.41,
+      "changeStr": "-0.41%"
     },
     {
       "symbol": "MGLU3",
-      "price": 10.59,
-      "change": 9.74,
-      "changeStr": "\u002B9.74%"
+      "price": 12.03,
+      "change": 13.6,
+      "changeStr": "\u002B13.60%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.26,
-      "change": -1.03,
-      "changeStr": "-1.03%"
+      "price": 16.1,
+      "change": -0.98,
+      "changeStr": "-0.98%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.87,
-      "change": -2.9,
-      "changeStr": "-2.90%"
+      "price": 50.26,
+      "change": 0.78,
+      "changeStr": "\u002B0.78%"
     }
   ],
   "news": [
     {
-      "title": "Ela notou que n\u00E3o tinha professoras negras na faculdade e criou neg\u00F3cio para mudar cen\u00E1rio no Direito",
+      "title": "D\u00EDvida p\u00FAblica federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilh\u00F5es no ano",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/11/30/ela-notou-que-nao-tinha-professoras-negras-na-faculdade-e-criou-negocio-para-mudar-cenario-no-direito.ghtml",
-      "date": "Mon, 30 Nov 2026 05:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
+      "date": "Mon, 30 Nov 2026 19:11:26 -0000"
     },
     {
-      "title": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
+      "title": "Brasil tem pior outubro na gera\u00E7\u00E3o de novos empregos durante governo Lula",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
-      "date": "Mon, 30 Nov 2026 03:30:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+      "date": "Mon, 30 Nov 2026 17:43:23 -0000"
     },
     {
-      "title": "Ap\u00F3s prorroga\u00E7\u00E3o, inscri\u00E7\u00F5es para concurso do IBGE com 27 mil vagas terminam nesta segunda",
+      "title": "Ag\u00EAncia de ciberseguran\u00E7a alem\u00E3 investiga se criptografia usada por bancos foi comprometida",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
-      "date": "Mon, 30 Nov 2026 03:00:02 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
+      "date": "Mon, 30 Nov 2026 17:06:53 -0000"
     },
     {
-      "title": "13\u00BA sal\u00E1rio: prazo para receber 1\u00AA parcela ou parcela \u00FAnica termina nesta segunda-feira",
+      "title": "Anthropic cria regra para impedir que sua IA se desenvolva muito r\u00E1pido",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
-      "date": "Mon, 30 Nov 2026 03:00:01 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/anthropic-impoe-espera-de-14-dias-para-evitar-que-ia-acelere-o-proprio-desenvolvimento.ghtml",
+      "date": "Mon, 30 Nov 2026 16:16:54 -0000"
     },
     {
-      "title": "Fachin chama de \u0027inadequada\u0027 possibilidade de indicar a Lula nomes para compor o STF",
+      "title": "D\u00EDvida p\u00FAblica avan\u00E7a e vai a 83,7% do PIB em outubro; o maior valor em cinco anos ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-      "date": "Sun, 29 Nov 2026 18:33:54 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
+      "date": "Mon, 30 Nov 2026 15:47:09 -0000"
     },
     {
-      "title": "Mega-Sena 3092 acumula e pr\u00EAmio vai a R$ 88 milh\u00F5es; confira os n\u00FAmeros sorteados",
+      "title": "China vai controlar exporta\u00E7\u00E3o de rob\u00F4s com pernas e articula\u00E7\u00F5es",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
-      "date": "Sun, 29 Nov 2026 14:50:44 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml",
+      "date": "Mon, 30 Nov 2026 15:11:11 -0000"
     },
     {
-      "title": "Prazo para renegociar d\u00EDvidas com Ibama termina em 30 de novembro",
+      "title": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil \u00E0s v\u00E9speras da lei antidesmatamento",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
-      "date": "Sun, 29 Nov 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
+      "date": "Mon, 30 Nov 2026 14:54:58 -0000"
     },
     {
-      "title": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista",
+      "title": "Apple retoma linha vermelha no Brasil; iPhone fica de fora da cole\u00E7\u00E3o RED",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/viajantes-relaxam-e-contemplam-a-beleza-de-cachoeiras-do-oeste-paulista.ghtml",
-      "date": "Sun, 29 Nov 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/apple-produtos-vermelhos.ghtml",
+      "date": "Mon, 30 Nov 2026 14:30:21 -0000"
     },
     {
-      "title": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
+      "title": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relat\u00F3rio do Ita\u00FA",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
-      "date": "Sun, 29 Nov 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml",
+      "date": "Mon, 30 Nov 2026 14:13:21 -0000"
     },
     {
-      "title": "Mel de aroeira, que pode custa at\u00E9 60% mais, vira shampoo e \u00E9 estudado contra bact\u00E9ria do est\u00F4mago",
+      "title": "Embraer anuncia nova tecnologia para decolagem em aeroportos de pista curta como Santos Dumont, no Rio",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
-      "date": "Sun, 29 Nov 2026 07:01:48 -0000"
+      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/30/embraer-anuncia-nova-tecnologia-para-decolagem-em-aeroportos-de-pista-curta-como-santos-dumont-no-rio.ghtml",
+      "date": "Mon, 30 Nov 2026 13:32:30 -0000"
     }
   ]
 }
