@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 178494.8,
-      "change": 1.09,
-      "changeStr": "\u002B1.09%"
+      "price": 178348.23,
+      "change": 1.01,
+      "changeStr": "\u002B1.01%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.72,
-      "change": -1,
-      "changeStr": "-1.00%"
+      "price": 41.83,
+      "change": -0.74,
+      "changeStr": "-0.74%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.82,
-      "change": 1.1,
-      "changeStr": "\u002B1.10%"
+      "price": 57.6,
+      "change": 0.72,
+      "changeStr": "\u002B0.72%"
     },
     {
       "symbol": "ITUB4",
-      "price": 43.58,
-      "change": 1.99,
-      "changeStr": "\u002B1.99%"
+      "price": 43.82,
+      "change": 2.55,
+      "changeStr": "\u002B2.55%"
     },
     {
       "symbol": "BBDC4",
-      "price": 16.02,
-      "change": -0.31,
-      "changeStr": "-0.31%"
+      "price": 16.05,
+      "change": -0.12,
+      "changeStr": "-0.12%"
     },
     {
       "symbol": "BBAS3",
-      "price": 16.83,
-      "change": -0.41,
-      "changeStr": "-0.41%"
+      "price": 16.68,
+      "change": -1.3,
+      "changeStr": "-1.30%"
     },
     {
       "symbol": "MGLU3",
-      "price": 12.03,
-      "change": 13.6,
-      "changeStr": "\u002B13.60%"
+      "price": 12.16,
+      "change": 14.83,
+      "changeStr": "\u002B14.83%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.1,
-      "change": -0.98,
-      "changeStr": "-0.98%"
+      "price": 16.02,
+      "change": -1.48,
+      "changeStr": "-1.48%"
     },
     {
       "symbol": "WEGE3",
-      "price": 50.26,
-      "change": 0.78,
-      "changeStr": "\u002B0.78%"
+      "price": 50.43,
+      "change": 1.12,
+      "changeStr": "\u002B1.12%"
     }
   ],
   "news": [
     {
-      "title": "D\u00EDvida p\u00FAblica federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilh\u00F5es no ano",
+      "title": "Como proteger suas contas com gerenciadores de senhas e chaves de acesso; V\u00CDDEO",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
-      "date": "Mon, 30 Nov 2026 19:11:26 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/como-proteger-suas-contas-com-gerenciadores-de-senhas-e-chaves-de-acesso-video.ghtml",
+      "date": "Tue, 01 Dec 2026 06:00:00 -0000"
     },
     {
-      "title": "Brasil tem pior outubro na gera\u00E7\u00E3o de novos empregos durante governo Lula",
+      "title": "Vai ficar mais dif\u00EDcil se aposentar em 2027? Veja o que muda e como calcular o benef\u00EDcio",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
-      "date": "Mon, 30 Nov 2026 17:43:23 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
+      "date": "Tue, 01 Dec 2026 05:00:00 -0000"
     },
     {
-      "title": "Ag\u00EAncia de ciberseguran\u00E7a alem\u00E3 investiga se criptografia usada por bancos foi comprometida",
+      "title": "Governo reduz conten\u00E7\u00E3o de despesas em R$ 3,43 bilh\u00F5es e encerra faseamento",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
-      "date": "Mon, 30 Nov 2026 17:06:53 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
+      "date": "Tue, 01 Dec 2026 04:41:41 -0000"
     },
     {
-      "title": "Anthropic cria regra para impedir que sua IA se desenvolva muito r\u00E1pido",
+      "title": "Saque-anivers\u00E1rio FGTS dezembro: veja calend\u00E1rio e quem pode sacar",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/anthropic-impoe-espera-de-14-dias-para-evitar-que-ia-acelere-o-proprio-desenvolvimento.ghtml",
-      "date": "Mon, 30 Nov 2026 16:16:54 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/saque-aniversario-fgts-dezembro-veja-calendario-e-quem-pode-sacar.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "D\u00EDvida p\u00FAblica avan\u00E7a e vai a 83,7% do PIB em outubro; o maior valor em cinco anos ",
+      "title": "Calend\u00E1rio BPC/Loas dezembro 2026: veja datas de pagamento",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
-      "date": "Mon, 30 Nov 2026 15:47:09 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/calendario-bpcloas-dezembro-2026-veja-datas-de-pagamento.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "China vai controlar exporta\u00E7\u00E3o de rob\u00F4s com pernas e articula\u00E7\u00F5es",
+      "title": "Mega-Sena pode pagar R$ 88 milh\u00F5es nesta ter\u00E7a-feira; g1 transmite ao vivo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml",
-      "date": "Mon, 30 Nov 2026 15:11:11 -0000"
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-pode-pagar-r-88-milhoes-nesta-terca-feira-g1-transmite-ao-vivo.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil \u00E0s v\u00E9speras da lei antidesmatamento",
+      "title": "Quinto dia \u00FAtil de dezembro de 2026: veja a data do pagamento",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
-      "date": "Mon, 30 Nov 2026 14:54:58 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/quinto-dia-util-de-dezembro-de-2026.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Apple retoma linha vermelha no Brasil; iPhone fica de fora da cole\u00E7\u00E3o RED",
+      "title": "13\u00BA sal\u00E1rio: n\u00E3o recebeu a 1\u00AA parcela? Veja o que fazer",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/apple-produtos-vermelhos.ghtml",
-      "date": "Mon, 30 Nov 2026 14:30:21 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/13o-salario-o-que-fazer-se-nao-recebeu-1a-parcela.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relat\u00F3rio do Ita\u00FA",
+      "title": "Bolsa Fam\u00EDlia 2026: veja calend\u00E1rio de pagamentos em dezembro",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml",
-      "date": "Mon, 30 Nov 2026 14:13:21 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/bolsa-familia-2026-veja-calendario-de-pagamentos-em-dezembro.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Embraer anuncia nova tecnologia para decolagem em aeroportos de pista curta como Santos Dumont, no Rio",
+      "title": "Pagamento do INSS de dezembro: veja calend\u00E1rio e datas",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/30/embraer-anuncia-nova-tecnologia-para-decolagem-em-aeroportos-de-pista-curta-como-santos-dumont-no-rio.ghtml",
-      "date": "Mon, 30 Nov 2026 13:32:30 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/pagamento-do-inss-de-dezembro-veja-calendario-e-datas.ghtml",
+      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
     }
   ]
 }
