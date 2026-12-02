@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 178348.23,
-      "change": 1.01,
-      "changeStr": "\u002B1.01%"
+      "price": 174631.19,
+      "change": -2.08,
+      "changeStr": "-2.08%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.83,
-      "change": -0.74,
-      "changeStr": "-0.74%"
+      "price": 41.79,
+      "change": -0.1,
+      "changeStr": "-0.10%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.6,
-      "change": 0.72,
-      "changeStr": "\u002B0.72%"
+      "price": 57.09,
+      "change": -0.89,
+      "changeStr": "-0.89%"
     },
     {
       "symbol": "ITUB4",
-      "price": 43.82,
-      "change": 2.55,
-      "changeStr": "\u002B2.55%"
+      "price": 42.34,
+      "change": -3.38,
+      "changeStr": "-3.38%"
     },
     {
       "symbol": "BBDC4",
-      "price": 16.05,
-      "change": -0.12,
-      "changeStr": "-0.12%"
+      "price": 15.42,
+      "change": -3.93,
+      "changeStr": "-3.93%"
     },
     {
       "symbol": "BBAS3",
-      "price": 16.68,
-      "change": -1.3,
-      "changeStr": "-1.30%"
+      "price": 17.15,
+      "change": 2.82,
+      "changeStr": "\u002B2.82%"
     },
     {
       "symbol": "MGLU3",
-      "price": 12.16,
-      "change": 14.83,
-      "changeStr": "\u002B14.83%"
+      "price": 12.04,
+      "change": -0.99,
+      "changeStr": "-0.99%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.02,
-      "change": -1.48,
-      "changeStr": "-1.48%"
+      "price": 15.79,
+      "change": -1.44,
+      "changeStr": "-1.44%"
     },
     {
       "symbol": "WEGE3",
-      "price": 50.43,
-      "change": 1.12,
-      "changeStr": "\u002B1.12%"
+      "price": 49.51,
+      "change": -1.82,
+      "changeStr": "-1.82%"
     }
   ],
   "news": [
     {
-      "title": "Como proteger suas contas com gerenciadores de senhas e chaves de acesso; V\u00CDDEO",
+      "title": "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/como-proteger-suas-contas-com-gerenciadores-de-senhas-e-chaves-de-acesso-video.ghtml",
-      "date": "Tue, 01 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml",
+      "date": "Wed, 02 Dec 2026 07:00:00 -0000"
     },
     {
-      "title": "Vai ficar mais dif\u00EDcil se aposentar em 2027? Veja o que muda e como calcular o benef\u00EDcio",
+      "title": "13\u00BA sal\u00E1rio, PLR e f\u00E9rias coletivas: o que \u00E9 direito do trabalhador no fim do ano?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
-      "date": "Tue, 01 Dec 2026 05:00:00 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/o-que-e-direito-do-trabalhador-no-fim-do-ano.ghtml",
+      "date": "Wed, 02 Dec 2026 06:00:00 -0000"
     },
     {
-      "title": "Governo reduz conten\u00E7\u00E3o de despesas em R$ 3,43 bilh\u00F5es e encerra faseamento",
+      "title": "Calend\u00E1rio de dezembro 2026: veja datas de pagamento do INSS, Bolsa Fam\u00EDlia, p\u00E9-de-meia e mais",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
-      "date": "Tue, 01 Dec 2026 04:41:41 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/02/calendario-de-dezembro-2026.ghtml",
+      "date": "Wed, 02 Dec 2026 03:00:02 -0000"
     },
     {
-      "title": "Saque-anivers\u00E1rio FGTS dezembro: veja calend\u00E1rio e quem pode sacar",
+      "title": "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividir\u00E3o quantia bilion\u00E1ria",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/saque-aniversario-fgts-dezembro-veja-calendario-e-quem-pode-sacar.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml",
+      "date": "Wed, 02 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Calend\u00E1rio BPC/Loas dezembro 2026: veja datas de pagamento",
+      "title": "Mega-Sena 3093 acumula e pr\u00EAmio vai a R$ 96 milh\u00F5es; confira os n\u00FAmeros sorteados",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/calendario-bpcloas-dezembro-2026-veja-datas-de-pagamento.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-concurso-3093-confira-os-numeros-sorteados.ghtml",
+      "date": "Wed, 02 Dec 2026 00:04:18 -0000"
     },
     {
-      "title": "Mega-Sena pode pagar R$ 88 milh\u00F5es nesta ter\u00E7a-feira; g1 transmite ao vivo",
+      "title": "\u0027Um homem que nunca deixou de aprender e de ensinar\u0027: sucessor de Warren Buffett divulga carta de despedida",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-pode-pagar-r-88-milhoes-nesta-terca-feira-g1-transmite-ao-vivo.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/veja-a-carta-do-ceo-da-berkshire-hathaway-sobre-a-morte-de-warren-buffett.ghtml",
+      "date": "Tue, 01 Dec 2026 23:50:37 -0000"
     },
     {
-      "title": "Quinto dia \u00FAtil de dezembro de 2026: veja a data do pagamento",
+      "title": "O que \u00E9 a Berkshire Hathaway, empresa que Buffett transformou em um imp\u00E9rio de US$ 1 trilh\u00E3o",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/quinto-dia-util-de-dezembro-de-2026.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-e-a-berkshire-hathaway.ghtml",
+      "date": "Tue, 01 Dec 2026 23:44:54 -0000"
     },
     {
-      "title": "13\u00BA sal\u00E1rio: n\u00E3o recebeu a 1\u00AA parcela? Veja o que fazer",
+      "title": "Quem era Warren Buffett, o megainvestidor que transformou uma f\u00E1brica t\u00EAxtil em um imp\u00E9rio de US$ 1 trilh\u00E3o",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/13o-salario-o-que-fazer-se-nao-recebeu-1a-parcela.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett.ghtml",
+      "date": "Tue, 01 Dec 2026 23:16:45 -0000"
     },
     {
-      "title": "Bolsa Fam\u00EDlia 2026: veja calend\u00E1rio de pagamentos em dezembro",
+      "title": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/bolsa-familia-2026-veja-calendario-de-pagamentos-em-dezembro.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett-morre-aos-96-anos.ghtml",
+      "date": "Tue, 01 Dec 2026 23:13:37 -0000"
     },
     {
-      "title": "Pagamento do INSS de dezembro: veja calend\u00E1rio e datas",
+      "title": "Os recados de Trabuco em seu 1\u00BA discurso p\u00FAblico como futuro ministro da Fazenda",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/pagamento-do-inss-de-dezembro-veja-calendario-e-datas.ghtml",
-      "date": "Tue, 01 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/01/os-recados-de-trabuco-em-seu-1o-discurso-publico-como-futuro-ministro-da-fazenda.ghtml",
+      "date": "Tue, 01 Dec 2026 19:15:29 -0000"
     }
   ]
 }
