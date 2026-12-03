@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 174631.19,
-      "change": -2.08,
-      "changeStr": "-2.08%"
+      "price": 172625.31,
+      "change": -1.15,
+      "changeStr": "-1.15%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.79,
-      "change": -0.1,
-      "changeStr": "-0.10%"
+      "price": 41.81,
+      "change": 0.05,
+      "changeStr": "\u002B0.05%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.09,
-      "change": -0.89,
-      "changeStr": "-0.89%"
+      "price": 57.25,
+      "change": 0.28,
+      "changeStr": "\u002B0.28%"
     },
     {
       "symbol": "ITUB4",
-      "price": 42.34,
-      "change": -3.38,
-      "changeStr": "-3.38%"
+      "price": 41.34,
+      "change": -2.36,
+      "changeStr": "-2.36%"
     },
     {
       "symbol": "BBDC4",
-      "price": 15.42,
-      "change": -3.93,
-      "changeStr": "-3.93%"
+      "price": 14.92,
+      "change": -3.24,
+      "changeStr": "-3.24%"
     },
     {
       "symbol": "BBAS3",
-      "price": 17.15,
-      "change": 2.82,
-      "changeStr": "\u002B2.82%"
+      "price": 16.32,
+      "change": -4.84,
+      "changeStr": "-4.84%"
     },
     {
       "symbol": "MGLU3",
-      "price": 12.04,
-      "change": -0.99,
-      "changeStr": "-0.99%"
+      "price": 10.7,
+      "change": -11.13,
+      "changeStr": "-11.13%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.79,
-      "change": -1.44,
-      "changeStr": "-1.44%"
+      "price": 15.9,
+      "change": 0.7,
+      "changeStr": "\u002B0.70%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.51,
-      "change": -1.82,
-      "changeStr": "-1.82%"
+      "price": 48.63,
+      "change": -1.78,
+      "changeStr": "-1.78%"
     }
   ],
   "news": [
     {
-      "title": "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
+      "title": "Estudo identifica alta at\u00EDpica nas transa\u00E7\u00F5es via Pix em 66 cidades da Amaz\u00F4nia Legal",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/02/fortuna-de-warren-buffett-investidor-estava-entre-as-10-pessoas-mais-ricas-do-mundo.ghtml",
-      "date": "Wed, 02 Dec 2026 07:00:00 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/03/estudo-identifica-alta-atipica-nas-transacoes-via-pix-em-66-cidades-da-amazonia-legal.ghtml",
+      "date": "Thu, 03 Dec 2026 11:00:08 -0000"
     },
     {
-      "title": "13\u00BA sal\u00E1rio, PLR e f\u00E9rias coletivas: o que \u00E9 direito do trabalhador no fim do ano?",
+      "title": "\u0027N\u00E3o ignorem isso\u0027: em declara\u00E7\u00E3o conjunta, gigantes da tecnologia defendem criptografia mais avan\u00E7ada diante dos avan\u00E7os da IA",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/o-que-e-direito-do-trabalhador-no-fim-do-ano.ghtml",
-      "date": "Wed, 02 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/openai-google-seguranca-digital.ghtml",
+      "date": "Thu, 03 Dec 2026 10:49:03 -0000"
     },
     {
-      "title": "Calend\u00E1rio de dezembro 2026: veja datas de pagamento do INSS, Bolsa Fam\u00EDlia, p\u00E9-de-meia e mais",
+      "title": "\u00C9 #FAKE que Banco do Brasil tomou calote de CPF fantasma dono de 112 fazendas inexistentes; caso envolveu Banco da Amaz\u00F4nia",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/02/calendario-de-dezembro-2026.ghtml",
-      "date": "Wed, 02 Dec 2026 03:00:02 -0000"
+      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/03/e-fake-que-banco-do-brasil-tomou-calote-de-cpf-fantasma-dono-de-112-fazendas-inexistentes-caso-envolveu-banco-da-amazonia.ghtml",
+      "date": "Thu, 03 Dec 2026 08:00:03 -0000"
     },
     {
-      "title": "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividir\u00E3o quantia bilion\u00E1ria",
+      "title": "Efeito Trabuco? Por que economistas est\u00E3o mais otimistas com a economia apesar da queda do PIB",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml",
-      "date": "Wed, 02 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/03/efeito-trabuco-por-que-economistas-estao-mais-otimistas-com-a-economia-apesar-da-queda-do-pib.ghtml",
+      "date": "Thu, 03 Dec 2026 08:00:00 -0000"
     },
     {
-      "title": "Mega-Sena 3093 acumula e pr\u00EAmio vai a R$ 96 milh\u00F5es; confira os n\u00FAmeros sorteados",
+      "title": "Privacy passa a ter v\u00EDdeos gratuitos para \u0027bloquear\u0027 a vantagem do X na divulga\u00E7\u00E3o de conte\u00FAdo 18\u002B ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-concurso-3093-confira-os-numeros-sorteados.ghtml",
-      "date": "Wed, 02 Dec 2026 00:04:18 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/privacy-passa-a-ter-videos-gratuitos-para-bloquear-a-vantagem-do-x-na-divulgacao-de-conteudo-18.ghtml",
+      "date": "Thu, 03 Dec 2026 07:00:01 -0000"
     },
     {
-      "title": "\u0027Um homem que nunca deixou de aprender e de ensinar\u0027: sucessor de Warren Buffett divulga carta de despedida",
+      "title": "Buffett comparava a IA a armas nucleares: como o megainvestidor via o futuro da tecnologia?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/veja-a-carta-do-ceo-da-berkshire-hathaway-sobre-a-morte-de-warren-buffett.ghtml",
-      "date": "Tue, 01 Dec 2026 23:50:37 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/buffett-inteligencia-artificial.ghtml",
+      "date": "Thu, 03 Dec 2026 07:00:01 -0000"
     },
     {
-      "title": "O que \u00E9 a Berkshire Hathaway, empresa que Buffett transformou em um imp\u00E9rio de US$ 1 trilh\u00E3o",
+      "title": "V\u00CDDEO: pneu descalibrado faz carro gastar mais combust\u00EDvel e acelera desgaste; saiba como evitar",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-e-a-berkshire-hathaway.ghtml",
-      "date": "Tue, 01 Dec 2026 23:44:54 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/03/video-pneu-descalibrado-faz-carro-gastar-mais-combustivel-e-acelera-desgaste-saiba-como-evitar.ghtml",
+      "date": "Thu, 03 Dec 2026 06:00:01 -0000"
     },
     {
-      "title": "Quem era Warren Buffett, o megainvestidor que transformou uma f\u00E1brica t\u00EAxtil em um imp\u00E9rio de US$ 1 trilh\u00E3o",
+      "title": "CNPJ t\u00E9cnico: quais profissionais ter\u00E3o de fazer novo cadastro da Receita e o que muda",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett.ghtml",
-      "date": "Tue, 01 Dec 2026 23:16:45 -0000"
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/03/cnpj-tecnico.ghtml",
+      "date": "Thu, 03 Dec 2026 06:00:00 -0000"
     },
     {
-      "title": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos",
+      "title": "Como evitar liga\u00E7\u00F5es de spam e chamadas suspeitas no celular; V\u00CDDEO",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett-morre-aos-96-anos.ghtml",
-      "date": "Tue, 01 Dec 2026 23:13:37 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/como-evitar-ligacoes-de-spam-e-chamadas-suspeitas-no-celular-video.ghtml",
+      "date": "Thu, 03 Dec 2026 06:00:00 -0000"
     },
     {
-      "title": "Os recados de Trabuco em seu 1\u00BA discurso p\u00FAblico como futuro ministro da Fazenda",
+      "title": "Hackers podem tomar o controle do seu carro com um ataque cibern\u00E9tico?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/01/os-recados-de-trabuco-em-seu-1o-discurso-publico-como-futuro-ministro-da-fazenda.ghtml",
-      "date": "Tue, 01 Dec 2026 19:15:29 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/hackers-ataque-cibernetico-carro.ghtml",
+      "date": "Thu, 03 Dec 2026 05:00:00 -0000"
     }
   ]
 }
