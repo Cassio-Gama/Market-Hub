@@ -2,68 +2,110 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 171413.02,
-      "change": 0.42,
-      "changeStr": "\u002B0.42%"
+      "price": 170284.48,
+      "change": -0.25,
+      "changeStr": "-0.25%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.4,
-      "change": 0.02,
-      "changeStr": "\u002B0.02%"
+      "price": 41.78,
+      "change": 0.94,
+      "changeStr": "\u002B0.94%"
     },
     {
       "symbol": "VALE3",
-      "price": 58.24,
-      "change": 0.85,
-      "changeStr": "\u002B0.85%"
+      "price": 58.4,
+      "change": 1.13,
+      "changeStr": "\u002B1.13%"
     },
     {
       "symbol": "ITUB4",
-      "price": 40.94,
-      "change": 0.71,
-      "changeStr": "\u002B0.71%"
+      "price": 40.81,
+      "change": 0.39,
+      "changeStr": "\u002B0.39%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.49,
-      "change": -0.41,
-      "changeStr": "-0.41%"
+      "price": 14.34,
+      "change": -1.44,
+      "changeStr": "-1.44%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.48,
-      "change": -0.96,
-      "changeStr": "-0.96%"
+      "price": 15.33,
+      "change": -1.92,
+      "changeStr": "-1.92%"
     },
     {
       "symbol": "MGLU3",
-      "price": 9.83,
-      "change": -0.91,
-      "changeStr": "-0.91%"
+      "price": 9.92,
+      "change": 0,
+      "changeStr": "\u002B0.00%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.14,
-      "change": 1.06,
-      "changeStr": "\u002B1.06%"
+      "price": 16.24,
+      "change": 1.69,
+      "changeStr": "\u002B1.69%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.53,
-      "change": 1.18,
-      "changeStr": "\u002B1.18%"
+      "price": 49.59,
+      "change": 1.31,
+      "changeStr": "\u002B1.31%"
     }
   ],
   "news": [
     {
-      "title": "C\u00FApula do Mercosul re\u00FAne l\u00EDderes em meio a desgaste entre Lula e Milei e impasse comercial",
+      "title": "Comunicado conjunto do Mercosul n\u00E3o inclui diverg\u00EAncia entre Lula e Milei sobre negocia\u00E7\u00F5es fora do bloco",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-      "date": "Fri, 04 Dec 2026 16:12:34 -0000"
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+      "date": "Fri, 04 Dec 2026 22:18:27 -0000"
     },
     {
-      "title": "O trisal de Warren Buffett: bilion\u00E1rio dividiu a vida com duas mulheres por d\u00E9cadas; entenda",
+      "title": "IA da Meta pode dedurar quem n\u00E3o te segue de volta no Instagram; veja como fazer",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
+      "date": "Fri, 04 Dec 2026 20:03:13 -0000"
+    },
+    {
+      "title": "Ap\u00F3s fala de Lula, Milei assume presid\u00EAncia do Mercosul defendendo negociar acordos fora do bloco",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
+      "date": "Fri, 04 Dec 2026 19:11:53 -0000"
+    },
+    {
+      "title": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
+      "date": "Fri, 04 Dec 2026 18:57:38 -0000"
+    },
+    {
+      "title": "Balan\u00E7a comercial tem super\u00E1vit de US$ 7,7 bilh\u00F5es em novembro, alta de 33%",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+      "date": "Fri, 04 Dec 2026 18:26:09 -0000"
+    },
+    {
+      "title": "Christine Lagarde \u00E9 eleita presidente do F\u00F3rum Econ\u00F4mico Mundial ap\u00F3s sa\u00EDda de Klaus Schwab",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/presidente-forum-economico-mundial.ghtml",
+      "date": "Fri, 04 Dec 2026 17:37:36 -0000"
+    },
+    {
+      "title": "C\u00FApula do Mercosul \u00E9 marcada por discurso duro de Lula e \u0027foto de fam\u00EDlia\u0027 sem intera\u00E7\u00E3o",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+      "date": "Fri, 04 Dec 2026 17:33:26 -0000"
+    },
+    {
+      "title": "TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+      "date": "Fri, 04 Dec 2026 17:17:05 -0000"
+    },
+    {
+      "title": "Warren Buffett manteve o casamento enquanto vivia com outra mulher por quase 30 anos; entenda",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/04/buffett-trisal.ghtml",
       "date": "Fri, 04 Dec 2026 15:57:24 -0000"
@@ -73,48 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml",
       "date": "Fri, 04 Dec 2026 14:51:30 -0000"
-    },
-    {
-      "title": "FGC se reuniu com BC antes de comunicar afastamento de presidente",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/04/fgc-decidiu-afastar-presidente-apos-reuniao-do-orgao-com-a-cupula-do-banco-central.ghtml",
-      "date": "Fri, 04 Dec 2026 13:59:56 -0000"
-    },
-    {
-      "title": "FGC afasta presidente ap\u00F3s divulga\u00E7\u00E3o de conversas com Daniel Vorcaro",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml",
-      "date": "Fri, 04 Dec 2026 13:11:13 -0000"
-    },
-    {
-      "title": "Pobreza cai ao menor n\u00EDvel desde 2012, mas ainda atinge 13 milh\u00F5es de trabalhadores",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml",
-      "date": "Fri, 04 Dec 2026 13:00:01 -0000"
-    },
-    {
-      "title": "Propor\u00E7\u00E3o de jovens que n\u00E3o estudam nem trabalham \u00E9 at\u00E9 7,7 vezes maior entre os mais pobres",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/proporcao-de-jovens-que-nao-estudam-nem-trabalham-e-ate-77-vezes-maior-entre-os-mais-pobres.ghtml",
-      "date": "Fri, 04 Dec 2026 13:00:01 -0000"
-    },
-    {
-      "title": "Quase 4 em cada 10 brasileiros com diploma trabalhavam em fun\u00E7\u00F5es que n\u00E3o exigiam gradua\u00E7\u00E3o",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/quase-4-em-cada-10-brasileiros-com-diploma-trabalhavam-em-funcoes-que-nao-exigiam-graduacao.ghtml",
-      "date": "Fri, 04 Dec 2026 13:00:01 -0000"
-    },
-    {
-      "title": "Quase metade dos brasileiros de 60 a 69 anos n\u00E3o recebe aposentadoria ou pens\u00E3o",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/quase-metade-dos-brasileiros-de-60-a-69-anos-nao-recebe-aposentadoria-ou-pensao.ghtml",
-      "date": "Fri, 04 Dec 2026 13:00:00 -0000"
-    },
-    {
-      "title": "Supermercado australiano diz que dados de at\u00E9 14 milh\u00F5es de clientes podem ter sido expostos em ataque hacker",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml",
-      "date": "Fri, 04 Dec 2026 12:17:06 -0000"
     }
   ]
 }
