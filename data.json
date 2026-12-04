@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 170703.08,
-      "change": -1.11,
-      "changeStr": "-1.11%"
+      "price": 171413.02,
+      "change": 0.42,
+      "changeStr": "\u002B0.42%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.39,
-      "change": -1,
-      "changeStr": "-1.00%"
+      "price": 41.4,
+      "change": 0.02,
+      "changeStr": "\u002B0.02%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.75,
-      "change": 0.87,
-      "changeStr": "\u002B0.87%"
+      "price": 58.24,
+      "change": 0.85,
+      "changeStr": "\u002B0.85%"
     },
     {
       "symbol": "ITUB4",
-      "price": 40.65,
-      "change": -1.67,
-      "changeStr": "-1.67%"
+      "price": 40.94,
+      "change": 0.71,
+      "changeStr": "\u002B0.71%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.55,
-      "change": -2.48,
-      "changeStr": "-2.48%"
+      "price": 14.49,
+      "change": -0.41,
+      "changeStr": "-0.41%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.63,
-      "change": -4.23,
-      "changeStr": "-4.23%"
+      "price": 15.48,
+      "change": -0.96,
+      "changeStr": "-0.96%"
     },
     {
       "symbol": "MGLU3",
-      "price": 9.92,
-      "change": -7.29,
-      "changeStr": "-7.29%"
+      "price": 9.83,
+      "change": -0.91,
+      "changeStr": "-0.91%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.97,
-      "change": 0.44,
-      "changeStr": "\u002B0.44%"
+      "price": 16.14,
+      "change": 1.06,
+      "changeStr": "\u002B1.06%"
     },
     {
       "symbol": "WEGE3",
-      "price": 48.95,
-      "change": 0.66,
-      "changeStr": "\u002B0.66%"
+      "price": 49.53,
+      "change": 1.18,
+      "changeStr": "\u002B1.18%"
     }
   ],
   "news": [
     {
-      "title": "C\u00E2mara avan\u00E7a com projeto que prev\u00EA at\u00E9 3 anos de pris\u00E3o para quem organiza ou divulga rachas",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/04/camara-avanca-com-projeto-que-preve-ate-3-anos-de-prisao-para-quem-organiza-ou-divulga-rachas.ghtml",
-      "date": "Fri, 04 Dec 2026 07:00:02 -0000"
-    },
-    {
-      "title": "De conflitos de interesse \u00E0 resist\u00EAncia da China: o que pode barrar a fus\u00E3o entre Tesla e SpaceX",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/inovacao/noticia/2026/12/04/de-conflitos-de-interesse-a-resistencia-da-china-o-que-pode-barrar-a-fusao-entre-tesla-e-spacex.ghtml",
-      "date": "Fri, 04 Dec 2026 06:00:00 -0000"
-    },
-    {
-      "title": " O esc\u00E2ndalo da Nvidia e a guerra tecnol\u00F3gica entre Estados Unidos e China - O Assunto #1859",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
-      "date": "Fri, 04 Dec 2026 03:30:00 -0000"
-    },
-    {
       "title": "C\u00FApula do Mercosul re\u00FAne l\u00EDderes em meio a desgaste entre Lula e Milei e impasse comercial",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-      "date": "Fri, 04 Dec 2026 03:04:17 -0000"
+      "date": "Fri, 04 Dec 2026 16:12:34 -0000"
     },
     {
-      "title": "Filho de Warren Buffet defende doa\u00E7\u00E3o de 99,5% da heran\u00E7a para caridade: \u0027De quanto dinheiro uma pessoa precisa?",
+      "title": "O trisal de Warren Buffett: bilion\u00E1rio dividiu a vida com duas mulheres por d\u00E9cadas; entenda",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/filho-de-warren-buffet-defende-doacao-de-995percent-da-heranca-para-caridade-de-quanto-dinheiro-uma-pessoa-precisa.ghtml",
-      "date": "Fri, 04 Dec 2026 03:00:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/buffett-trisal.ghtml",
+      "date": "Fri, 04 Dec 2026 15:57:24 -0000"
     },
     {
-      "title": "Brasil passa de 47 para 61 bilion\u00E1rios em um ano, e patrim\u00F4nio do grupo supera R$ 1 trilh\u00E3o",
+      "title": "Supermercados v\u00E3o fechar at\u00E9 2h mais cedo no ES com fim da escala 6x1; veja hor\u00E1rios e quando come\u00E7a",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/04/brasil-passa-de-47-para-61-bilionarios-em-um-ano-e-patrimonio-do-grupo-supera-r-1-trilhao.ghtml",
-      "date": "Fri, 04 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml",
+      "date": "Fri, 04 Dec 2026 14:51:30 -0000"
     },
     {
-      "title": "Justi\u00E7a autoriza Discord a retomar lives para maiores de 18 anos",
+      "title": "FGC se reuniu com BC antes de comunicar afastamento de presidente",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
-      "date": "Fri, 04 Dec 2026 00:22:06 -0000"
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/04/fgc-decidiu-afastar-presidente-apos-reuniao-do-orgao-com-a-cupula-do-banco-central.ghtml",
+      "date": "Fri, 04 Dec 2026 13:59:56 -0000"
     },
     {
-      "title": "Mega-Sena 3094 acumula e pr\u00EAmio vai a R$ 130 milh\u00F5es; confira os n\u00FAmeros sorteados",
+      "title": "FGC afasta presidente ap\u00F3s divulga\u00E7\u00E3o de conversas com Daniel Vorcaro",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/03/mega-sena-concurso-3094-confira-os-numeros-sorteados.ghtml",
-      "date": "Fri, 04 Dec 2026 00:05:06 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml",
+      "date": "Fri, 04 Dec 2026 13:11:13 -0000"
     },
     {
-      "title": "Entenda as medidas em discuss\u00E3o na segunda etapa do pacote fiscal do governo federal",
+      "title": "Pobreza cai ao menor n\u00EDvel desde 2012, mas ainda atinge 13 milh\u00F5es de trabalhadores",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
-      "date": "Thu, 03 Dec 2026 20:15:05 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml",
+      "date": "Fri, 04 Dec 2026 13:00:01 -0000"
     },
     {
-      "title": "Amazon contrata 120 lan\u00E7amentos de foguetes para ampliar rede de internet via sat\u00E9lite",
+      "title": "Propor\u00E7\u00E3o de jovens que n\u00E3o estudam nem trabalham \u00E9 at\u00E9 7,7 vezes maior entre os mais pobres",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/amazon-encomenda-120-lancamentos-a-blue-origin-para-acelerar-projeto-de-internet-via-satelite.ghtml",
-      "date": "Thu, 03 Dec 2026 18:47:53 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/proporcao-de-jovens-que-nao-estudam-nem-trabalham-e-ate-77-vezes-maior-entre-os-mais-pobres.ghtml",
+      "date": "Fri, 04 Dec 2026 13:00:01 -0000"
+    },
+    {
+      "title": "Quase 4 em cada 10 brasileiros com diploma trabalhavam em fun\u00E7\u00F5es que n\u00E3o exigiam gradua\u00E7\u00E3o",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/quase-4-em-cada-10-brasileiros-com-diploma-trabalhavam-em-funcoes-que-nao-exigiam-graduacao.ghtml",
+      "date": "Fri, 04 Dec 2026 13:00:01 -0000"
+    },
+    {
+      "title": "Quase metade dos brasileiros de 60 a 69 anos n\u00E3o recebe aposentadoria ou pens\u00E3o",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/quase-metade-dos-brasileiros-de-60-a-69-anos-nao-recebe-aposentadoria-ou-pensao.ghtml",
+      "date": "Fri, 04 Dec 2026 13:00:00 -0000"
+    },
+    {
+      "title": "Supermercado australiano diz que dados de at\u00E9 14 milh\u00F5es de clientes podem ter sido expostos em ataque hacker",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml",
+      "date": "Fri, 04 Dec 2026 12:17:06 -0000"
     }
   ]
 }
