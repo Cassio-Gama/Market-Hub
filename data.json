@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 172625.31,
-      "change": -1.15,
-      "changeStr": "-1.15%"
+      "price": 170703.08,
+      "change": -1.11,
+      "changeStr": "-1.11%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.81,
-      "change": 0.05,
-      "changeStr": "\u002B0.05%"
+      "price": 41.39,
+      "change": -1,
+      "changeStr": "-1.00%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.25,
-      "change": 0.28,
-      "changeStr": "\u002B0.28%"
+      "price": 57.75,
+      "change": 0.87,
+      "changeStr": "\u002B0.87%"
     },
     {
       "symbol": "ITUB4",
-      "price": 41.34,
-      "change": -2.36,
-      "changeStr": "-2.36%"
+      "price": 40.65,
+      "change": -1.67,
+      "changeStr": "-1.67%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.92,
-      "change": -3.24,
-      "changeStr": "-3.24%"
+      "price": 14.55,
+      "change": -2.48,
+      "changeStr": "-2.48%"
     },
     {
       "symbol": "BBAS3",
-      "price": 16.32,
-      "change": -4.84,
-      "changeStr": "-4.84%"
+      "price": 15.63,
+      "change": -4.23,
+      "changeStr": "-4.23%"
     },
     {
       "symbol": "MGLU3",
-      "price": 10.7,
-      "change": -11.13,
-      "changeStr": "-11.13%"
+      "price": 9.92,
+      "change": -7.29,
+      "changeStr": "-7.29%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.9,
-      "change": 0.7,
-      "changeStr": "\u002B0.70%"
+      "price": 15.97,
+      "change": 0.44,
+      "changeStr": "\u002B0.44%"
     },
     {
       "symbol": "WEGE3",
-      "price": 48.63,
-      "change": -1.78,
-      "changeStr": "-1.78%"
+      "price": 48.95,
+      "change": 0.66,
+      "changeStr": "\u002B0.66%"
     }
   ],
   "news": [
     {
-      "title": "Estudo identifica alta at\u00EDpica nas transa\u00E7\u00F5es via Pix em 66 cidades da Amaz\u00F4nia Legal",
+      "title": "C\u00E2mara avan\u00E7a com projeto que prev\u00EA at\u00E9 3 anos de pris\u00E3o para quem organiza ou divulga rachas",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/03/estudo-identifica-alta-atipica-nas-transacoes-via-pix-em-66-cidades-da-amazonia-legal.ghtml",
-      "date": "Thu, 03 Dec 2026 11:00:08 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/04/camara-avanca-com-projeto-que-preve-ate-3-anos-de-prisao-para-quem-organiza-ou-divulga-rachas.ghtml",
+      "date": "Fri, 04 Dec 2026 07:00:02 -0000"
     },
     {
-      "title": "\u0027N\u00E3o ignorem isso\u0027: em declara\u00E7\u00E3o conjunta, gigantes da tecnologia defendem criptografia mais avan\u00E7ada diante dos avan\u00E7os da IA",
+      "title": "De conflitos de interesse \u00E0 resist\u00EAncia da China: o que pode barrar a fus\u00E3o entre Tesla e SpaceX",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/openai-google-seguranca-digital.ghtml",
-      "date": "Thu, 03 Dec 2026 10:49:03 -0000"
+      "url": "https://g1.globo.com/inovacao/noticia/2026/12/04/de-conflitos-de-interesse-a-resistencia-da-china-o-que-pode-barrar-a-fusao-entre-tesla-e-spacex.ghtml",
+      "date": "Fri, 04 Dec 2026 06:00:00 -0000"
     },
     {
-      "title": "\u00C9 #FAKE que Banco do Brasil tomou calote de CPF fantasma dono de 112 fazendas inexistentes; caso envolveu Banco da Amaz\u00F4nia",
+      "title": " O esc\u00E2ndalo da Nvidia e a guerra tecnol\u00F3gica entre Estados Unidos e China - O Assunto #1859",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/03/e-fake-que-banco-do-brasil-tomou-calote-de-cpf-fantasma-dono-de-112-fazendas-inexistentes-caso-envolveu-banco-da-amazonia.ghtml",
-      "date": "Thu, 03 Dec 2026 08:00:03 -0000"
+      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
+      "date": "Fri, 04 Dec 2026 03:30:00 -0000"
     },
     {
-      "title": "Efeito Trabuco? Por que economistas est\u00E3o mais otimistas com a economia apesar da queda do PIB",
+      "title": "C\u00FApula do Mercosul re\u00FAne l\u00EDderes em meio a desgaste entre Lula e Milei e impasse comercial",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/03/efeito-trabuco-por-que-economistas-estao-mais-otimistas-com-a-economia-apesar-da-queda-do-pib.ghtml",
-      "date": "Thu, 03 Dec 2026 08:00:00 -0000"
+      "url": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+      "date": "Fri, 04 Dec 2026 03:04:17 -0000"
     },
     {
-      "title": "Privacy passa a ter v\u00EDdeos gratuitos para \u0027bloquear\u0027 a vantagem do X na divulga\u00E7\u00E3o de conte\u00FAdo 18\u002B ",
+      "title": "Filho de Warren Buffet defende doa\u00E7\u00E3o de 99,5% da heran\u00E7a para caridade: \u0027De quanto dinheiro uma pessoa precisa?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/privacy-passa-a-ter-videos-gratuitos-para-bloquear-a-vantagem-do-x-na-divulgacao-de-conteudo-18.ghtml",
-      "date": "Thu, 03 Dec 2026 07:00:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/filho-de-warren-buffet-defende-doacao-de-995percent-da-heranca-para-caridade-de-quanto-dinheiro-uma-pessoa-precisa.ghtml",
+      "date": "Fri, 04 Dec 2026 03:00:01 -0000"
     },
     {
-      "title": "Buffett comparava a IA a armas nucleares: como o megainvestidor via o futuro da tecnologia?",
+      "title": "Brasil passa de 47 para 61 bilion\u00E1rios em um ano, e patrim\u00F4nio do grupo supera R$ 1 trilh\u00E3o",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/buffett-inteligencia-artificial.ghtml",
-      "date": "Thu, 03 Dec 2026 07:00:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/04/brasil-passa-de-47-para-61-bilionarios-em-um-ano-e-patrimonio-do-grupo-supera-r-1-trilhao.ghtml",
+      "date": "Fri, 04 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "V\u00CDDEO: pneu descalibrado faz carro gastar mais combust\u00EDvel e acelera desgaste; saiba como evitar",
+      "title": "Justi\u00E7a autoriza Discord a retomar lives para maiores de 18 anos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/03/video-pneu-descalibrado-faz-carro-gastar-mais-combustivel-e-acelera-desgaste-saiba-como-evitar.ghtml",
-      "date": "Thu, 03 Dec 2026 06:00:01 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
+      "date": "Fri, 04 Dec 2026 00:22:06 -0000"
     },
     {
-      "title": "CNPJ t\u00E9cnico: quais profissionais ter\u00E3o de fazer novo cadastro da Receita e o que muda",
+      "title": "Mega-Sena 3094 acumula e pr\u00EAmio vai a R$ 130 milh\u00F5es; confira os n\u00FAmeros sorteados",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/03/cnpj-tecnico.ghtml",
-      "date": "Thu, 03 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/03/mega-sena-concurso-3094-confira-os-numeros-sorteados.ghtml",
+      "date": "Fri, 04 Dec 2026 00:05:06 -0000"
     },
     {
-      "title": "Como evitar liga\u00E7\u00F5es de spam e chamadas suspeitas no celular; V\u00CDDEO",
+      "title": "Entenda as medidas em discuss\u00E3o na segunda etapa do pacote fiscal do governo federal",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/como-evitar-ligacoes-de-spam-e-chamadas-suspeitas-no-celular-video.ghtml",
-      "date": "Thu, 03 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
+      "date": "Thu, 03 Dec 2026 20:15:05 -0000"
     },
     {
-      "title": "Hackers podem tomar o controle do seu carro com um ataque cibern\u00E9tico?",
+      "title": "Amazon contrata 120 lan\u00E7amentos de foguetes para ampliar rede de internet via sat\u00E9lite",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/hackers-ataque-cibernetico-carro.ghtml",
-      "date": "Thu, 03 Dec 2026 05:00:00 -0000"
+      "url": "https://g1.globo.com/inovacao/noticia/2026/12/03/amazon-encomenda-120-lancamentos-a-blue-origin-para-acelerar-projeto-de-internet-via-satelite.ghtml",
+      "date": "Thu, 03 Dec 2026 18:47:53 -0000"
     }
   ]
 }
