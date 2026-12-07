@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 170284.48,
-      "change": -0.25,
-      "changeStr": "-0.25%"
+      "price": 168866.78,
+      "change": -0.83,
+      "changeStr": "-0.83%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.78,
-      "change": 0.94,
-      "changeStr": "\u002B0.94%"
+      "price": 42.18,
+      "change": 0.96,
+      "changeStr": "\u002B0.96%"
     },
     {
       "symbol": "VALE3",
-      "price": 58.4,
-      "change": 1.13,
-      "changeStr": "\u002B1.13%"
+      "price": 58.31,
+      "change": -0.15,
+      "changeStr": "-0.15%"
     },
     {
       "symbol": "ITUB4",
-      "price": 40.81,
-      "change": 0.39,
-      "changeStr": "\u002B0.39%"
+      "price": 39.79,
+      "change": -2.5,
+      "changeStr": "-2.50%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.34,
-      "change": -1.44,
-      "changeStr": "-1.44%"
+      "price": 14.05,
+      "change": -2.02,
+      "changeStr": "-2.02%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.33,
-      "change": -1.92,
-      "changeStr": "-1.92%"
+      "price": 15.04,
+      "change": -1.89,
+      "changeStr": "-1.89%"
     },
     {
       "symbol": "MGLU3",
-      "price": 9.92,
-      "change": 0,
-      "changeStr": "\u002B0.00%"
+      "price": 8.67,
+      "change": -12.6,
+      "changeStr": "-12.60%"
     },
     {
       "symbol": "ABEV3",
       "price": 16.24,
-      "change": 1.69,
-      "changeStr": "\u002B1.69%"
+      "change": 0,
+      "changeStr": "\u002B0.00%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.59,
-      "change": 1.31,
-      "changeStr": "\u002B1.31%"
+      "price": 49.1,
+      "change": -0.99,
+      "changeStr": "-0.99%"
     }
   ],
   "news": [
     {
-      "title": "Meta Muse e ChatGPT Dot: como funcionam as IAs que trabalham por voc\u00EA",
+      "title": "Seria \u0027importante\u0027 aproveitar a disposi\u00E7\u00E3o do Congresso para avan\u00E7ar nas indica\u00E7\u00F5es ao BC, diz Durigan",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/meta-muse-e-chatgpt-dot-como-funcionam-as-ias-que-trabalham-por-voce.ghtml",
-      "date": "Mon, 07 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
+      "date": "Mon, 07 Dec 2026 21:06:00 -0000"
     },
     {
-      "title": "Dia 8 de dezembro \u00E9 feriado? Veja quais capitais ter\u00E3o folga na ter\u00E7a-feira",
+      "title": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/dia-8-de-dezembro-e-feriado-veja-quais-capitais-terao-folga.ghtml",
-      "date": "Mon, 07 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+      "date": "Mon, 07 Dec 2026 20:44:42 -0000"
     },
     {
-      "title": "Mega-Sena 3095: aposta simples do Cear\u00E1 leva quase R$ 130 milh\u00F5es; confira os n\u00FAmeros sorteados",
+      "title": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos p\u00FAblicos em R$ 100 bilh\u00F5es",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml",
-      "date": "Sun, 06 Dec 2026 14:02:44 -0000"
+      "url": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+      "date": "Mon, 07 Dec 2026 20:27:34 -0000"
     },
     {
-      "title": "Bonsai: aposentado de S\u00E3o Jos\u00E9 do Rio Preto cultiva 150 \u00E1rvores em miniatura",
+      "title": "Governo prop\u00F5e programa permanente para combater fraudes previdenci\u00E1rias e diz que vai manter b\u00F4nus para servidores",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml",
-      "date": "Sun, 06 Dec 2026 10:30:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+      "date": "Mon, 07 Dec 2026 20:22:03 -0000"
     },
     {
-      "title": "Produtores de p\u00EAssego em Itatiba mant\u00EAm qualidade da safra mesmo com excesso de chuvas",
+      "title": "Lista de mulheres mais poderosas do mundo em 2026 tem duas brasileiras; conhe\u00E7a",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml",
-      "date": "Sun, 06 Dec 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/presidente-de-banco-e-fundadora-da-kalshi-as-duas-brasileiras-entre-as-mulheres-mais-poderosas-do-mundo-em-2026.ghtml",
+      "date": "Mon, 07 Dec 2026 19:14:57 -0000"
     },
     {
-      "title": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no pa\u00EDs",
+      "title": "\u0027Tempos dif\u00EDceis requerem medidas complexas\u0027, diz Trabuco sobre novo pacote fiscal ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
-      "date": "Sun, 06 Dec 2026 08:00:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
+      "date": "Mon, 07 Dec 2026 19:12:01 -0000"
     },
     {
-      "title": "Produ\u00E7\u00E3o de maracuj\u00E1 cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
+      "title": "Pacote do governo prev\u00EA decreto presidencial para taxar t\u00EDtulos como LCI e LCA com IOF",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml",
-      "date": "Sun, 06 Dec 2026 07:00:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
+      "date": "Mon, 07 Dec 2026 19:11:20 -0000"
     },
     {
-      "title": "China tenta proibir que pessoas se apaixonem por rob\u00F4s",
+      "title": "Bilion\u00E1rio leva tapa na cara na entrada de tribunal na Fran\u00E7a e ouve: \u0027Voc\u00EA \u00E9 ladr\u00E3o\u0027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
-      "date": "Sun, 06 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/07/bilionario-leva-tapa-na-cara-na-entrada-de-tribunal-na-franca-voce-e-ladrao.ghtml",
+      "date": "Mon, 07 Dec 2026 18:26:03 -0000"
     },
     {
-      "title": "Como a Nvidia virou uma m\u00E1quina de fazer dinheiro avaliada em trilh\u00F5es de d\u00F3lares",
+      "title": "Governo apresenta pacote de R$ 100 bilh\u00F5es para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
-      "date": "Sun, 06 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+      "date": "Mon, 07 Dec 2026 18:24:05 -0000"
     },
     {
-      "title": "Mega-Sena 3095 pode pagar R$ 130 milh\u00F5es neste domingo; g1 transmite ao vivo",
+      "title": "Brasileira que acusou empresas de MrBeast de ass\u00E9dio chega a acordo para encerrar disputa judicial",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-pode-pagar-r-130-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-      "date": "Sun, 06 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/brasileira-que-acusou-empresas-de-mrbeast-de-assedio-chega-a-acordo-para-encerrar-disputa-judicial.ghtml",
+      "date": "Mon, 07 Dec 2026 18:17:01 -0000"
     }
   ]
 }
