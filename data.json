@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 168866.78,
-      "change": -0.83,
-      "changeStr": "-0.83%"
+      "price": 167376.98,
+      "change": -0.88,
+      "changeStr": "-0.88%"
     },
     {
       "symbol": "PETR4",
-      "price": 42.18,
-      "change": 0.96,
-      "changeStr": "\u002B0.96%"
+      "price": 40.48,
+      "change": -4.03,
+      "changeStr": "-4.03%"
     },
     {
       "symbol": "VALE3",
-      "price": 58.31,
-      "change": -0.15,
-      "changeStr": "-0.15%"
+      "price": 58.46,
+      "change": 0.26,
+      "changeStr": "\u002B0.26%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.79,
-      "change": -2.5,
-      "changeStr": "-2.50%"
+      "price": 39,
+      "change": -1.99,
+      "changeStr": "-1.99%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.05,
-      "change": -2.02,
-      "changeStr": "-2.02%"
+      "price": 14.12,
+      "change": 0.5,
+      "changeStr": "\u002B0.50%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.04,
-      "change": -1.89,
-      "changeStr": "-1.89%"
+      "price": 15.93,
+      "change": 5.92,
+      "changeStr": "\u002B5.92%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.67,
-      "change": -12.6,
-      "changeStr": "-12.60%"
+      "price": 8.61,
+      "change": -0.69,
+      "changeStr": "-0.69%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.24,
-      "change": 0,
-      "changeStr": "\u002B0.00%"
+      "price": 16.23,
+      "change": -0.06,
+      "changeStr": "-0.06%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.1,
-      "change": -0.99,
-      "changeStr": "-0.99%"
+      "price": 49.25,
+      "change": 0.31,
+      "changeStr": "\u002B0.31%"
     }
   ],
   "news": [
     {
-      "title": "De agricultores a especialistas em IA: veja as profiss\u00F5es que devem ganhar e perder espa\u00E7o at\u00E9 2032",
+      "title": "\u00C9 #FAKE que mudan\u00E7as nas regras previdenci\u00E1rias para 2027 tenham a ver com reelei\u00E7\u00E3o de Lula ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/08/de-agricultores-a-especialistas-em-ia-veja-as-profissoes-que-devem-ganhar-e-perder-espaco-ate-2032.ghtml",
-      "date": "Tue, 08 Dec 2026 06:00:01 -0000"
+      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
+      "date": "Tue, 08 Dec 2026 19:59:47 -0000"
     },
     {
-      "title": "Governo Lula prop\u00F5e imposto de 5% sobre a receita de big techs que atuam no Brasil",
+      "title": "INSS divulga calend\u00E1rio de pagamentos de benef\u00EDcios de 2027; veja datas ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
-      "date": "Tue, 08 Dec 2026 05:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+      "date": "Tue, 08 Dec 2026 19:07:43 -0000"
     },
     {
-      "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+      "title": "Crise do BRB: governo do DF pede aval da C\u00E2mara Legislativa para federalizar ou privatizar o banco",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
-      "date": "Tue, 08 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
+      "date": "Tue, 08 Dec 2026 18:29:55 -0000"
     },
     {
-      "title": "Moretti mant\u00E9m protagonismo na elabora\u00E7\u00E3o e negocia\u00E7\u00E3o do segundo pacote fiscal de Lula",
+      "title": "CEO da Ferrari admite erro na cor do primeiro carro el\u00E9trico da marca, Luce: \u0027Erramos\u0027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/moretti-mantem-protagonismo-na-elaboracao-e-negociacao-do-segundo-pacote-fiscal-de-lula.ghtml",
-      "date": "Tue, 08 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml",
+      "date": "Tue, 08 Dec 2026 18:24:37 -0000"
     },
     {
-      "title": "Seria \u0027importante\u0027 aproveitar a disposi\u00E7\u00E3o do Congresso para avan\u00E7ar nas indica\u00E7\u00F5es ao BC, diz Durigan",
+      "title": "Brasil registra 320 casos de passageiros indisciplinados em voos desde setembro",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
-      "date": "Mon, 07 Dec 2026 21:06:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml",
+      "date": "Tue, 08 Dec 2026 17:46:37 -0000"
     },
     {
-      "title": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+      "title": "O que \u00E9 a \u0027lista cinza\u0027 e por que projeto sobre contas banc\u00E1rias de pol\u00EDticos pode colocar Brasil nela?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
-      "date": "Mon, 07 Dec 2026 20:44:42 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml",
+      "date": "Tue, 08 Dec 2026 16:22:54 -0000"
     },
     {
-      "title": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos p\u00FAblicos em R$ 100 bilh\u00F5es",
+      "title": "Executivo chin\u00EAs desviou chips da Nvidia para a China, diz governo dos EUA",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
-      "date": "Mon, 07 Dec 2026 20:27:34 -0000"
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+      "date": "Tue, 08 Dec 2026 16:22:46 -0000"
     },
     {
-      "title": "Governo prop\u00F5e programa permanente para combater fraudes na Previd\u00EAncia",
+      "title": "Accenture demite chefe das Am\u00E9ricas ap\u00F3s investiga\u00E7\u00E3o revelar relacionamento mantido em segredo com funcion\u00E1ria",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
-      "date": "Mon, 07 Dec 2026 20:22:03 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/accenture-demite-chefe-das-americas-apos-investigacao-revelar-relacionamento-mantido-em-segredo.ghtml",
+      "date": "Tue, 08 Dec 2026 16:17:44 -0000"
     },
     {
-      "title": "Lista de mulheres mais poderosas do mundo em 2026 tem duas brasileiras; conhe\u00E7a",
+      "title": "O mundo nunca esteve t\u00E3o endividado: d\u00EDvida global bate recorde de US$ 372 trilh\u00F5es",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/presidente-de-banco-e-fundadora-da-kalshi-as-duas-brasileiras-entre-as-mulheres-mais-poderosas-do-mundo-em-2026.ghtml",
-      "date": "Mon, 07 Dec 2026 19:14:57 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml",
+      "date": "Tue, 08 Dec 2026 15:54:19 -0000"
     },
     {
-      "title": "\u0027Tempos dif\u00EDceis requerem medidas complexas\u0027, diz Trabuco sobre novo pacote fiscal ",
+      "title": "\u0027Dinheiro esquecido\u0027: BC diz que R$ 6,3 bilh\u00F5es podem ser resgatados; 23,6 milh\u00F5es de pessoas t\u00EAm direito",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
-      "date": "Mon, 07 Dec 2026 19:12:01 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/08/dinheiro-esquecido-bc-diz-que-r-63-bilhoes-podem-ser-resgatados-236-milhoes-de-pessoas-tem-direito.ghtml",
+      "date": "Tue, 08 Dec 2026 15:31:14 -0000"
     }
   ]
 }
