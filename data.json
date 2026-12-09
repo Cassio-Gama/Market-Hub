@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 167726.17,
-      "change": -0.68,
-      "changeStr": "-0.68%"
+      "price": 167969.81,
+      "change": 0.15,
+      "changeStr": "\u002B0.15%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.59,
-      "change": -3.77,
-      "changeStr": "-3.77%"
+      "price": 41.09,
+      "change": 1.23,
+      "changeStr": "\u002B1.23%"
     },
     {
       "symbol": "VALE3",
-      "price": 58.6,
-      "change": 0.5,
-      "changeStr": "\u002B0.50%"
+      "price": 57.99,
+      "change": -1.04,
+      "changeStr": "-1.04%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.14,
-      "change": -1.63,
-      "changeStr": "-1.63%"
+      "price": 38.85,
+      "change": -0.74,
+      "changeStr": "-0.74%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14,
-      "change": -0.36,
-      "changeStr": "-0.36%"
+      "price": 13.99,
+      "change": -0.07,
+      "changeStr": "-0.07%"
     },
     {
       "symbol": "BBAS3",
-      "price": 16.16,
-      "change": 7.45,
-      "changeStr": "\u002B7.45%"
+      "price": 15.68,
+      "change": -2.97,
+      "changeStr": "-2.97%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.75,
-      "change": 0.92,
-      "changeStr": "\u002B0.92%"
+      "price": 8.79,
+      "change": 0.46,
+      "changeStr": "\u002B0.46%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.22,
-      "change": -0.12,
-      "changeStr": "-0.12%"
+      "price": 15.93,
+      "change": -1.79,
+      "changeStr": "-1.79%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.23,
-      "change": 0.26,
-      "changeStr": "\u002B0.26%"
+      "price": 48.76,
+      "change": -0.95,
+      "changeStr": "-0.95%"
     }
   ],
   "news": [
     {
-      "title": "V\u00CDDEO: veja 5 problemas no carro que podem causar um preju\u00EDzo enorme se voc\u00EA ignorar",
+      "title": "Cosan vende fatia da Rumo a gigante chinesa por R$ 3,42 bilh\u00F5es; entenda o neg\u00F3cio",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/09/video-veja-5-problemas-no-carro-que-podem-causar-um-prejuizo-enorme-se-voce-ignorar.ghtml",
-      "date": "Wed, 09 Dec 2026 05:00:41 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml",
+      "date": "Wed, 09 Dec 2026 20:21:46 -0000"
     },
     {
-      "title": "Presidente do BRB vai \u00E0 C\u00E2mara do DF nesta quarta para explicar poss\u00EDvel federaliza\u00E7\u00E3o do banco",
+      "title": "Juros sobem nos EUA: entenda os impactos sobre o d\u00F3lar, a infla\u00E7\u00E3o e a Selic no Brasil",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml",
-      "date": "Wed, 09 Dec 2026 03:02:18 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/juros-sobem-nos-eua-entenda-os-impactos-sobre-o-dolar-a-inflacao-e-a-selic-no-brasil.ghtml",
+      "date": "Wed, 09 Dec 2026 20:00:30 -0000"
     },
     {
-      "title": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda n\u00E3o sacaram o benef\u00EDcio",
+      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
-      "date": "Wed, 09 Dec 2026 03:02:14 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/decisao-fed-dezembro.ghtml",
+      "date": "Wed, 09 Dec 2026 19:00:16 -0000"
     },
     {
-      "title": "BC deve manter juros em 13,75% ao ano nesta quarta, mesmo n\u00EDvel do in\u00EDcio do governo; veja \u0027sobe e desce\u0027 no 3\u00BA mandato de Lula",
+      "title": "Prazo extra para renovar CNH vencida acaba hoje; veja se voc\u00EA pode renovar de gra\u00E7a",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml",
-      "date": "Wed, 09 Dec 2026 03:02:04 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/09/cnh-prazo.ghtml",
+      "date": "Wed, 09 Dec 2026 18:57:36 -0000"
     },
     {
-      "title": "Mega-Sena 3.096 acumula e pr\u00EAmio vai a R$ 7 milh\u00F5es; veja os n\u00FAmeros sorteados",
+      "title": "\nMercado de carros cresceu no Brasil \u2018destruindo valor da cadeia produtiva\u2019, diz presidente da Anfavea\n",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
-      "date": "Wed, 09 Dec 2026 00:02:28 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/09/anfavea-analise.ghtml",
+      "date": "Wed, 09 Dec 2026 18:57:20 -0000"
     },
     {
-      "title": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+      "title": "Abono salarial PIS/Pasep 2027: veja calend\u00E1rio de pagamentos, quem tem direito e as regras para receber",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
-      "date": "Tue, 08 Dec 2026 20:55:42 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "date": "Wed, 09 Dec 2026 18:50:13 -0000"
     },
     {
-      "title": "\u00C9 #FAKE que mudan\u00E7as nas regras previdenci\u00E1rias para 2027 tenham a ver com reelei\u00E7\u00E3o de Lula ",
+      "title": " Senado deve votar PEC que prev\u00EA corte de emendas parlamentares e redu\u00E7\u00E3o de gastos p\u00FAblicos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
-      "date": "Tue, 08 Dec 2026 19:59:47 -0000"
+      "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "date": "Wed, 09 Dec 2026 18:35:10 -0000"
     },
     {
-      "title": "INSS divulga calend\u00E1rio de pagamentos de benef\u00EDcios de 2027; veja datas ",
+      "title": " C\u00E2mara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
-      "date": "Tue, 08 Dec 2026 19:07:43 -0000"
+      "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "date": "Wed, 09 Dec 2026 18:32:54 -0000"
     },
     {
-      "title": "Crise do BRB: governo do DF pede aval da C\u00E2mara Legislativa para federalizar ou privatizar o banco",
+      "title": "Congresso articula diminuir corte de emendas; mudan\u00E7a reduz economia proposta pelo governo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
-      "date": "Tue, 08 Dec 2026 18:29:55 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
+      "date": "Wed, 09 Dec 2026 17:57:20 -0000"
     },
     {
-      "title": "CEO da Ferrari admite erro na cor do primeiro carro el\u00E9trico da marca, Luce: \u0027Erramos\u0027",
+      "title": "Volkswagen oferece b\u00F4nus de at\u00E9 \u20AC 50 mil para funcion\u00E1rios que aceitarem pedir demiss\u00E3o",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml",
-      "date": "Tue, 08 Dec 2026 18:24:37 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/09/volkswagen-oferece-bonus-de-ate-euro-50-mil-para-funcionarios-que-aceitarem-pedir-demissao.ghtml",
+      "date": "Wed, 09 Dec 2026 16:47:09 -0000"
     }
   ]
 }
