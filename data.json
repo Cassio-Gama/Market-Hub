@@ -2,60 +2,96 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 167376.98,
-      "change": -0.88,
-      "changeStr": "-0.88%"
+      "price": 167726.17,
+      "change": -0.68,
+      "changeStr": "-0.68%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.48,
-      "change": -4.03,
-      "changeStr": "-4.03%"
+      "price": 40.59,
+      "change": -3.77,
+      "changeStr": "-3.77%"
     },
     {
       "symbol": "VALE3",
-      "price": 58.46,
-      "change": 0.26,
-      "changeStr": "\u002B0.26%"
-    },
-    {
-      "symbol": "ITUB4",
-      "price": 39,
-      "change": -1.99,
-      "changeStr": "-1.99%"
-    },
-    {
-      "symbol": "BBDC4",
-      "price": 14.12,
+      "price": 58.6,
       "change": 0.5,
       "changeStr": "\u002B0.50%"
     },
     {
+      "symbol": "ITUB4",
+      "price": 39.14,
+      "change": -1.63,
+      "changeStr": "-1.63%"
+    },
+    {
+      "symbol": "BBDC4",
+      "price": 14,
+      "change": -0.36,
+      "changeStr": "-0.36%"
+    },
+    {
       "symbol": "BBAS3",
-      "price": 15.93,
-      "change": 5.92,
-      "changeStr": "\u002B5.92%"
+      "price": 16.16,
+      "change": 7.45,
+      "changeStr": "\u002B7.45%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.61,
-      "change": -0.69,
-      "changeStr": "-0.69%"
+      "price": 8.75,
+      "change": 0.92,
+      "changeStr": "\u002B0.92%"
     },
     {
       "symbol": "ABEV3",
-      "price": 16.23,
-      "change": -0.06,
-      "changeStr": "-0.06%"
+      "price": 16.22,
+      "change": -0.12,
+      "changeStr": "-0.12%"
     },
     {
       "symbol": "WEGE3",
-      "price": 49.25,
-      "change": 0.31,
-      "changeStr": "\u002B0.31%"
+      "price": 49.23,
+      "change": 0.26,
+      "changeStr": "\u002B0.26%"
     }
   ],
   "news": [
+    {
+      "title": "V\u00CDDEO: veja 5 problemas no carro que podem causar um preju\u00EDzo enorme se voc\u00EA ignorar",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/09/video-veja-5-problemas-no-carro-que-podem-causar-um-prejuizo-enorme-se-voce-ignorar.ghtml",
+      "date": "Wed, 09 Dec 2026 05:00:41 -0000"
+    },
+    {
+      "title": "Presidente do BRB vai \u00E0 C\u00E2mara do DF nesta quarta para explicar poss\u00EDvel federaliza\u00E7\u00E3o do banco",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/presidente-do-brb-vai-a-camara-do-df-nesta-quarta-para-explicar-possivel-federalizacao-do-banco.ghtml",
+      "date": "Wed, 09 Dec 2026 03:02:18 -0000"
+    },
+    {
+      "title": "Abono salarial PIS/Pasep 2026: mais de 265 mil trabalhadores ainda n\u00E3o sacaram o benef\u00EDcio",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2026.ghtml",
+      "date": "Wed, 09 Dec 2026 03:02:14 -0000"
+    },
+    {
+      "title": "BC deve manter juros em 13,75% ao ano nesta quarta, mesmo n\u00EDvel do in\u00EDcio do governo; veja \u0027sobe e desce\u0027 no 3\u00BA mandato de Lula",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml",
+      "date": "Wed, 09 Dec 2026 03:02:04 -0000"
+    },
+    {
+      "title": "Mega-Sena 3.096 acumula e pr\u00EAmio vai a R$ 7 milh\u00F5es; veja os n\u00FAmeros sorteados",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
+      "date": "Wed, 09 Dec 2026 00:02:28 -0000"
+    },
+    {
+      "title": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+      "date": "Tue, 08 Dec 2026 20:55:42 -0000"
+    },
     {
       "title": "\u00C9 #FAKE que mudan\u00E7as nas regras previdenci\u00E1rias para 2027 tenham a ver com reelei\u00E7\u00E3o de Lula ",
       "source": "G1 Economia",
@@ -79,42 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml",
       "date": "Tue, 08 Dec 2026 18:24:37 -0000"
-    },
-    {
-      "title": "Brasil registra 320 casos de passageiros indisciplinados em voos desde setembro",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml",
-      "date": "Tue, 08 Dec 2026 17:46:37 -0000"
-    },
-    {
-      "title": "O que \u00E9 a \u0027lista cinza\u0027 e por que projeto sobre contas banc\u00E1rias de pol\u00EDticos pode colocar Brasil nela?",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml",
-      "date": "Tue, 08 Dec 2026 16:22:54 -0000"
-    },
-    {
-      "title": "Executivo chin\u00EAs desviou chips da Nvidia para a China, diz governo dos EUA",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
-      "date": "Tue, 08 Dec 2026 16:22:46 -0000"
-    },
-    {
-      "title": "Accenture demite chefe das Am\u00E9ricas ap\u00F3s investiga\u00E7\u00E3o revelar relacionamento mantido em segredo com funcion\u00E1ria",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/accenture-demite-chefe-das-americas-apos-investigacao-revelar-relacionamento-mantido-em-segredo.ghtml",
-      "date": "Tue, 08 Dec 2026 16:17:44 -0000"
-    },
-    {
-      "title": "O mundo nunca esteve t\u00E3o endividado: d\u00EDvida global bate recorde de US$ 372 trilh\u00F5es",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml",
-      "date": "Tue, 08 Dec 2026 15:54:19 -0000"
-    },
-    {
-      "title": "\u0027Dinheiro esquecido\u0027: BC diz que R$ 6,3 bilh\u00F5es podem ser resgatados; 23,6 milh\u00F5es de pessoas t\u00EAm direito",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/08/dinheiro-esquecido-bc-diz-que-r-63-bilhoes-podem-ser-resgatados-236-milhoes-de-pessoas-tem-direito.ghtml",
-      "date": "Tue, 08 Dec 2026 15:31:14 -0000"
     }
   ]
 }
