@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 167969.81,
-      "change": 0.15,
-      "changeStr": "\u002B0.15%"
+      "price": 168112.33,
+      "change": 0.23,
+      "changeStr": "\u002B0.23%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.09,
-      "change": 1.23,
-      "changeStr": "\u002B1.23%"
+      "price": 41.18,
+      "change": 1.45,
+      "changeStr": "\u002B1.45%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.99,
-      "change": -1.04,
-      "changeStr": "-1.04%"
+      "price": 58.23,
+      "change": -0.63,
+      "changeStr": "-0.63%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.85,
-      "change": -0.74,
-      "changeStr": "-0.74%"
+      "price": 38.87,
+      "change": -0.69,
+      "changeStr": "-0.69%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.99,
-      "change": -0.07,
-      "changeStr": "-0.07%"
+      "price": 14.13,
+      "change": 0.93,
+      "changeStr": "\u002B0.93%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.68,
-      "change": -2.97,
-      "changeStr": "-2.97%"
+      "price": 15.84,
+      "change": -1.98,
+      "changeStr": "-1.98%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.79,
-      "change": 0.46,
-      "changeStr": "\u002B0.46%"
+      "price": 8.72,
+      "change": -0.34,
+      "changeStr": "-0.34%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.93,
-      "change": -1.79,
-      "changeStr": "-1.79%"
+      "price": 15.91,
+      "change": -1.91,
+      "changeStr": "-1.91%"
     },
     {
       "symbol": "WEGE3",
-      "price": 48.76,
-      "change": -0.95,
-      "changeStr": "-0.95%"
+      "price": 48.62,
+      "change": -1.24,
+      "changeStr": "-1.24%"
     }
   ],
   "news": [
     {
-      "title": "Cosan vende fatia da Rumo a gigante chinesa por R$ 3,42 bilh\u00F5es; entenda o neg\u00F3cio",
+      "title": "Festa da firma: pode beber, flertar e dan\u00E7ar? Veja como evitar gafes",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml",
-      "date": "Wed, 09 Dec 2026 20:21:46 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
+      "date": "Thu, 10 Dec 2026 06:00:01 -0000"
     },
     {
-      "title": "Juros sobem nos EUA: entenda os impactos sobre o d\u00F3lar, a infla\u00E7\u00E3o e a Selic no Brasil",
+      "title": "A fase 2 do ajuste fiscal de Lula  - O Assunto #1863",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/juros-sobem-nos-eua-entenda-os-impactos-sobre-o-dolar-a-inflacao-e-a-selic-no-brasil.ghtml",
-      "date": "Wed, 09 Dec 2026 20:00:30 -0000"
+      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
+      "date": "Thu, 10 Dec 2026 04:20:40 -0000"
     },
     {
-      "title": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/decisao-fed-dezembro.ghtml",
-      "date": "Wed, 09 Dec 2026 19:00:16 -0000"
-    },
-    {
-      "title": "Prazo extra para renovar CNH vencida acaba hoje; veja se voc\u00EA pode renovar de gra\u00E7a",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/09/cnh-prazo.ghtml",
-      "date": "Wed, 09 Dec 2026 18:57:36 -0000"
-    },
-    {
-      "title": "\nMercado de carros cresceu no Brasil \u2018destruindo valor da cadeia produtiva\u2019, diz presidente da Anfavea\n",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/09/anfavea-analise.ghtml",
-      "date": "Wed, 09 Dec 2026 18:57:20 -0000"
-    },
-    {
-      "title": "Abono salarial PIS/Pasep 2027: veja calend\u00E1rio de pagamentos, quem tem direito e as regras para receber",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
-      "date": "Wed, 09 Dec 2026 18:50:13 -0000"
-    },
-    {
-      "title": " Senado deve votar PEC que prev\u00EA corte de emendas parlamentares e redu\u00E7\u00E3o de gastos p\u00FAblicos",
+      "title": " Senado adia vota\u00E7\u00E3o da PEC que prev\u00EA corte de emendas parlamentares e redu\u00E7\u00E3o de gastos p\u00FAblicos",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "date": "Wed, 09 Dec 2026 18:35:10 -0000"
+      "date": "Thu, 10 Dec 2026 04:11:44 -0000"
     },
     {
-      "title": " C\u00E2mara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
+      "title": "Bolsa Fam\u00EDlia 2026: pagamentos de dezembro s\u00E3o realizados nesta quinta",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+      "date": "Thu, 10 Dec 2026 03:00:01 -0000"
+    },
+    {
+      "title": "Mega-Sena pode pagar R$ 7 milh\u00F5es nesta quinta-feira; g1 transmite ao vivo",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-pode-pagar-r-7-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
+      "date": "Thu, 10 Dec 2026 03:00:01 -0000"
+    },
+    {
+      "title": "C\u00E2mara aprova projeto que taxa big techs e aumenta imposto sobre bancos",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "Wed, 09 Dec 2026 18:32:54 -0000"
+      "date": "Thu, 10 Dec 2026 02:34:19 -0000"
     },
     {
-      "title": "Congresso articula diminuir corte de emendas; mudan\u00E7a reduz economia proposta pelo governo",
+      "title": "Quanta \u00E1gua e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-      "date": "Wed, 09 Dec 2026 17:57:20 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
+      "date": "Thu, 10 Dec 2026 01:38:01 -0000"
     },
     {
-      "title": "Volkswagen oferece b\u00F4nus de at\u00E9 \u20AC 50 mil para funcion\u00E1rios que aceitarem pedir demiss\u00E3o",
+      "title": "Ajuste fiscal: C\u00E2mara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/09/volkswagen-oferece-bonus-de-ate-euro-50-mil-para-funcionarios-que-aceitarem-pedir-demissao.ghtml",
-      "date": "Wed, 09 Dec 2026 16:47:09 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
+      "date": "Thu, 10 Dec 2026 01:20:52 -0000"
+    },
+    {
+      "title": "Senado aprova regula\u00E7\u00E3o do streaming com cota de conte\u00FAdo nacional e contribui\u00E7\u00E3o de at\u00E9 3% das plataformas",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
+      "date": "Wed, 09 Dec 2026 23:19:17 -0000"
+    },
+    {
+      "title": "Senado aprova al\u00EDquota de 10,5% para novo tributo do governo sobre consumo em 2027",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
+      "date": "Wed, 09 Dec 2026 22:17:06 -0000"
     }
   ]
 }
