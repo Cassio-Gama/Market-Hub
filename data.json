@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165566.44,
-      "change": -1.51,
-      "changeStr": "-1.51%"
+      "price": 165270.8,
+      "change": -0.18,
+      "changeStr": "-0.18%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.42,
-      "change": 0.58,
-      "changeStr": "\u002B0.58%"
+      "price": 39.79,
+      "change": -3.94,
+      "changeStr": "-3.94%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.33,
-      "change": -1.55,
-      "changeStr": "-1.55%"
+      "price": 58.23,
+      "change": 1.57,
+      "changeStr": "\u002B1.57%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.58,
-      "change": -0.75,
-      "changeStr": "-0.75%"
+      "price": 38.9,
+      "change": 0.83,
+      "changeStr": "\u002B0.83%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.8,
-      "change": -2.34,
-      "changeStr": "-2.34%"
+      "price": 13.82,
+      "change": 0.14,
+      "changeStr": "\u002B0.14%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.62,
-      "change": -1.39,
-      "changeStr": "-1.39%"
+      "price": 15.34,
+      "change": -1.79,
+      "changeStr": "-1.79%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.5,
-      "change": -2.52,
-      "changeStr": "-2.52%"
+      "price": 8.54,
+      "change": 0.47,
+      "changeStr": "\u002B0.47%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.59,
-      "change": -2.01,
-      "changeStr": "-2.01%"
+      "price": 15.56,
+      "change": -0.19,
+      "changeStr": "-0.19%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.53,
-      "change": -2.24,
-      "changeStr": "-2.24%"
+      "price": 47.63,
+      "change": 0.21,
+      "changeStr": "\u002B0.21%"
     }
   ],
   "news": [
     {
-      "title": "C\u00E2mara aprova texto-base da PEC do ajuste fiscal em 1\u00B0 turno; Motta abre a vota\u00E7\u00E3o do PL",
+      "title": "Veja como cultivar uvas, do plantio \u00E0 colheita",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/11/veja-como-cultivar-uvas-do-plantio-a-colheita.ghtml",
+      "date": "Fri, 11 Dec 2026 19:09:42 -0000"
+    },
+    {
+      "title": "Fim da escala 6x1: portaria define regras para manter sal\u00E1rios e compensar folgas",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+      "date": "Fri, 11 Dec 2026 17:23:08 -0000"
+    },
+    {
+      "title": "Ajuste fiscal: C\u00E2mara aprova em 2\u00BA turno a PEC do corte de gastos",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "Fri, 11 Dec 2026 02:57:18 -0000"
+      "date": "Fri, 11 Dec 2026 17:08:38 -0000"
     },
     {
-      "title": "Fachin se re\u00FAne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+      "title": "Governo assina novos contratos para expandir acesso a luz el\u00E9trica em 6 estados",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
-      "date": "Fri, 11 Dec 2026 01:34:24 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml",
+      "date": "Fri, 11 Dec 2026 15:03:49 -0000"
     },
     {
-      "title": "Mega-Sena 3.097 acumula e pr\u00EAmio vai a R$ 12 milh\u00F5es; veja os n\u00FAmeros sorteados",
+      "title": "Brasil lidera oposi\u00E7\u00E3o a propostas de Trump sobre energia e com\u00E9rcio e acirra disputa econ\u00F4mica com os EUA no G20",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
-      "date": "Fri, 11 Dec 2026 00:17:16 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+      "date": "Fri, 11 Dec 2026 14:24:00 -0000"
     },
     {
-      "title": "Transfer\u00EAncia internacional: como enviar dinheiro para outros pa\u00EDses pelo celular?",
+      "title": "Tomate, cebola e carnes puxam maior alta no pre\u00E7o dos alimentos desde 2022; veja o que subiu e caiu",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
-      "date": "Thu, 10 Dec 2026 23:45:08 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
+      "date": "Fri, 11 Dec 2026 12:52:20 -0000"
     },
     {
-      "title": "Ita\u00FA recebe aval nos EUA para abrir banco e aguarda \u00FAltima autoriza\u00E7\u00E3o para operar no pa\u00EDs",
+      "title": "Pr\u00E9via do PIB do Banco Central registra alta de 0,1% em outubro",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
-      "date": "Thu, 10 Dec 2026 20:47:28 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/previa-do-pib-do-banco-central-registra-alta-de-01percent-em-outubro.ghtml",
+      "date": "Fri, 11 Dec 2026 12:43:04 -0000"
     },
     {
-      "title": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+      "title": "Mark Zuckerberg, CEO da Meta, anuncia que ser\u00E1 pai pela quarta vez",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "date": "Thu, 10 Dec 2026 19:52:29 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/mark-zuckerberg-ceo-da-meta-anuncia-que-sera-pai-pela-quarta-vez.ghtml",
+      "date": "Fri, 11 Dec 2026 12:26:52 -0000"
     },
     {
-      "title": "Por que Netflix, YouTube e redes sociais v\u00E3o pagar mais impostos no Brasil \u2014 e o que isso muda pra voc\u00EA",
+      "title": "IPCA: infla\u00E7\u00E3o acelera a 0,36% em novembro, pressionada pela alta dos alimentos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
-      "date": "Thu, 10 Dec 2026 19:09:36 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml",
+      "date": "Fri, 11 Dec 2026 12:00:28 -0000"
     },
     {
-      "title": "\nO impacto dos kits chineses CKD na produ\u00E7\u00E3o de carros e por que a Anfavea v\u00EA risco para o Brasil",
+      "title": "D\u00F3lar cai a R$ 5,75, com infla\u00E7\u00E3o e ajuste fiscal no foco; Ibovespa passa a cair",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/10/kits-chineses-ckd-anfavea.ghtml",
-      "date": "Thu, 10 Dec 2026 19:07:45 -0000"
-    },
-    {
-      "title": "DeepSeek mira IPO de US$ 250 bilh\u00F5es e quer entrar para o grupo das gigantes da IA at\u00E9 fevereiro, diz ag\u00EAncia",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
-      "date": "Thu, 10 Dec 2026 18:26:19 -0000"
-    },
-    {
-      "title": "Prazo extra para CNH vencida acabou; veja como renovar de gra\u00E7a",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
-      "date": "Thu, 10 Dec 2026 18:22:05 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/dolar-ibovespa.ghtml",
+      "date": "Fri, 11 Dec 2026 12:00:00 -0000"
     }
   ]
 }
