@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 168112.33,
-      "change": 0.23,
-      "changeStr": "\u002B0.23%"
+      "price": 165566.44,
+      "change": -1.51,
+      "changeStr": "-1.51%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.18,
-      "change": 1.45,
-      "changeStr": "\u002B1.45%"
+      "price": 41.42,
+      "change": 0.58,
+      "changeStr": "\u002B0.58%"
     },
     {
       "symbol": "VALE3",
-      "price": 58.23,
-      "change": -0.63,
-      "changeStr": "-0.63%"
+      "price": 57.33,
+      "change": -1.55,
+      "changeStr": "-1.55%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.87,
-      "change": -0.69,
-      "changeStr": "-0.69%"
+      "price": 38.58,
+      "change": -0.75,
+      "changeStr": "-0.75%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.13,
-      "change": 0.93,
-      "changeStr": "\u002B0.93%"
+      "price": 13.8,
+      "change": -2.34,
+      "changeStr": "-2.34%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.84,
-      "change": -1.98,
-      "changeStr": "-1.98%"
+      "price": 15.62,
+      "change": -1.39,
+      "changeStr": "-1.39%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.72,
-      "change": -0.34,
-      "changeStr": "-0.34%"
+      "price": 8.5,
+      "change": -2.52,
+      "changeStr": "-2.52%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.91,
-      "change": -1.91,
-      "changeStr": "-1.91%"
+      "price": 15.59,
+      "change": -2.01,
+      "changeStr": "-2.01%"
     },
     {
       "symbol": "WEGE3",
-      "price": 48.62,
-      "change": -1.24,
-      "changeStr": "-1.24%"
+      "price": 47.53,
+      "change": -2.24,
+      "changeStr": "-2.24%"
     }
   ],
   "news": [
     {
-      "title": "Festa da firma: pode beber, flertar e dan\u00E7ar? Veja como evitar gafes",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
-      "date": "Thu, 10 Dec 2026 06:00:01 -0000"
-    },
-    {
-      "title": "A fase 2 do ajuste fiscal de Lula  - O Assunto #1863",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
-      "date": "Thu, 10 Dec 2026 04:20:40 -0000"
-    },
-    {
-      "title": " Senado adia vota\u00E7\u00E3o da PEC que prev\u00EA corte de emendas parlamentares e redu\u00E7\u00E3o de gastos p\u00FAblicos",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "date": "Thu, 10 Dec 2026 04:11:44 -0000"
-    },
-    {
-      "title": "Bolsa Fam\u00EDlia 2026: pagamentos de dezembro s\u00E3o realizados nesta quinta",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
-      "date": "Thu, 10 Dec 2026 03:00:01 -0000"
-    },
-    {
-      "title": "Mega-Sena pode pagar R$ 7 milh\u00F5es nesta quinta-feira; g1 transmite ao vivo",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-pode-pagar-r-7-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
-      "date": "Thu, 10 Dec 2026 03:00:01 -0000"
-    },
-    {
-      "title": "C\u00E2mara aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+      "title": "C\u00E2mara aprova texto-base da PEC do ajuste fiscal em 1\u00B0 turno; Motta abre a vota\u00E7\u00E3o do PL",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "Thu, 10 Dec 2026 02:34:19 -0000"
+      "date": "Fri, 11 Dec 2026 02:57:18 -0000"
     },
     {
-      "title": "Quanta \u00E1gua e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
+      "title": "Fachin se re\u00FAne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
-      "date": "Thu, 10 Dec 2026 01:38:01 -0000"
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+      "date": "Fri, 11 Dec 2026 01:34:24 -0000"
     },
     {
-      "title": "Ajuste fiscal: C\u00E2mara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
+      "title": "Mega-Sena 3.097 acumula e pr\u00EAmio vai a R$ 12 milh\u00F5es; veja os n\u00FAmeros sorteados",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
-      "date": "Thu, 10 Dec 2026 01:20:52 -0000"
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
+      "date": "Fri, 11 Dec 2026 00:17:16 -0000"
     },
     {
-      "title": "Senado aprova regula\u00E7\u00E3o do streaming com cota de conte\u00FAdo nacional e contribui\u00E7\u00E3o de at\u00E9 3% das plataformas",
+      "title": "Transfer\u00EAncia internacional: como enviar dinheiro para outros pa\u00EDses pelo celular?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
-      "date": "Wed, 09 Dec 2026 23:19:17 -0000"
+      "url": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
+      "date": "Thu, 10 Dec 2026 23:45:08 -0000"
     },
     {
-      "title": "Senado aprova al\u00EDquota de 10,5% para novo tributo do governo sobre consumo em 2027",
+      "title": "Ita\u00FA recebe aval nos EUA para abrir banco e aguarda \u00FAltima autoriza\u00E7\u00E3o para operar no pa\u00EDs",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
-      "date": "Wed, 09 Dec 2026 22:17:06 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
+      "date": "Thu, 10 Dec 2026 20:47:28 -0000"
+    },
+    {
+      "title": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "date": "Thu, 10 Dec 2026 19:52:29 -0000"
+    },
+    {
+      "title": "Por que Netflix, YouTube e redes sociais v\u00E3o pagar mais impostos no Brasil \u2014 e o que isso muda pra voc\u00EA",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
+      "date": "Thu, 10 Dec 2026 19:09:36 -0000"
+    },
+    {
+      "title": "\nO impacto dos kits chineses CKD na produ\u00E7\u00E3o de carros e por que a Anfavea v\u00EA risco para o Brasil",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/10/kits-chineses-ckd-anfavea.ghtml",
+      "date": "Thu, 10 Dec 2026 19:07:45 -0000"
+    },
+    {
+      "title": "DeepSeek mira IPO de US$ 250 bilh\u00F5es e quer entrar para o grupo das gigantes da IA at\u00E9 fevereiro, diz ag\u00EAncia",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
+      "date": "Thu, 10 Dec 2026 18:26:19 -0000"
+    },
+    {
+      "title": "Prazo extra para CNH vencida acabou; veja como renovar de gra\u00E7a",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
+      "date": "Thu, 10 Dec 2026 18:22:05 -0000"
     }
   ]
 }
