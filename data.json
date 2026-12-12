@@ -2,9 +2,9 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165270.8,
-      "change": -0.18,
-      "changeStr": "-0.18%"
+      "price": 165174.38,
+      "change": -0.24,
+      "changeStr": "-0.24%"
     },
     {
       "symbol": "PETR4",
@@ -14,107 +14,107 @@
     },
     {
       "symbol": "VALE3",
-      "price": 58.23,
-      "change": 1.57,
-      "changeStr": "\u002B1.57%"
+      "price": 57.99,
+      "change": 1.15,
+      "changeStr": "\u002B1.15%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.9,
-      "change": 0.83,
-      "changeStr": "\u002B0.83%"
+      "price": 38.8,
+      "change": 0.57,
+      "changeStr": "\u002B0.57%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.82,
-      "change": 0.14,
-      "changeStr": "\u002B0.14%"
+      "price": 13.77,
+      "change": -0.22,
+      "changeStr": "-0.22%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.34,
-      "change": -1.79,
-      "changeStr": "-1.79%"
+      "price": 15.3,
+      "change": -2.05,
+      "changeStr": "-2.05%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.54,
-      "change": 0.47,
-      "changeStr": "\u002B0.47%"
+      "price": 8.63,
+      "change": 1.53,
+      "changeStr": "\u002B1.53%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.56,
-      "change": -0.19,
-      "changeStr": "-0.19%"
+      "price": 15.51,
+      "change": -0.51,
+      "changeStr": "-0.51%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.63,
-      "change": 0.21,
-      "changeStr": "\u002B0.21%"
+      "price": 47.48,
+      "change": -0.11,
+      "changeStr": "-0.11%"
     }
   ],
   "news": [
     {
-      "title": "Veja como cultivar uvas, do plantio \u00E0 colheita",
+      "title": "Reforma tribut\u00E1ria pode encarecer servi\u00E7os e pressionar infla\u00E7\u00E3o de 2027, diz economista",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/11/veja-como-cultivar-uvas-do-plantio-a-colheita.ghtml",
-      "date": "Fri, 11 Dec 2026 19:09:42 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+      "date": "Sat, 12 Dec 2026 08:00:01 -0000"
     },
     {
-      "title": "Fim da escala 6x1: portaria define regras para manter sal\u00E1rios e compensar folgas",
+      "title": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decis\u00F5es: \u0027\u00C9 surpreendentemente eficaz\u0027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
-      "date": "Fri, 11 Dec 2026 17:23:08 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
+      "date": "Sat, 12 Dec 2026 08:00:00 -0000"
     },
     {
-      "title": "Ajuste fiscal: C\u00E2mara aprova em 2\u00BA turno a PEC do corte de gastos",
+      "title": "A \u0027flor do Natal\u0027 tem folhas que parecem p\u00E9talas e libera subst\u00E2ncia t\u00F3xica; entenda",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "Fri, 11 Dec 2026 17:08:38 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
+      "date": "Sat, 12 Dec 2026 06:00:01 -0000"
     },
     {
-      "title": "Governo assina novos contratos para expandir acesso a luz el\u00E9trica em 6 estados",
+      "title": "Estado americano declara situa\u00E7\u00E3o de emerg\u00EAncia ap\u00F3s onda de ataques cibern\u00E9ticos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml",
-      "date": "Fri, 11 Dec 2026 15:03:49 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
+      "date": "Sat, 12 Dec 2026 00:33:30 -0000"
     },
     {
-      "title": "Brasil lidera oposi\u00E7\u00E3o a propostas de Trump sobre energia e com\u00E9rcio e acirra disputa econ\u00F4mica com os EUA no G20",
+      "title": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e C\u00E2mara libera financiamento de empresas a campanhas",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
-      "date": "Fri, 11 Dec 2026 14:24:00 -0000"
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+      "date": "Sat, 12 Dec 2026 00:03:04 -0000"
     },
     {
-      "title": "Tomate, cebola e carnes puxam maior alta no pre\u00E7o dos alimentos desde 2022; veja o que subiu e caiu",
+      "title": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
-      "date": "Fri, 11 Dec 2026 12:52:20 -0000"
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
+      "date": "Fri, 11 Dec 2026 23:50:52 -0000"
     },
     {
-      "title": "Pr\u00E9via do PIB do Banco Central registra alta de 0,1% em outubro",
+      "title": "China habilita mais sete estabelecimentos brasileiros para exporta\u00E7\u00E3o de carnes, diz minist\u00E9rio",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/11/previa-do-pib-do-banco-central-registra-alta-de-01percent-em-outubro.ghtml",
-      "date": "Fri, 11 Dec 2026 12:43:04 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+      "date": "Fri, 11 Dec 2026 23:47:50 -0000"
     },
     {
-      "title": "Mark Zuckerberg, CEO da Meta, anuncia que ser\u00E1 pai pela quarta vez",
+      "title": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/mark-zuckerberg-ceo-da-meta-anuncia-que-sera-pai-pela-quarta-vez.ghtml",
-      "date": "Fri, 11 Dec 2026 12:26:52 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml",
+      "date": "Fri, 11 Dec 2026 23:00:00 -0000"
     },
     {
-      "title": "IPCA: infla\u00E7\u00E3o acelera a 0,36% em novembro, pressionada pela alta dos alimentos",
+      "title": "Tarifa hora certa: conta de luz ter\u00E1 cobran\u00E7a por hor\u00E1rio de consumo, decide Aneel ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml",
-      "date": "Fri, 11 Dec 2026 12:00:28 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+      "date": "Fri, 11 Dec 2026 21:42:34 -0000"
     },
     {
-      "title": "D\u00F3lar cai a R$ 5,75, com infla\u00E7\u00E3o e ajuste fiscal no foco; Ibovespa passa a cair",
+      "title": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/11/dolar-ibovespa.ghtml",
-      "date": "Fri, 11 Dec 2026 12:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml",
+      "date": "Fri, 11 Dec 2026 21:17:28 -0000"
     }
   ]
 }
