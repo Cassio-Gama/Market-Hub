@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165174.38,
-      "change": -0.24,
-      "changeStr": "-0.24%"
+      "price": 163550.44,
+      "change": -0.98,
+      "changeStr": "-0.98%"
     },
     {
       "symbol": "PETR4",
-      "price": 39.79,
-      "change": -3.94,
-      "changeStr": "-3.94%"
+      "price": 39.55,
+      "change": -0.6,
+      "changeStr": "-0.60%"
     },
     {
       "symbol": "VALE3",
-      "price": 57.99,
-      "change": 1.15,
-      "changeStr": "\u002B1.15%"
+      "price": 55.48,
+      "change": -4.33,
+      "changeStr": "-4.33%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.8,
-      "change": 0.57,
-      "changeStr": "\u002B0.57%"
+      "price": 38.34,
+      "change": -1.19,
+      "changeStr": "-1.19%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.77,
-      "change": -0.22,
-      "changeStr": "-0.22%"
+      "price": 13.61,
+      "change": -1.16,
+      "changeStr": "-1.16%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.3,
-      "change": -2.05,
-      "changeStr": "-2.05%"
+      "price": 15.07,
+      "change": -1.5,
+      "changeStr": "-1.50%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.63,
-      "change": 1.53,
-      "changeStr": "\u002B1.53%"
+      "price": 8.48,
+      "change": -1.74,
+      "changeStr": "-1.74%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.51,
-      "change": -0.51,
-      "changeStr": "-0.51%"
+      "price": 15.54,
+      "change": 0.19,
+      "changeStr": "\u002B0.19%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.48,
-      "change": -0.11,
-      "changeStr": "-0.11%"
+      "price": 47.4,
+      "change": -0.17,
+      "changeStr": "-0.17%"
     }
   ],
   "news": [
     {
-      "title": "Amigo secreto na firma: sou obrigado a participar? Veja como recusar sem prejudicar sua carreira",
+      "title": "Crise do BRB: Durigan e Celina Le\u00E3o se re\u00FAnem com Banco Central, Caixa e FGC nesta ter\u00E7a; poss\u00EDvel solu\u00E7\u00E3o \u00E9 mantida em segredo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/amigo-secreto-na-firma-veja-como-recusar.ghtml",
-      "date": "Mon, 14 Dec 2026 05:00:00 -0000"
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+      "date": "Tue, 15 Dec 2026 03:00:01 -0000"
     },
     {
-      "title": "\nEnfraquecido, Trump abre c\u00FApula do G20 em busca de holofotes\n",
+      "title": "Mais da metade dos brasileiros fecha o m\u00EAs sem dinheiro ou no vermelho, diz pesquisa",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
-      "date": "Mon, 14 Dec 2026 00:36:30 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+      "date": "Tue, 15 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Presidente do IBGE defende cria\u00E7\u00E3o de \u0027big tech\u0027 p\u00FAblica nacional englobando Correios, Telebras, Serpro e Dataprev",
+      "title": "Julgamento no STF sobre prazo para implementa\u00E7\u00E3o da escala 5x2 termina nesta ter\u00E7a-feira; placar \u00E9 de 4x0 por in\u00EDcio na quarta",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
-      "date": "Sun, 13 Dec 2026 19:11:15 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+      "date": "Tue, 15 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Mega-Sena 3.098 acumula e pr\u00EAmio vai a R$ 16 milh\u00F5es; veja os n\u00FAmeros sorteados",
+      "title": "\u00DAltimo sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milh\u00F5es nesta ter\u00E7a; g1 transmite ao vivo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/13/mega-sena-concurso-3098-confira-os-numeros-sorteados.ghtml",
-      "date": "Sun, 13 Dec 2026 14:05:06 -0000"
+      "url": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
+      "date": "Tue, 15 Dec 2026 03:00:00 -0000"
     },
     {
-      "title": "Influenciadores transformam a rotina no campo em conte\u00FAdo para as redes",
+      "title": "Mercado Livre aumenta pre\u00E7o de assinaturas em at\u00E9 40%; veja quanto vai custar cada plano",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
-      "date": "Sun, 13 Dec 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+      "date": "Mon, 14 Dec 2026 22:49:52 -0000"
     },
     {
-      "title": "S\u00E3o Roque lidera a produ\u00E7\u00E3o de louro em SP e fazendas registram aumento da procura",
+      "title": "Crise do BRB: governadora do DF se re\u00FAne com Durigan e Trabuco e fala em \u0027converg\u00EAncia\u0027 por \u0027solu\u00E7\u00E3o definitiva\u0027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
-      "date": "Sun, 13 Dec 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
+      "date": "Mon, 14 Dec 2026 20:31:51 -0000"
     },
     {
-      "title": "Mega-Sena pode pagar R$ 12 milh\u00F5es neste domingo; g1 transmite ao vivo",
+      "title": "Voc\u00EA fala, a IA faz: OpenAI lan\u00E7a ferramenta que controla o computador por voz e promete ser 26 vezes mais r\u00E1pida que o ChatGPT",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-      "date": "Sun, 13 Dec 2026 09:36:36 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+      "date": "Mon, 14 Dec 2026 20:23:24 -0000"
     },
     {
-      "title": "Menos carne bovina, mais frango: como os pre\u00E7os devem mudar o prato dos brasileiros em 2027",
+      "title": "Circle, dona da criptomoeda USDC, pede licen\u00E7a ao Banco Central para atuar no Brasil",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
-      "date": "Sun, 13 Dec 2026 08:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+      "date": "Mon, 14 Dec 2026 19:05:32 -0000"
     },
     {
-      "title": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
+      "title": "\u0027Lista da vergonha\u0027, reuni\u00F5es em mandarim e mais: empresa chinesa \u00E9 alvo de a\u00E7\u00E3o de R$ 3 milh\u00F5es por ass\u00E9dio moral",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
-      "date": "Sun, 13 Dec 2026 07:00:01 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/lista-da-vergonha-multinacional-alvo-acao-assedio.ghtml",
+      "date": "Mon, 14 Dec 2026 18:25:30 -0000"
     },
     {
-      "title": "Ajuste fiscal aprofunda crise social na Argentina ap\u00F3s tr\u00EAs anos de governo Milei",
+      "title": "O testamento de Warren Buffett: da secret\u00E1ria \u00E0 parceira de cartas, veja quem dividir\u00E1 a fortuna",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
-      "date": "Sun, 13 Dec 2026 07:00:01 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/o-testamento-de-warren-buffett.ghtml",
+      "date": "Mon, 14 Dec 2026 17:56:39 -0000"
     }
   ]
 }
