@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 162465.66,
-      "change": -0.66,
-      "changeStr": "-0.66%"
+      "price": 163610,
+      "change": 0.7,
+      "changeStr": "\u002B0.70%"
     },
     {
       "symbol": "PETR4",
-      "price": 39.04,
-      "change": -1.29,
-      "changeStr": "-1.29%"
+      "price": 38.91,
+      "change": -0.33,
+      "changeStr": "-0.33%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.2,
-      "change": -0.5,
-      "changeStr": "-0.50%"
+      "price": 54.59,
+      "change": -1.11,
+      "changeStr": "-1.11%"
     },
     {
       "symbol": "ITUB4",
-      "price": 37.61,
-      "change": -1.9,
-      "changeStr": "-1.90%"
+      "price": 37.97,
+      "change": 0.96,
+      "changeStr": "\u002B0.96%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.49,
-      "change": -0.88,
-      "changeStr": "-0.88%"
+      "price": 13.81,
+      "change": 2.37,
+      "changeStr": "\u002B2.37%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.93,
-      "change": -0.93,
-      "changeStr": "-0.93%"
+      "price": 15.31,
+      "change": 2.55,
+      "changeStr": "\u002B2.55%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.81,
-      "change": 3.89,
-      "changeStr": "\u002B3.89%"
+      "price": 8.55,
+      "change": -2.95,
+      "changeStr": "-2.95%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.57,
-      "change": 0.19,
-      "changeStr": "\u002B0.19%"
+      "price": 15.51,
+      "change": -0.39,
+      "changeStr": "-0.39%"
     },
     {
       "symbol": "WEGE3",
-      "price": 46.54,
-      "change": -1.81,
-      "changeStr": "-1.81%"
+      "price": 46.67,
+      "change": 0.28,
+      "changeStr": "\u002B0.28%"
     }
   ],
   "news": [
     {
-      "title": "D\u00F3lar abre em alta, de olho em dados econ\u00F4micos",
+      "title": "Como a Argentina de Milei foi do \u0027crescimento sem emprego\u0027 \u00E0 recess\u00E3o sem emprego",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml",
-      "date": "Wed, 16 Dec 2026 12:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
+      "date": "Wed, 16 Dec 2026 20:50:19 -0000"
     },
     {
-      "title": "EUA n\u00E3o veem acordo entre Brasil, Canad\u00E1 e M\u00E9xico como amea\u00E7a comercial, diz negociador de Trump",
+      "title": "Justi\u00E7a prorroga at\u00E9 junho de 2027 suspens\u00E3o de cobran\u00E7as contra a Braskem",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml",
-      "date": "Wed, 16 Dec 2026 11:28:09 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/justica-prorroga-ate-junho-de-2027-suspensao-de-cobrancas-contra-a-braskem.ghtml",
+      "date": "Wed, 16 Dec 2026 20:24:49 -0000"
     },
     {
-      "title": "\u0027Conversamos com tradutor do celular\u0027: como trabalhadores chineses organizaram paralisa\u00E7\u00E3o nas obras da BYD na Bahia",
+      "title": "Muse, agente de IA da Meta, ganha voz em portugu\u00EAs no Brasil",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/conversamos-com-tradutor-do-celular-como-trabalhadores-chineses-organizaram-paralisacao-nas-obras-da-byd-na-bahia.ghtml",
-      "date": "Wed, 16 Dec 2026 10:52:55 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
+      "date": "Wed, 16 Dec 2026 19:01:31 -0000"
     },
     {
-      "title": "CEO da Nvidia\u00A0admite outros casos com\u00A0estrangeiras, diz ag\u00EAncia",
+      "title": "Pr\u00EAmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conhe\u00E7a os projetos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/ceo-da-nvidia-admite-outros-casos-com-estrangeiras-diz-agencia.ghtml",
-      "date": "Wed, 16 Dec 2026 09:53:57 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml",
+      "date": "Wed, 16 Dec 2026 19:00:01 -0000"
     },
     {
-      "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
+      "title": "Google pagar\u00E1 acordo de US$ 1 bilh\u00E3o e escolas dos EUA poder\u00E3o fazer buscas sem modo de IA",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
-      "date": "Wed, 16 Dec 2026 04:36:56 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+      "date": "Wed, 16 Dec 2026 17:06:13 -0000"
     },
     {
-      "title": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+      "title": "Cade aprova compra da Medley, gigante dos gen\u00E9ricos, pela dona da EMS, mas exige venda de dois medicamentos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
-      "date": "Wed, 16 Dec 2026 03:00:01 -0000"
+      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/16/cade-aprova-compra-da-medley-gigante-dos-genericos-pela-dona-da-ems-mas-exige-venda-de-dois-medicamentos.ghtml",
+      "date": "Wed, 16 Dec 2026 17:03:43 -0000"
     },
     {
-      "title": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+      "title": "Reino Unido anuncia taxa de 150 libras por ano a todas as fam\u00EDlias para financiar a BBC",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
-      "date": "Wed, 16 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/16/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-pela-bbc.ghtml",
+      "date": "Wed, 16 Dec 2026 16:07:10 -0000"
     },
     {
-      "title": "Novas contrata\u00E7\u00F5es, mais custos e funcion\u00E1rios mais satisfeitos: as experi\u00EAncias de empresas que j\u00E1 adotaram a 5x2",
+      "title": "Azul fecha parceria com Air France e KLM para ampliar conex\u00F5es entre Brasil e Europa",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-      "date": "Wed, 16 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
+      "date": "Wed, 16 Dec 2026 14:50:16 -0000"
     },
     {
-      "title": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
+      "title": "Dados de chaves PIX s\u00E3o expostos em sistema do MP do Paran\u00E1; senhas e saldos n\u00E3o foram afetados",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
-      "date": "Wed, 16 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/dados-chaves-pix-parana.ghtml",
+      "date": "Wed, 16 Dec 2026 14:35:37 -0000"
     },
     {
-      "title": "Escala 5x2 come\u00E7a a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+      "title": "Fim da escala 6x1: ministro do Trabalho diz que seria \u0027mesquinharia\u0027 empresa reduzir vale alimenta\u00E7\u00E3o ou refei\u00E7\u00E3o",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml",
-      "date": "Wed, 16 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml",
+      "date": "Wed, 16 Dec 2026 14:06:11 -0000"
     }
   ]
 }
