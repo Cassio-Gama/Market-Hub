@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 163550.44,
-      "change": -0.98,
-      "changeStr": "-0.98%"
+      "price": 162465.66,
+      "change": -0.66,
+      "changeStr": "-0.66%"
     },
     {
       "symbol": "PETR4",
-      "price": 39.55,
-      "change": -0.6,
-      "changeStr": "-0.60%"
+      "price": 39.04,
+      "change": -1.29,
+      "changeStr": "-1.29%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.48,
-      "change": -4.33,
-      "changeStr": "-4.33%"
+      "price": 55.2,
+      "change": -0.5,
+      "changeStr": "-0.50%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.34,
-      "change": -1.19,
-      "changeStr": "-1.19%"
+      "price": 37.61,
+      "change": -1.9,
+      "changeStr": "-1.90%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.61,
-      "change": -1.16,
-      "changeStr": "-1.16%"
+      "price": 13.49,
+      "change": -0.88,
+      "changeStr": "-0.88%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.07,
-      "change": -1.5,
-      "changeStr": "-1.50%"
+      "price": 14.93,
+      "change": -0.93,
+      "changeStr": "-0.93%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.48,
-      "change": -1.74,
-      "changeStr": "-1.74%"
+      "price": 8.81,
+      "change": 3.89,
+      "changeStr": "\u002B3.89%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.54,
+      "price": 15.57,
       "change": 0.19,
       "changeStr": "\u002B0.19%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.4,
-      "change": -0.17,
-      "changeStr": "-0.17%"
+      "price": 46.54,
+      "change": -1.81,
+      "changeStr": "-1.81%"
     }
   ],
   "news": [
     {
-      "title": "Crise do BRB: Durigan e Celina Le\u00E3o se re\u00FAnem com Banco Central, Caixa e FGC nesta ter\u00E7a; poss\u00EDvel solu\u00E7\u00E3o \u00E9 mantida em segredo",
+      "title": "Com prorroga\u00E7\u00E3o do G\u00E1s do Povo, C\u00E2mara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
-      "date": "Tue, 15 Dec 2026 03:00:01 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+      "date": "Tue, 15 Dec 2026 23:44:46 -0000"
     },
     {
-      "title": "Mais da metade dos brasileiros fecha o m\u00EAs sem dinheiro ou no vermelho, diz pesquisa",
+      "title": "Quem \u00E9 Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
-      "date": "Tue, 15 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml",
+      "date": "Tue, 15 Dec 2026 23:16:00 -0000"
     },
     {
-      "title": "Julgamento no STF sobre prazo para implementa\u00E7\u00E3o da escala 5x2 termina nesta ter\u00E7a-feira; placar \u00E9 de 4x0 por in\u00EDcio na quarta",
+      "title": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-      "date": "Tue, 15 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml",
+      "date": "Tue, 15 Dec 2026 23:04:53 -0000"
     },
     {
-      "title": "\u00DAltimo sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milh\u00F5es nesta ter\u00E7a; g1 transmite ao vivo",
+      "title": "Senado aprova projeto que amplia formas de retalia\u00E7\u00E3o a pa\u00EDses que adotarem medidas contra o Brasil",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
-      "date": "Tue, 15 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+      "date": "Tue, 15 Dec 2026 22:47:21 -0000"
     },
     {
-      "title": "Mercado Livre aumenta pre\u00E7o de assinaturas em at\u00E9 40%; veja quanto vai custar cada plano",
+      "title": "Gol informa vazamento de dados pessoais e de viagens de clientes ap\u00F3s falha de seguran\u00E7a",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
-      "date": "Mon, 14 Dec 2026 22:49:52 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/15/gol-confirma-acesso-indevido-a-dados-de-passageiros-e-alerta-para-risco-de-golpes.ghtml",
+      "date": "Tue, 15 Dec 2026 21:03:55 -0000"
     },
     {
-      "title": "Crise do BRB: governadora do DF se re\u00FAne com Durigan e Trabuco e fala em \u0027converg\u00EAncia\u0027 por \u0027solu\u00E7\u00E3o definitiva\u0027",
+      "title": "Brasil n\u00E3o assina declara\u00E7\u00E3o do G20 e diz que governo Trump omitiu \u0027temas relevantes\u0027",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
-      "date": "Mon, 14 Dec 2026 20:31:51 -0000"
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml",
+      "date": "Tue, 15 Dec 2026 20:10:23 -0000"
     },
     {
-      "title": "Voc\u00EA fala, a IA faz: OpenAI lan\u00E7a ferramenta que controla o computador por voz e promete ser 26 vezes mais r\u00E1pida que o ChatGPT",
+      "title": "Comiss\u00E3o do Congresso aprova medida provis\u00F3ria que cria o Desenrola Brasil 3.0",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
-      "date": "Mon, 14 Dec 2026 20:23:24 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/comissao-do-congresso-aprova-medida-provisoria-que-cria-o-desenrola-brasil-30.ghtml",
+      "date": "Tue, 15 Dec 2026 19:35:08 -0000"
     },
     {
-      "title": "Circle, dona da criptomoeda USDC, pede licen\u00E7a ao Banco Central para atuar no Brasil",
+      "title": "Escala 5x2 come\u00E7a a valer amanh\u00E3: veja perguntas e respostas sobre as novas regras",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
-      "date": "Mon, 14 Dec 2026 19:05:32 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml",
+      "date": "Tue, 15 Dec 2026 19:24:50 -0000"
     },
     {
-      "title": "\u0027Lista da vergonha\u0027, reuni\u00F5es em mandarim e mais: empresa chinesa \u00E9 alvo de a\u00E7\u00E3o de R$ 3 milh\u00F5es por ass\u00E9dio moral",
+      "title": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucr\u00E2nia, dizem OpenAI, Meta e Anthropic",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/lista-da-vergonha-multinacional-alvo-acao-assedio.ghtml",
-      "date": "Mon, 14 Dec 2026 18:25:30 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
+      "date": "Tue, 15 Dec 2026 18:20:02 -0000"
     },
     {
-      "title": "O testamento de Warren Buffett: da secret\u00E1ria \u00E0 parceira de cartas, veja quem dividir\u00E1 a fortuna",
+      "title": "Uni\u00E3o Europeia quer proibir demiss\u00F5es decididas por intelig\u00EAncia artificial",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/o-testamento-de-warren-buffett.ghtml",
-      "date": "Mon, 14 Dec 2026 17:56:39 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
+      "date": "Tue, 15 Dec 2026 18:04:59 -0000"
     }
   ]
 }
