@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 163610,
-      "change": 0.7,
-      "changeStr": "\u002B0.70%"
+      "price": 165432.94,
+      "change": 1.11,
+      "changeStr": "\u002B1.11%"
     },
     {
       "symbol": "PETR4",
-      "price": 38.91,
-      "change": -0.33,
-      "changeStr": "-0.33%"
+      "price": 39.83,
+      "change": 2.36,
+      "changeStr": "\u002B2.36%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.59,
-      "change": -1.11,
-      "changeStr": "-1.11%"
+      "price": 55.14,
+      "change": 1.01,
+      "changeStr": "\u002B1.01%"
     },
     {
       "symbol": "ITUB4",
-      "price": 37.97,
-      "change": 0.96,
-      "changeStr": "\u002B0.96%"
+      "price": 38.48,
+      "change": 1.34,
+      "changeStr": "\u002B1.34%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.81,
-      "change": 2.37,
-      "changeStr": "\u002B2.37%"
+      "price": 14.21,
+      "change": 2.9,
+      "changeStr": "\u002B2.90%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.31,
-      "change": 2.55,
-      "changeStr": "\u002B2.55%"
+      "price": 15.43,
+      "change": 0.78,
+      "changeStr": "\u002B0.78%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.55,
-      "change": -2.95,
-      "changeStr": "-2.95%"
+      "price": 8.98,
+      "change": 5.03,
+      "changeStr": "\u002B5.03%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.51,
-      "change": -0.39,
-      "changeStr": "-0.39%"
+      "price": 15.28,
+      "change": -1.48,
+      "changeStr": "-1.48%"
     },
     {
       "symbol": "WEGE3",
-      "price": 46.67,
-      "change": 0.28,
-      "changeStr": "\u002B0.28%"
+      "price": 47.17,
+      "change": 1.07,
+      "changeStr": "\u002B1.07%"
     }
   ],
   "news": [
     {
-      "title": "Cambuci, uvaia e grumixama: ci\u00EAncia tenta levar frutas nativas da Mata Atl\u00E2ntica para a mesa dos brasileiros",
+      "title": "Teto Simples Nacional: Durigan estima impacto de at\u00E9 R$ 100 bilh\u00F5es com amplia\u00E7\u00E3o do limite de faturamento",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/17/cambuci-uvaia-e-grumixama-ciencia-tenta-levar-frutas-nativas-da-mata-atlantica-para-a-mesa-dos-brasileiros.ghtml",
-      "date": "Thu, 17 Dec 2026 07:00:00 -0000"
+      "url": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
+      "date": "Thu, 17 Dec 2026 16:00:30 -0000"
     },
     {
-      "title": "Caso BYD: trabalhadores estrangeiros t\u00EAm os mesmos direitos que os brasileiros? Entenda",
+      "title": "Governo deve fechar 2026 com d\u00E9ficit de at\u00E9 R$ 60 bilh\u00F5es, estima Durigan",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/trabalhadores-estrangeiros-tem-os-mesmos-direitos-que-os-brasileiros-entenda.ghtml",
-      "date": "Thu, 17 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
+      "date": "Thu, 17 Dec 2026 15:25:08 -0000"
     },
     {
-      "title": "Consumidores pagar\u00E3o R$47,8 bilh\u00F5es em subs\u00EDdios na conta de energia el\u00E9trica em 2027; entenda ",
+      "title": "Banco Central n\u00E3o descarta \u0027risco de recess\u00E3o\u0027 na economia",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
-      "date": "Thu, 17 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
+      "date": "Thu, 17 Dec 2026 15:09:12 -0000"
     },
     {
-      "title": "Carro \u2018feito no Brasil\u2019 ou s\u00F3 montado aqui? Entenda nova etiqueta que vai revelar origem das pe\u00E7as",
+      "title": "Gal\u00EDpolo diz que solu\u00E7\u00E3o para crise do BRB deve priorizar clientes e credores",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
-      "date": "Thu, 17 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
+      "date": "Thu, 17 Dec 2026 13:55:51 -0000"
     },
     {
-      "title": "Vale-refei\u00E7\u00E3o, alimenta\u00E7\u00E3o e transporte v\u00E3o diminuir com a escala 5x2? Veja o que muda",
+      "title": "Gal\u00EDpolo diz que equilibrar contas p\u00FAblicas \u00E9 \u0027muito dif\u00EDcil\u0027, mas v\u00EA melhora ap\u00F3s pacotes fiscais",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
-      "date": "Thu, 17 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
+      "date": "Thu, 17 Dec 2026 13:55:42 -0000"
     },
     {
-      "title": "Justi\u00E7a dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil \u00E9 um dos maiores mercados",
+      "title": "\nFord do Brasil faz recall do SUV Territory por risco de inc\u00EAndio",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-      "date": "Wed, 16 Dec 2026 23:33:14 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
+      "date": "Thu, 17 Dec 2026 13:31:42 -0000"
     },
     {
-      "title": "Senado dos EUA aprova proibi\u00E7\u00E3o de carros chineses no pa\u00EDs at\u00E9 pelo menos 2042",
+      "title": "It\u00E1lia aprova lei que pro\u00EDbe acesso de menores de 13 anos \u00E0s redes sociais",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml",
-      "date": "Wed, 16 Dec 2026 23:14:23 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
+      "date": "Thu, 17 Dec 2026 13:28:16 -0000"
     },
     {
-      "title": "Camex prorroga por mais dois meses imposto de 12% de exporta\u00E7\u00E3o para petr\u00F3leo",
+      "title": "D\u00F3lar opera em queda, de olho em relat\u00F3rio do BC, petr\u00F3leo e cen\u00E1rio fiscal; Ibovespa sobe",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml",
-      "date": "Wed, 16 Dec 2026 23:12:26 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
+      "date": "Thu, 17 Dec 2026 12:00:23 -0000"
     },
     {
-      "title": "Como a Argentina de Milei foi do \u0027crescimento sem emprego\u0027 \u00E0 recess\u00E3o sem emprego",
+      "title": "Google lan\u00E7a Gemini Titanium, IA de ciberseguran\u00E7a que identificou mais de 100 falhas em 48 horas",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
-      "date": "Wed, 16 Dec 2026 20:50:19 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
+      "date": "Thu, 17 Dec 2026 11:59:51 -0000"
     },
     {
-      "title": "Justi\u00E7a prorroga at\u00E9 junho de 2027 suspens\u00E3o de cobran\u00E7as contra a Braskem",
+      "title": "BC decreta liquida\u00E7\u00E3o do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/16/justica-prorroga-ate-junho-de-2027-suspensao-de-cobrancas-contra-a-braskem.ghtml",
-      "date": "Wed, 16 Dec 2026 20:24:49 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+      "date": "Thu, 17 Dec 2026 11:43:04 -0000"
     }
   ]
 }
