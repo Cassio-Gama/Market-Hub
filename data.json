@@ -2,60 +2,72 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165432.94,
-      "change": 1.11,
-      "changeStr": "\u002B1.11%"
+      "price": 165039.45,
+      "change": 0.87,
+      "changeStr": "\u002B0.87%"
     },
     {
       "symbol": "PETR4",
-      "price": 39.83,
-      "change": 2.36,
-      "changeStr": "\u002B2.36%"
+      "price": 40.13,
+      "change": 3.14,
+      "changeStr": "\u002B3.14%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.14,
-      "change": 1.01,
-      "changeStr": "\u002B1.01%"
+      "price": 54.93,
+      "change": 0.62,
+      "changeStr": "\u002B0.62%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.48,
-      "change": 1.34,
-      "changeStr": "\u002B1.34%"
+      "price": 38.24,
+      "change": 0.71,
+      "changeStr": "\u002B0.71%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.21,
-      "change": 2.9,
-      "changeStr": "\u002B2.90%"
+      "price": 14.1,
+      "change": 2.1,
+      "changeStr": "\u002B2.10%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.43,
-      "change": 0.78,
-      "changeStr": "\u002B0.78%"
+      "price": 15.23,
+      "change": -0.52,
+      "changeStr": "-0.52%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.98,
-      "change": 5.03,
-      "changeStr": "\u002B5.03%"
+      "price": 8.8,
+      "change": 2.92,
+      "changeStr": "\u002B2.92%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.28,
-      "change": -1.48,
-      "changeStr": "-1.48%"
+      "price": 15.36,
+      "change": -0.97,
+      "changeStr": "-0.97%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.17,
-      "change": 1.07,
-      "changeStr": "\u002B1.07%"
+      "price": 47.24,
+      "change": 1.22,
+      "changeStr": "\u002B1.22%"
     }
   ],
   "news": [
+    {
+      "title": "Musk e SpaceX s\u00E3o processados ap\u00F3s Grok supostamente orientar homem endividado a cometer suic\u00EDdio",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
+      "date": "Thu, 17 Dec 2026 20:52:25 -0000"
+    },
+    {
+      "title": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para im\u00F3veis",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
+      "date": "Thu, 17 Dec 2026 20:41:25 -0000"
+    },
     {
       "title": "Teto Simples Nacional: Durigan estima impacto de at\u00E9 R$ 100 bilh\u00F5es com amplia\u00E7\u00E3o do limite de faturamento",
       "source": "G1 Economia",
@@ -99,22 +111,10 @@
       "date": "Thu, 17 Dec 2026 13:28:16 -0000"
     },
     {
-      "title": "D\u00F3lar opera em queda, de olho em relat\u00F3rio do BC, petr\u00F3leo e cen\u00E1rio fiscal; Ibovespa sobe",
+      "title": "D\u00F3lar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Gal\u00EDpolo no radar; Ibovespa sobe",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
       "date": "Thu, 17 Dec 2026 12:00:23 -0000"
-    },
-    {
-      "title": "Google lan\u00E7a Gemini Titanium, IA de ciberseguran\u00E7a que identificou mais de 100 falhas em 48 horas",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
-      "date": "Thu, 17 Dec 2026 11:59:51 -0000"
-    },
-    {
-      "title": "BC decreta liquida\u00E7\u00E3o do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
-      "date": "Thu, 17 Dec 2026 11:43:04 -0000"
     }
   ]
 }
