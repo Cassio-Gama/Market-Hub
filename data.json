@@ -2,60 +2,78 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 164883.53,
-      "change": -0.09,
-      "changeStr": "-0.09%"
+      "price": 165061.4,
+      "change": 0.02,
+      "changeStr": "\u002B0.02%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.65,
-      "change": 1.4,
-      "changeStr": "\u002B1.40%"
+      "price": 40.69,
+      "change": 1.5,
+      "changeStr": "\u002B1.50%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.05,
-      "change": -0.09,
-      "changeStr": "-0.09%"
+      "price": 55.02,
+      "change": -0.15,
+      "changeStr": "-0.15%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.4,
-      "change": 0.23,
-      "changeStr": "\u002B0.23%"
+      "price": 38.39,
+      "change": 0.21,
+      "changeStr": "\u002B0.21%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.15,
-      "change": 0.35,
-      "changeStr": "\u002B0.35%"
+      "price": 14.2,
+      "change": 0.71,
+      "changeStr": "\u002B0.71%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.01,
-      "change": -1.05,
-      "changeStr": "-1.05%"
+      "price": 15.13,
+      "change": -0.26,
+      "changeStr": "-0.26%"
     },
     {
       "symbol": "MGLU3",
-      "price": 9.08,
-      "change": 3.18,
-      "changeStr": "\u002B3.18%"
+      "price": 8.95,
+      "change": 1.7,
+      "changeStr": "\u002B1.70%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.85,
-      "change": -3.13,
-      "changeStr": "-3.13%"
+      "price": 14.88,
+      "change": -2.94,
+      "changeStr": "-2.94%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.22,
-      "change": 0.47,
-      "changeStr": "\u002B0.47%"
+      "price": 47.31,
+      "change": 0.66,
+      "changeStr": "\u002B0.66%"
     }
   ],
   "news": [
+    {
+      "title": "Bradesco confirma Alexandre Gl\u00FCher como substituto de Trabuco na presid\u00EAncia do conselho",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml",
+      "date": "Fri, 18 Dec 2026 22:17:47 -0000"
+    },
+    {
+      "title": "Demora na regulamenta\u00E7\u00E3o do Redata amea\u00E7a US$ 15 bilh\u00F5es em investimentos em data centers no Brasil",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
+      "date": "Fri, 18 Dec 2026 21:40:12 -0000"
+    },
+    {
+      "title": "Como d\u00EDvida recorde do M\u00E9xico se compara \u00E0 do Brasil e outros pa\u00EDses da Am\u00E9rica Latina",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+      "date": "Fri, 18 Dec 2026 20:25:52 -0000"
+    },
     {
       "title": "EUA colocam unidade da Megaspeed, piv\u00F4 de esc\u00E2ndalo da Nvidia, em lista de restri\u00E7\u00F5es",
       "source": "G1 Economia",
@@ -97,24 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
       "date": "Fri, 18 Dec 2026 14:30:00 -0000"
-    },
-    {
-      "title": "Arrecada\u00E7\u00E3o federal sobe para R$ 253,9 bilh\u00F5es em novembro, recorde para este m\u00EAs",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
-      "date": "Fri, 18 Dec 2026 14:00:01 -0000"
-    },
-    {
-      "title": "Duplica\u00E7\u00E3o da BR-262 no ES come\u00E7a por trecho entre Marechal Floriano e Pedra Azul; projeto prev\u00EA viadutos e pontes",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/duplicacao-da-br-262-no-es-comeca-por-trecho-entre-marechal-floriano-e-pedra-azul-projeto-preve-viadutos-e-pontes.ghtml",
-      "date": "Fri, 18 Dec 2026 13:55:29 -0000"
-    },
-    {
-      "title": "Brasil assina acordo com a Saab para compra de mais 16 ca\u00E7as Gripen por US$ 2,2 bilh\u00F5es",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml",
-      "date": "Fri, 18 Dec 2026 13:52:49 -0000"
     }
   ]
 }
