@@ -2,60 +2,90 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 164166.8,
-      "change": -0.52,
-      "changeStr": "-0.52%"
+      "price": 164883.53,
+      "change": -0.09,
+      "changeStr": "-0.09%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.36,
-      "change": 0.67,
-      "changeStr": "\u002B0.67%"
+      "price": 40.65,
+      "change": 1.4,
+      "changeStr": "\u002B1.40%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.72,
-      "change": -0.69,
-      "changeStr": "-0.69%"
+      "price": 55.05,
+      "change": -0.09,
+      "changeStr": "-0.09%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.06,
-      "change": -0.65,
-      "changeStr": "-0.65%"
+      "price": 38.4,
+      "change": 0.23,
+      "changeStr": "\u002B0.23%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.01,
-      "change": -0.64,
-      "changeStr": "-0.64%"
+      "price": 14.15,
+      "change": 0.35,
+      "changeStr": "\u002B0.35%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.05,
-      "change": -0.79,
-      "changeStr": "-0.79%"
+      "price": 15.01,
+      "change": -1.05,
+      "changeStr": "-1.05%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.97,
-      "change": 1.93,
-      "changeStr": "\u002B1.93%"
+      "price": 9.08,
+      "change": 3.18,
+      "changeStr": "\u002B3.18%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.86,
-      "change": -3.07,
-      "changeStr": "-3.07%"
+      "price": 14.85,
+      "change": -3.13,
+      "changeStr": "-3.13%"
     },
     {
       "symbol": "WEGE3",
-      "price": 46.72,
-      "change": -0.6,
-      "changeStr": "-0.60%"
+      "price": 47.22,
+      "change": 0.47,
+      "changeStr": "\u002B0.47%"
     }
   ],
   "news": [
+    {
+      "title": "EUA colocam unidade da Megaspeed, piv\u00F4 de esc\u00E2ndalo da Nvidia, em lista de restri\u00E7\u00F5es",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
+      "date": "Fri, 18 Dec 2026 19:26:46 -0000"
+    },
+    {
+      "title": "D\u00EDvida p\u00FAblica pode chegar a R$ 11,5 trilh\u00F5es em 2027, prev\u00EA Tesouro Nacional",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+      "date": "Fri, 18 Dec 2026 17:57:36 -0000"
+    },
+    {
+      "title": "Ao lado de Trabuco, Lula diz que ningu\u00E9m pode gastar mais do que ganha: \u2018Se errar no c\u00E1lculo, quem paga \u00E9 o povo brasileiro\u0027",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
+      "date": "Fri, 18 Dec 2026 16:21:14 -0000"
+    },
+    {
+      "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicl\u00E1veis",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
+      "date": "Fri, 18 Dec 2026 15:45:25 -0000"
+    },
+    {
+      "title": "Ra\u00EDzen conclui recupera\u00E7\u00E3o extrajudicial de R$ 61,4 bilh\u00F5es e prepara divis\u00E3o de neg\u00F3cios",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
+      "date": "Fri, 18 Dec 2026 15:28:45 -0000"
+    },
     {
       "title": "Mega da Virada 2026: at\u00E9 que dia e hor\u00E1rio \u00E9 poss\u00EDvel apostar?",
       "source": "G1 Economia",
@@ -85,36 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml",
       "date": "Fri, 18 Dec 2026 13:52:49 -0000"
-    },
-    {
-      "title": "D\u00F3lar abre em leve alta, com dados do setor externo e quadro fiscal no radar",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
-      "date": "Fri, 18 Dec 2026 12:14:39 -0000"
-    },
-    {
-      "title": "Sal\u00E1rio m\u00EDnimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benef\u00EDcios",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
-      "date": "Fri, 18 Dec 2026 12:08:12 -0000"
-    },
-    {
-      "title": "Como cultivar hortali\u00E7as em sistema de hidroponia",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/18/como-cultivar-hortalicas-em-sistema-de-hidroponia.ghtml",
-      "date": "Fri, 18 Dec 2026 11:47:17 -0000"
-    },
-    {
-      "title": "Governo confirma sal\u00E1rio m\u00EDnimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
-      "date": "Fri, 18 Dec 2026 11:29:35 -0000"
-    },
-    {
-      "title": "Banco Central do Jap\u00E3o eleva taxa de juros ao maior n\u00EDvel em 31 anos",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/banco-do-japao-eleva-taxa-de-juros-ao-maior-nivel-em-31-anos.ghtml",
-      "date": "Fri, 18 Dec 2026 11:22:06 -0000"
     }
   ]
 }
