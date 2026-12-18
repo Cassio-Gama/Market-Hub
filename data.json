@@ -2,27 +2,27 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165039.45,
+      "price": 165026.19,
       "change": 0.87,
       "changeStr": "\u002B0.87%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.13,
-      "change": 3.14,
-      "changeStr": "\u002B3.14%"
+      "price": 40.09,
+      "change": 3.03,
+      "changeStr": "\u002B3.03%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.93,
-      "change": 0.62,
-      "changeStr": "\u002B0.62%"
+      "price": 55.1,
+      "change": 0.93,
+      "changeStr": "\u002B0.93%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.24,
-      "change": 0.71,
-      "changeStr": "\u002B0.71%"
+      "price": 38.31,
+      "change": 0.9,
+      "changeStr": "\u002B0.90%"
     },
     {
       "symbol": "BBDC4",
@@ -32,9 +32,9 @@
     },
     {
       "symbol": "BBAS3",
-      "price": 15.23,
-      "change": -0.52,
-      "changeStr": "-0.52%"
+      "price": 15.17,
+      "change": -0.91,
+      "changeStr": "-0.91%"
     },
     {
       "symbol": "MGLU3",
@@ -44,18 +44,30 @@
     },
     {
       "symbol": "ABEV3",
-      "price": 15.36,
-      "change": -0.97,
-      "changeStr": "-0.97%"
+      "price": 15.33,
+      "change": -1.16,
+      "changeStr": "-1.16%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.24,
-      "change": 1.22,
-      "changeStr": "\u002B1.22%"
+      "price": 47,
+      "change": 0.71,
+      "changeStr": "\u002B0.71%"
     }
   ],
   "news": [
+    {
+      "title": "Mark Zuckerberg e Priscilla Chan t\u00EAm quarto filho; beb\u00EA se chama Leo",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
+      "date": "Thu, 17 Dec 2026 22:10:02 -0000"
+    },
+    {
+      "title": "Inframerica d\u00E1 \u00FAnico lance, vence leil\u00E3o e mant\u00E9m administra\u00E7\u00E3o do Aeroporto de Bras\u00EDlia",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
+      "date": "Thu, 17 Dec 2026 21:10:21 -0000"
+    },
     {
       "title": "Musk e SpaceX s\u00E3o processados ap\u00F3s Grok supostamente orientar homem endividado a cometer suic\u00EDdio",
       "source": "G1 Economia",
@@ -103,18 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
       "date": "Thu, 17 Dec 2026 13:31:42 -0000"
-    },
-    {
-      "title": "It\u00E1lia aprova lei que pro\u00EDbe acesso de menores de 13 anos \u00E0s redes sociais",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
-      "date": "Thu, 17 Dec 2026 13:28:16 -0000"
-    },
-    {
-      "title": "D\u00F3lar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Gal\u00EDpolo no radar; Ibovespa sobe",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
-      "date": "Thu, 17 Dec 2026 12:00:23 -0000"
     }
   ]
 }
