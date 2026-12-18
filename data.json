@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165026.19,
-      "change": 0.87,
-      "changeStr": "\u002B0.87%"
+      "price": 164166.8,
+      "change": -0.52,
+      "changeStr": "-0.52%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.09,
-      "change": 3.03,
-      "changeStr": "\u002B3.03%"
+      "price": 40.36,
+      "change": 0.67,
+      "changeStr": "\u002B0.67%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.1,
-      "change": 0.93,
-      "changeStr": "\u002B0.93%"
+      "price": 54.72,
+      "change": -0.69,
+      "changeStr": "-0.69%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.31,
-      "change": 0.9,
-      "changeStr": "\u002B0.90%"
+      "price": 38.06,
+      "change": -0.65,
+      "changeStr": "-0.65%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.1,
-      "change": 2.1,
-      "changeStr": "\u002B2.10%"
+      "price": 14.01,
+      "change": -0.64,
+      "changeStr": "-0.64%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.17,
-      "change": -0.91,
-      "changeStr": "-0.91%"
+      "price": 15.05,
+      "change": -0.79,
+      "changeStr": "-0.79%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.8,
-      "change": 2.92,
-      "changeStr": "\u002B2.92%"
+      "price": 8.97,
+      "change": 1.93,
+      "changeStr": "\u002B1.93%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.33,
-      "change": -1.16,
-      "changeStr": "-1.16%"
+      "price": 14.86,
+      "change": -3.07,
+      "changeStr": "-3.07%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47,
-      "change": 0.71,
-      "changeStr": "\u002B0.71%"
+      "price": 46.72,
+      "change": -0.6,
+      "changeStr": "-0.60%"
     }
   ],
   "news": [
     {
-      "title": "\u0027Feito com carinho\u0027: tender de Natal tem preparo diferente dos presuntos cru e cozido; entenda",
+      "title": "Mega da Virada 2026: at\u00E9 que dia e hor\u00E1rio \u00E9 poss\u00EDvel apostar?",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/18/feito-com-carinho-tender-de-natal-tem-preparo-diferente-dos-presuntos-cru-e-cozido-entenda.ghtml",
-      "date": "Fri, 18 Dec 2026 06:00:54 -0000"
+      "url": "https://g1.globo.com/loterias/noticia/2026/12/18/mega-da-virada-2026-ate-que-dia-e-horario-e-possivel-apostar.ghtml",
+      "date": "Fri, 18 Dec 2026 14:42:09 -0000"
     },
     {
-      "title": "13\u00BA sal\u00E1rio: prazo para pagamento da 2\u00AA parcela termina hoje; calculadora mostra o valor a receber",
+      "title": "Ajuste gradual das contas p\u00FAblicas n\u00E3o seria suficiente para conter alta na d\u00EDvida, estima \u00F3rg\u00E3o do Senado",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
-      "date": "Fri, 18 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
+      "date": "Fri, 18 Dec 2026 14:30:00 -0000"
     },
     {
-      "title": "Recebeu o 13\u00BA sal\u00E1rio? Veja como organizar as d\u00EDvidas e as despesas de in\u00EDcio de ano",
+      "title": "Arrecada\u00E7\u00E3o federal sobe para R$ 253,9 bilh\u00F5es em novembro, recorde para este m\u00EAs",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/recebeu-o-13o-salario-veja-como-organizar-as-dividas-e-as-despesas-de-inicio-de-ano.ghtml",
-      "date": "Fri, 18 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
+      "date": "Fri, 18 Dec 2026 14:00:01 -0000"
     },
     {
-      "title": "Vorcaro pede para participar de concilia\u00E7\u00F5es sobre restitui\u00E7\u00E3o do BRB e diz ser credor do banco \u2013 e n\u00E3o devedor",
+      "title": "Duplica\u00E7\u00E3o da BR-262 no ES come\u00E7a por trecho entre Marechal Floriano e Pedra Azul; projeto prev\u00EA viadutos e pontes",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml",
-      "date": "Fri, 18 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/duplicacao-da-br-262-no-es-comeca-por-trecho-entre-marechal-floriano-e-pedra-azul-projeto-preve-viadutos-e-pontes.ghtml",
+      "date": "Fri, 18 Dec 2026 13:55:29 -0000"
     },
     {
-      "title": "Mark Zuckerberg e Priscilla Chan t\u00EAm quarto filho; beb\u00EA se chama Leo",
+      "title": "Brasil assina acordo com a Saab para compra de mais 16 ca\u00E7as Gripen por US$ 2,2 bilh\u00F5es",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
-      "date": "Thu, 17 Dec 2026 22:10:02 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml",
+      "date": "Fri, 18 Dec 2026 13:52:49 -0000"
     },
     {
-      "title": "Inframerica d\u00E1 \u00FAnico lance, vence leil\u00E3o e mant\u00E9m administra\u00E7\u00E3o do Aeroporto de Bras\u00EDlia",
+      "title": "D\u00F3lar abre em leve alta, com dados do setor externo e quadro fiscal no radar",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
-      "date": "Thu, 17 Dec 2026 21:10:21 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
+      "date": "Fri, 18 Dec 2026 12:14:39 -0000"
     },
     {
-      "title": "Musk e SpaceX s\u00E3o processados ap\u00F3s Grok supostamente orientar homem endividado a cometer suic\u00EDdio",
+      "title": "Sal\u00E1rio m\u00EDnimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benef\u00EDcios",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
-      "date": "Thu, 17 Dec 2026 20:52:25 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
+      "date": "Fri, 18 Dec 2026 12:08:12 -0000"
     },
     {
-      "title": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para im\u00F3veis",
+      "title": "Como cultivar hortali\u00E7as em sistema de hidroponia",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
-      "date": "Thu, 17 Dec 2026 20:41:25 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/18/como-cultivar-hortalicas-em-sistema-de-hidroponia.ghtml",
+      "date": "Fri, 18 Dec 2026 11:47:17 -0000"
     },
     {
-      "title": "Teto Simples Nacional: Durigan estima impacto de at\u00E9 R$ 100 bilh\u00F5es com amplia\u00E7\u00E3o do limite de faturamento",
+      "title": "Governo confirma sal\u00E1rio m\u00EDnimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
-      "date": "Thu, 17 Dec 2026 16:00:30 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
+      "date": "Fri, 18 Dec 2026 11:29:35 -0000"
     },
     {
-      "title": "Governo deve fechar 2026 com d\u00E9ficit de at\u00E9 R$ 60 bilh\u00F5es, estima Durigan",
+      "title": "Banco Central do Jap\u00E3o eleva taxa de juros ao maior n\u00EDvel em 31 anos",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
-      "date": "Thu, 17 Dec 2026 15:25:08 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/banco-do-japao-eleva-taxa-de-juros-ao-maior-nivel-em-31-anos.ghtml",
+      "date": "Fri, 18 Dec 2026 11:22:06 -0000"
     }
   ]
 }
