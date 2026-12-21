@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165061.4,
-      "change": 0.02,
-      "changeStr": "\u002B0.02%"
+      "price": 165618.8,
+      "change": 0.34,
+      "changeStr": "\u002B0.34%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.69,
-      "change": 1.5,
-      "changeStr": "\u002B1.50%"
+      "price": 40.85,
+      "change": 0.39,
+      "changeStr": "\u002B0.39%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.02,
-      "change": -0.15,
-      "changeStr": "-0.15%"
+      "price": 54.49,
+      "change": -0.96,
+      "changeStr": "-0.96%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.39,
-      "change": 0.21,
-      "changeStr": "\u002B0.21%"
+      "price": 38.65,
+      "change": 0.68,
+      "changeStr": "\u002B0.68%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.2,
-      "change": 0.71,
-      "changeStr": "\u002B0.71%"
+      "price": 14.22,
+      "change": 0.14,
+      "changeStr": "\u002B0.14%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.13,
-      "change": -0.26,
-      "changeStr": "-0.26%"
+      "price": 15.18,
+      "change": 0.33,
+      "changeStr": "\u002B0.33%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.95,
-      "change": 1.7,
-      "changeStr": "\u002B1.70%"
+      "price": 8.84,
+      "change": -1.23,
+      "changeStr": "-1.23%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.88,
-      "change": -2.94,
-      "changeStr": "-2.94%"
+      "price": 14.93,
+      "change": 0.34,
+      "changeStr": "\u002B0.34%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.31,
-      "change": 0.66,
-      "changeStr": "\u002B0.66%"
+      "price": 47.23,
+      "change": -0.17,
+      "changeStr": "-0.17%"
     }
   ],
   "news": [
     {
-      "title": "O tamanho do Brasil na geopol\u00EDtica do agro - O Assunto #1870",
+      "title": "PIX bate novo recorde e registra 331,3 milh\u00F5es de transa\u00E7\u00F5es em um \u00FAnico dia",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml",
-      "date": "Mon, 21 Dec 2026 03:30:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+      "date": "Mon, 21 Dec 2026 13:30:27 -0000"
     },
     {
-      "title": "Receita Federal abre inscri\u00E7\u00F5es para concurso com sal\u00E1rios de at\u00E9 R$ 22,9 mil; veja como participar",
+      "title": "Economistas do mercado financeiro reduzem proje\u00E7\u00E3o do PIB de 2026 de 1,70% para 1,69%",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml",
-      "date": "Mon, 21 Dec 2026 03:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
+      "date": "Mon, 21 Dec 2026 13:12:50 -0000"
     },
     {
-      "title": "\u0027Vingadores: Doutor Destino\u0027 ignora cr\u00EDticas ruins e bate recorde hist\u00F3rico de bilheteria global",
+      "title": "Acionistas da Nvidia cobram mudan\u00E7as no conselho e explica\u00E7\u00F5es sobre influ\u00EAncia pol\u00EDtica",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
-      "date": "Sun, 20 Dec 2026 18:05:14 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
+      "date": "Mon, 21 Dec 2026 12:34:23 -0000"
     },
     {
-      "title": "Projetos com cavalos ajudam crian\u00E7as e jovens na regi\u00E3o de Presidente Prudente",
+      "title": "D\u00F3lar e Ibovespa operam em alta, com adiamento da reforma tribut\u00E1ria e quadro fiscal brasileiro no radar",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml",
-      "date": "Sun, 20 Dec 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
+      "date": "Mon, 21 Dec 2026 12:00:27 -0000"
     },
     {
-      "title": "Produtores rurais da regi\u00E3o de Rio Preto apostam em inova\u00E7\u00F5es para aumentar os lucros",
+      "title": "Fam\u00EDlias mais ricas do mundo em 2026 concentram mais de R$ 14 trilh\u00F5es; veja ranking",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml",
-      "date": "Sun, 20 Dec 2026 10:30:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/familias-mais-ricas-do-mundo-ranking-2026.ghtml",
+      "date": "Mon, 21 Dec 2026 11:26:25 -0000"
     },
     {
-      "title": "LCI, LCA e outros perdem isen\u00E7\u00E3o de Imposto de Renda em 2027; veja o que muda nos investimentos",
+      "title": "Como uma pequena cidade rica em terras raras no interior de Goi\u00E1s virou pe\u00E7a-chave da disputa global entre EUA e China",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
-      "date": "Sun, 20 Dec 2026 08:00:00 -0000"
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/21/como-uma-pequena-cidade-rica-em-terras-raras-no-interior-de-goias-virou-peca-chave-da-disputa-global-entre-eua-e-china.ghtml",
+      "date": "Mon, 21 Dec 2026 10:33:59 -0000"
     },
     {
-      "title": "\u0027Voc\u00EA aluga por R$ 5 mil por m\u00EAs\u0027: g1 visita im\u00F3veis sociais em SP anunciados acima do teto legal",
+      "title": "ANPD publica edital de concurso com 50 vagas e sal\u00E1rios de R$ 17,7 mil; veja como participar",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
-      "date": "Sun, 20 Dec 2026 08:00:00 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/anpd-publica-edital-de-concurso-veja-como-participar.ghtml",
+      "date": "Mon, 21 Dec 2026 10:20:31 -0000"
     },
     {
-      "title": "Macho vira salsicha, f\u00EAmea vai \u00E0 ceia: entenda por que o peru de Natal \u00E9, na verdade, uma perua",
+      "title": "Reforma Tribut\u00E1ria: adiamento pode ter impacto fiscal de at\u00E9 R$11,3 bi, segundo governo",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/macho-vira-salsicha-femea-vai-a-ceia-entenda-por-que-o-peru-de-natal-e-na-verdade-uma-perua.ghtml",
-      "date": "Sun, 20 Dec 2026 07:00:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+      "date": "Mon, 21 Dec 2026 10:00:00 -0000"
     },
     {
-      "title": "Fim da \u0027taxa das blusinhas\u0027 favorece Shein e Shopee no Brasil em meio a restri\u00E7\u00F5es nos EUA e na Europa",
+      "title": "Casas Bahia tem preju\u00EDzo de quase R$ 4,5 bilh\u00F5es no 3\u00BA trimestre",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml",
-      "date": "Sun, 20 Dec 2026 07:00:00 -0000"
+      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/21/casas-bahia-tem-prejuizo-de-quase-r-45-bilhoes-no-3o-trimestre.ghtml",
+      "date": "Mon, 21 Dec 2026 09:54:20 -0000"
     },
     {
-      "title": "V\u00CDDEO: Cadillac Lyriq prova que \u00E9 poss\u00EDvel buscar inspira\u00E7\u00E3o no passado sem ser brega",
+      "title": "Nove pessoas s\u00E3o indiciadas por ataque hacker milion\u00E1rio a banco franc\u00EAs",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/20/cadillac-lyriq.ghtml",
-      "date": "Sun, 20 Dec 2026 07:00:00 -0000"
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
+      "date": "Mon, 21 Dec 2026 09:45:30 -0000"
     }
   ]
 }
