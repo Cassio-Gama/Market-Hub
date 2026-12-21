@@ -2,68 +2,104 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165618.8,
-      "change": 0.34,
-      "changeStr": "\u002B0.34%"
+      "price": 167388.4,
+      "change": 1.41,
+      "changeStr": "\u002B1.41%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.85,
-      "change": 0.39,
-      "changeStr": "\u002B0.39%"
+      "price": 41.57,
+      "change": 2.16,
+      "changeStr": "\u002B2.16%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.49,
-      "change": -0.96,
-      "changeStr": "-0.96%"
+      "price": 55.75,
+      "change": 1.33,
+      "changeStr": "\u002B1.33%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.65,
-      "change": 0.68,
-      "changeStr": "\u002B0.68%"
+      "price": 39.17,
+      "change": 2.03,
+      "changeStr": "\u002B2.03%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.22,
-      "change": 0.14,
-      "changeStr": "\u002B0.14%"
+      "price": 14.2,
+      "change": 0,
+      "changeStr": "\u002B0.00%"
     },
     {
       "symbol": "BBAS3",
-      "price": 15.18,
-      "change": 0.33,
-      "changeStr": "\u002B0.33%"
+      "price": 14.93,
+      "change": -1.32,
+      "changeStr": "-1.32%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.84,
-      "change": -1.23,
-      "changeStr": "-1.23%"
+      "price": 8.83,
+      "change": -1.34,
+      "changeStr": "-1.34%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.93,
-      "change": 0.34,
-      "changeStr": "\u002B0.34%"
+      "price": 15.04,
+      "change": 1.08,
+      "changeStr": "\u002B1.08%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.23,
-      "change": -0.17,
-      "changeStr": "-0.17%"
+      "price": 47.64,
+      "change": 0.7,
+      "changeStr": "\u002B0.70%"
     }
   ],
   "news": [
     {
-      "title": "PIX bate novo recorde e registra 331,3 milh\u00F5es de transa\u00E7\u00F5es em um \u00FAnico dia",
+      "title": "STF julga data de entrada em vigor da reforma tribut\u00E1ria; Fux acompanha Toffoli pelo adiamento  para 1\u00BA de mar\u00E7o de 2027",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+      "date": "Mon, 21 Dec 2026 21:15:20 -0000"
+    },
+    {
+      "title": "Petr\u00F3leo fecha em alta, com mercado dividido entre excesso de oferta e tens\u00F5es no Oriente M\u00E9dio",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml",
+      "date": "Mon, 21 Dec 2026 21:04:16 -0000"
+    },
+    {
+      "title": "Novo presidente do conselho do Bradesco prev\u00EA 2027 desafiador e diz que Trabuco \u0027n\u00E3o ter\u00E1 vida f\u00E1cil\u0027 na Fazenda",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "date": "Mon, 21 Dec 2026 19:25:02 -0000"
+    },
+    {
+      "title": "Ap\u00F3s falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avan\u00E7ados",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+      "date": "Mon, 21 Dec 2026 17:43:47 -0000"
+    },
+    {
+      "title": "Toffoli homologa adiamento da reforma tribut\u00E1ria para 1\u00BA de mar\u00E7o de 2027; decis\u00E3o vai ao plen\u00E1rio do STF",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+      "date": "Mon, 21 Dec 2026 17:00:12 -0000"
+    },
+    {
+      "title": "Regulamenta\u00E7\u00E3o da IA: vota\u00E7\u00E3o na C\u00E2mara \u00E9 adiada para fevereiro de 2027",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
+      "date": "Mon, 21 Dec 2026 16:35:49 -0000"
+    },
+    {
+      "title": "PIX bate novo recorde com 331,3 milh\u00F5es de transa\u00E7\u00F5es em um \u00FAnico dia",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
       "date": "Mon, 21 Dec 2026 13:30:27 -0000"
     },
     {
-      "title": "Economistas do mercado financeiro reduzem proje\u00E7\u00E3o do PIB de 2026 de 1,70% para 1,69%",
+      "title": "Boletim Focus: mercado reduz proje\u00E7\u00E3o do PIB de 2026 de 1,70% para 1,69%",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
       "date": "Mon, 21 Dec 2026 13:12:50 -0000"
@@ -75,46 +111,10 @@
       "date": "Mon, 21 Dec 2026 12:34:23 -0000"
     },
     {
-      "title": "D\u00F3lar e Ibovespa operam em alta, com adiamento da reforma tribut\u00E1ria e quadro fiscal brasileiro no radar",
+      "title": "D\u00F3lar e Ibovespa sobem com poss\u00EDvel adiamento da reforma tribut\u00E1ria no radar",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
       "date": "Mon, 21 Dec 2026 12:00:27 -0000"
-    },
-    {
-      "title": "Fam\u00EDlias mais ricas do mundo em 2026 concentram mais de R$ 14 trilh\u00F5es; veja ranking",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/familias-mais-ricas-do-mundo-ranking-2026.ghtml",
-      "date": "Mon, 21 Dec 2026 11:26:25 -0000"
-    },
-    {
-      "title": "Como uma pequena cidade rica em terras raras no interior de Goi\u00E1s virou pe\u00E7a-chave da disputa global entre EUA e China",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/21/como-uma-pequena-cidade-rica-em-terras-raras-no-interior-de-goias-virou-peca-chave-da-disputa-global-entre-eua-e-china.ghtml",
-      "date": "Mon, 21 Dec 2026 10:33:59 -0000"
-    },
-    {
-      "title": "ANPD publica edital de concurso com 50 vagas e sal\u00E1rios de R$ 17,7 mil; veja como participar",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/anpd-publica-edital-de-concurso-veja-como-participar.ghtml",
-      "date": "Mon, 21 Dec 2026 10:20:31 -0000"
-    },
-    {
-      "title": "Reforma Tribut\u00E1ria: adiamento pode ter impacto fiscal de at\u00E9 R$11,3 bi, segundo governo",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
-      "date": "Mon, 21 Dec 2026 10:00:00 -0000"
-    },
-    {
-      "title": "Casas Bahia tem preju\u00EDzo de quase R$ 4,5 bilh\u00F5es no 3\u00BA trimestre",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/21/casas-bahia-tem-prejuizo-de-quase-r-45-bilhoes-no-3o-trimestre.ghtml",
-      "date": "Mon, 21 Dec 2026 09:54:20 -0000"
-    },
-    {
-      "title": "Nove pessoas s\u00E3o indiciadas por ataque hacker milion\u00E1rio a banco franc\u00EAs",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
-      "date": "Mon, 21 Dec 2026 09:45:30 -0000"
     }
   ]
 }
