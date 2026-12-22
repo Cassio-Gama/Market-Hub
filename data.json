@@ -57,7 +57,19 @@
   ],
   "news": [
     {
-      "title": "STF julga data de entrada em vigor da reforma tribut\u00E1ria; Fux acompanha Toffoli pelo adiamento  para 1\u00BA de mar\u00E7o de 2027",
+      "title": "INSS inicia pagamento de benef\u00EDcios de dezembro; veja calend\u00E1rio",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/inss-inicia-pagamento-de-beneficios-de-dezembro-veja-calendario.ghtml",
+      "date": "Tue, 22 Dec 2026 03:00:00 -0000"
+    },
+    {
+      "title": "Presidente do Senado chama restri\u00E7\u00E3o da UE \u00E0 carne brasileira de \u0027injustific\u00E1vel\u0027 e defende rea\u00E7\u00E3o",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml",
+      "date": "Mon, 21 Dec 2026 23:47:33 -0000"
+    },
+    {
+      "title": "Dino leva julgamento sobre reforma tribut\u00E1ria ao plen\u00E1rio f\u00EDsico; adiamento de Toffoli para mar\u00E7o de 2027 segue valendo",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
       "date": "Mon, 21 Dec 2026 21:15:20 -0000"
@@ -103,18 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
       "date": "Mon, 21 Dec 2026 13:12:50 -0000"
-    },
-    {
-      "title": "Acionistas da Nvidia cobram mudan\u00E7as no conselho e explica\u00E7\u00F5es sobre influ\u00EAncia pol\u00EDtica",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
-      "date": "Mon, 21 Dec 2026 12:34:23 -0000"
-    },
-    {
-      "title": "D\u00F3lar e Ibovespa sobem com poss\u00EDvel adiamento da reforma tribut\u00E1ria no radar",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
-      "date": "Mon, 21 Dec 2026 12:00:27 -0000"
     }
   ]
 }
