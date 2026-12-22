@@ -2,60 +2,78 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 167388.4,
-      "change": 1.41,
-      "changeStr": "\u002B1.41%"
+      "price": 165462.16,
+      "change": -1.15,
+      "changeStr": "-1.15%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.57,
-      "change": 2.16,
-      "changeStr": "\u002B2.16%"
+      "price": 40.68,
+      "change": -2.14,
+      "changeStr": "-2.14%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.75,
-      "change": 1.33,
-      "changeStr": "\u002B1.33%"
+      "price": 54.65,
+      "change": -1.97,
+      "changeStr": "-1.97%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.17,
-      "change": 2.03,
-      "changeStr": "\u002B2.03%"
+      "price": 38.63,
+      "change": -1.38,
+      "changeStr": "-1.38%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.2,
-      "change": 0,
-      "changeStr": "\u002B0.00%"
+      "price": 14.02,
+      "change": -1.27,
+      "changeStr": "-1.27%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.93,
-      "change": -1.32,
-      "changeStr": "-1.32%"
+      "price": 14.53,
+      "change": -2.68,
+      "changeStr": "-2.68%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.83,
-      "change": -1.34,
-      "changeStr": "-1.34%"
+      "price": 8.75,
+      "change": -0.91,
+      "changeStr": "-0.91%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.04,
-      "change": 1.08,
-      "changeStr": "\u002B1.08%"
+      "price": 14.95,
+      "change": -0.6,
+      "changeStr": "-0.60%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.64,
-      "change": 0.7,
-      "changeStr": "\u002B0.70%"
+      "price": 46.81,
+      "change": -1.74,
+      "changeStr": "-1.74%"
     }
   ],
   "news": [
+    {
+      "title": "It\u00E1lia intensifica cobran\u00E7a de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
+      "date": "Tue, 22 Dec 2026 17:58:54 -0000"
+    },
+    {
+      "title": "Casas Bahia apresenta plano de recupera\u00E7\u00E3o judicial para renegociar R$ 17,3 bilh\u00F5es em d\u00EDvidas",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
+      "date": "Tue, 22 Dec 2026 13:06:57 -0000"
+    },
+    {
+      "title": "D\u00F3lar sobe a R$ 5,67 com adiamento da reforma tribut\u00E1ria e infla\u00E7\u00E3o no radar; Ibovespa cai mais de 1%",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
+      "date": "Tue, 22 Dec 2026 12:00:00 -0000"
+    },
     {
       "title": "Por que Brasil entrou na mira dos EUA por importa\u00E7\u00E3o de chips de IA da Nvidia",
       "source": "G1 Economia",
@@ -97,24 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml",
       "date": "Tue, 22 Dec 2026 06:00:01 -0000"
-    },
-    {
-      "title": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
-      "date": "Tue, 22 Dec 2026 06:00:00 -0000"
-    },
-    {
-      "title": "INSS inicia pagamento de benef\u00EDcios de dezembro; veja calend\u00E1rio",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/inss-inicia-pagamento-de-beneficios-de-dezembro-veja-calendario.ghtml",
-      "date": "Tue, 22 Dec 2026 03:00:00 -0000"
-    },
-    {
-      "title": "Presidente do Senado chama restri\u00E7\u00E3o da UE \u00E0 carne brasileira de \u0027injustific\u00E1vel\u0027 e defende rea\u00E7\u00E3o",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml",
-      "date": "Mon, 21 Dec 2026 23:47:33 -0000"
     }
   ]
 }
