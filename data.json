@@ -2,119 +2,119 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165944.88,
-      "change": -0.86,
-      "changeStr": "-0.86%"
+      "price": 165543.72,
+      "change": -0.24,
+      "changeStr": "-0.24%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.8,
-      "change": -1.85,
-      "changeStr": "-1.85%"
+      "price": 40.67,
+      "change": -0.32,
+      "changeStr": "-0.32%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.94,
-      "change": -1.45,
-      "changeStr": "-1.45%"
+      "price": 54.96,
+      "change": 0.04,
+      "changeStr": "\u002B0.04%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.86,
-      "change": -0.79,
-      "changeStr": "-0.79%"
+      "price": 38.81,
+      "change": -0.13,
+      "changeStr": "-0.13%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.06,
-      "change": -0.99,
-      "changeStr": "-0.99%"
+      "price": 13.99,
+      "change": -0.5,
+      "changeStr": "-0.50%"
     },
     {
       "symbol": "BBAS3",
       "price": 14.5,
-      "change": -2.88,
-      "changeStr": "-2.88%"
+      "change": 0,
+      "changeStr": "\u002B0.00%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.68,
-      "change": -1.7,
-      "changeStr": "-1.70%"
+      "price": 8.61,
+      "change": -0.81,
+      "changeStr": "-0.81%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.89,
-      "change": -1,
-      "changeStr": "-1.00%"
+      "price": 14.9,
+      "change": 0.07,
+      "changeStr": "\u002B0.07%"
     },
     {
       "symbol": "WEGE3",
-      "price": 46.93,
-      "change": -1.49,
-      "changeStr": "-1.49%"
+      "price": 46.51,
+      "change": -0.89,
+      "changeStr": "-0.89%"
     }
   ],
   "news": [
     {
-      "title": "Chester menor, panetone zero e menos \u00E1lcool: como a ind\u00FAstria se adapta ao Natal na era das canetas emagrecedoras",
+      "title": "Renault Boreal recebe 5 estrelas e Hyundai i20 passa com 4 em teste de seguran\u00E7a do Latin NCAP",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/23/chester-menor-panetone-zero-e-menos-alcool-como-a-industria-se-adapta-ao-natal-na-era-das-canetas-emagrecedoras.ghtml",
-      "date": "Wed, 23 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/renault-boreal-latin-ncap.ghtml",
+      "date": "Wed, 23 Dec 2026 14:03:02 -0000"
     },
     {
-      "title": "OpenAI desativa modelo de IA ap\u00F3s ele criar um mundo virtual para um \u0027casamento\u0027",
+      "title": "Pre\u00E7o dos alimentos: o que ficou mais caro e o que barateou em 2026",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
-      "date": "Wed, 23 Dec 2026 06:00:00 -0000"
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
+      "date": "Wed, 23 Dec 2026 13:48:54 -0000"
     },
     {
-      "title": "\nIA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+      "title": "Trump diz \u0027vamos ver\u0027 sobre lei que restringe chips de IA \u00E0 China",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
-      "date": "Wed, 23 Dec 2026 05:00:00 -0000"
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+      "date": "Wed, 23 Dec 2026 12:11:03 -0000"
     },
     {
-      "title": "REPRISE - A crise do modelo econ\u00F4mico e a intelig\u00EAncia artificial - O Assunto #1872",
+      "title": "IPCA-15: pr\u00E9via da infla\u00E7\u00E3o sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/23/reprise-a-crise-do-modelo-economico-e-a-inteligencia-artificial-o-assunto-1872.ghtml",
-      "date": "Wed, 23 Dec 2026 03:30:00 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
+      "date": "Wed, 23 Dec 2026 12:00:32 -0000"
     },
     {
-      "title": "Trabuco pode anunciar equipe do Minist\u00E9rio da Fazenda na quarta",
+      "title": "D\u00F3lar tem volatilidade, com infla\u00E7\u00E3o e an\u00FAncio da equipe econ\u00F4mica no radar; Ibovespa cai",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/22/trabuco-deve-anunciar-equipe-do-ministerio-da-fazenda-na-quarta.ghtml",
-      "date": "Tue, 22 Dec 2026 22:05:44 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
+      "date": "Wed, 23 Dec 2026 12:00:00 -0000"
     },
     {
-      "title": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
+      "title": "Tesla \u00E9 processada ap\u00F3s morte de m\u00E9dico em acidente com piloto autom\u00E1tico",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
-      "date": "Tue, 22 Dec 2026 21:56:41 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
+      "date": "Wed, 23 Dec 2026 11:50:45 -0000"
     },
     {
-      "title": "F\u00E9lix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil",
+      "title": "\nEm crise, montadoras alem\u00E3s ampliam incentivo para demiss\u00E3o volunt\u00E1ria",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/especial-publicitario/felix-pago/noticia/2026/12/22/felix-usa-app-de-mensagens-para-facilitar-envio-de-dinheiro-dos-eua-para-o-brasil.ghtml",
-      "date": "Tue, 22 Dec 2026 20:57:50 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/em-crise-montadoras-alemas-ampliam-incentivo-para-demissao-voluntaria.ghtml",
+      "date": "Wed, 23 Dec 2026 11:13:47 -0000"
     },
     {
-      "title": "Carro voador da Embraer atinge velocidade de 157 km/h em voo in\u00E9dito no interior de SP",
+      "title": "Brasil supera 3 milh\u00F5es de ve\u00EDculos emplacados pela 1\u00AA vez em 12 anos; diz pesquisa",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/carro-voador-da-embraer-atinge-velocidade-de-157-kmh-em-voo-inedito-no-interior-de-sp.ghtml",
-      "date": "Tue, 22 Dec 2026 19:18:25 -0000"
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/brasil-supera-3-milhoes-de-veiculos-emplacados-pesquisa.ghtml",
+      "date": "Wed, 23 Dec 2026 10:56:46 -0000"
     },
     {
-      "title": "X fora do ar? Rede social tem instabilidade nesta ter\u00E7a-feira\n",
+      "title": "Licen\u00E7a-paternidade aumenta pela 1\u00AA vez em 40 anos, mas Brasil est\u00E1 longe de pa\u00EDses com igualdade entre homens e mulheres",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/x-fora-do-ar-rede-social-tem-instabilidade-nesta-terca-feira.ghtml",
-      "date": "Tue, 22 Dec 2026 19:13:49 -0000"
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.ghtml",
+      "date": "Wed, 23 Dec 2026 10:11:09 -0000"
     },
     {
-      "title": "It\u00E1lia intensifica cobran\u00E7a de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
+      "title": "Por que Canad\u00E1 est\u00E1 pedindo \u00E0 popula\u00E7\u00E3o que guarde dinheiro em esp\u00E9cie? ",
       "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
-      "date": "Tue, 22 Dec 2026 17:58:54 -0000"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
+      "date": "Wed, 23 Dec 2026 07:00:01 -0000"
     }
   ]
 }
