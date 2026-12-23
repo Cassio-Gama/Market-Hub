@@ -2,60 +2,102 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165543.72,
-      "change": -0.24,
-      "changeStr": "-0.24%"
+      "price": 166567.55,
+      "change": 0.38,
+      "changeStr": "\u002B0.38%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.67,
-      "change": -0.32,
-      "changeStr": "-0.32%"
+      "price": 40.92,
+      "change": 0.29,
+      "changeStr": "\u002B0.29%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.96,
-      "change": 0.04,
-      "changeStr": "\u002B0.04%"
+      "price": 55.06,
+      "change": 0.22,
+      "changeStr": "\u002B0.22%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.81,
-      "change": -0.13,
-      "changeStr": "-0.13%"
+      "price": 39.14,
+      "change": 0.72,
+      "changeStr": "\u002B0.72%"
     },
     {
       "symbol": "BBDC4",
-      "price": 13.99,
-      "change": -0.5,
-      "changeStr": "-0.50%"
+      "price": 14.13,
+      "change": 0.5,
+      "changeStr": "\u002B0.50%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.5,
-      "change": 0,
-      "changeStr": "\u002B0.00%"
+      "price": 14.43,
+      "change": -0.48,
+      "changeStr": "-0.48%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.61,
-      "change": -0.81,
-      "changeStr": "-0.81%"
+      "price": 8.93,
+      "change": 2.88,
+      "changeStr": "\u002B2.88%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.9,
-      "change": 0.07,
-      "changeStr": "\u002B0.07%"
+      "price": 14.99,
+      "change": 0.67,
+      "changeStr": "\u002B0.67%"
     },
     {
       "symbol": "WEGE3",
-      "price": 46.51,
-      "change": -0.89,
-      "changeStr": "-0.89%"
+      "price": 47.13,
+      "change": 0.43,
+      "changeStr": "\u002B0.43%"
     }
   ],
   "news": [
+    {
+      "title": "Novas bombas de combust\u00EDvel do Brasil prometem dificultar fraudes",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml",
+      "date": "Wed, 23 Dec 2026 20:00:04 -0000"
+    },
+    {
+      "title": "Projeto de lei quer proibir carros chineses na Argentina",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
+      "date": "Wed, 23 Dec 2026 18:17:19 -0000"
+    },
+    {
+      "title": "Quem \u00E9 Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
+      "date": "Wed, 23 Dec 2026 16:24:39 -0000"
+    },
+    {
+      "title": "Quem \u00E9 Samuel Pess\u00F4a, economista do BTG escolhido para a equipe de Trabuco ",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml",
+      "date": "Wed, 23 Dec 2026 16:18:36 -0000"
+    },
+    {
+      "title": "Quem \u00E9 Felipe Salto, especialista em contas p\u00FAblicas anunciado para a equipe de Trabuco",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml",
+      "date": "Wed, 23 Dec 2026 16:17:33 -0000"
+    },
+    {
+      "title": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de infla\u00E7\u00E3o e ajuste das contas p\u00FAblicas",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
+      "date": "Wed, 23 Dec 2026 16:14:35 -0000"
+    },
+    {
+      "title": "Trabuco anuncia nomes da nova equipe econ\u00F4mica do pr\u00F3ximo mandato de Lula",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
+      "date": "Wed, 23 Dec 2026 16:02:43 -0000"
+    },
     {
       "title": "Renault Boreal recebe 5 estrelas e Hyundai i20 passa com 4 em teste de seguran\u00E7a do Latin NCAP",
       "source": "G1 Economia",
@@ -73,48 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
       "date": "Wed, 23 Dec 2026 12:11:03 -0000"
-    },
-    {
-      "title": "IPCA-15: pr\u00E9via da infla\u00E7\u00E3o sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
-      "date": "Wed, 23 Dec 2026 12:00:32 -0000"
-    },
-    {
-      "title": "D\u00F3lar tem volatilidade, com infla\u00E7\u00E3o e an\u00FAncio da equipe econ\u00F4mica no radar; Ibovespa cai",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
-      "date": "Wed, 23 Dec 2026 12:00:00 -0000"
-    },
-    {
-      "title": "Tesla \u00E9 processada ap\u00F3s morte de m\u00E9dico em acidente com piloto autom\u00E1tico",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
-      "date": "Wed, 23 Dec 2026 11:50:45 -0000"
-    },
-    {
-      "title": "\nEm crise, montadoras alem\u00E3s ampliam incentivo para demiss\u00E3o volunt\u00E1ria",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/23/em-crise-montadoras-alemas-ampliam-incentivo-para-demissao-voluntaria.ghtml",
-      "date": "Wed, 23 Dec 2026 11:13:47 -0000"
-    },
-    {
-      "title": "Brasil supera 3 milh\u00F5es de ve\u00EDculos emplacados pela 1\u00AA vez em 12 anos; diz pesquisa",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/23/brasil-supera-3-milhoes-de-veiculos-emplacados-pesquisa.ghtml",
-      "date": "Wed, 23 Dec 2026 10:56:46 -0000"
-    },
-    {
-      "title": "Licen\u00E7a-paternidade aumenta pela 1\u00AA vez em 40 anos, mas Brasil est\u00E1 longe de pa\u00EDses com igualdade entre homens e mulheres",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.ghtml",
-      "date": "Wed, 23 Dec 2026 10:11:09 -0000"
-    },
-    {
-      "title": "Por que Canad\u00E1 est\u00E1 pedindo \u00E0 popula\u00E7\u00E3o que guarde dinheiro em esp\u00E9cie? ",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
-      "date": "Wed, 23 Dec 2026 07:00:01 -0000"
     }
   ]
 }
