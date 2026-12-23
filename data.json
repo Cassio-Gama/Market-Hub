@@ -2,60 +2,90 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 165462.16,
-      "change": -1.15,
-      "changeStr": "-1.15%"
+      "price": 165944.88,
+      "change": -0.86,
+      "changeStr": "-0.86%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.68,
-      "change": -2.14,
-      "changeStr": "-2.14%"
+      "price": 40.8,
+      "change": -1.85,
+      "changeStr": "-1.85%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.65,
-      "change": -1.97,
-      "changeStr": "-1.97%"
+      "price": 54.94,
+      "change": -1.45,
+      "changeStr": "-1.45%"
     },
     {
       "symbol": "ITUB4",
-      "price": 38.63,
-      "change": -1.38,
-      "changeStr": "-1.38%"
+      "price": 38.86,
+      "change": -0.79,
+      "changeStr": "-0.79%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.02,
-      "change": -1.27,
-      "changeStr": "-1.27%"
+      "price": 14.06,
+      "change": -0.99,
+      "changeStr": "-0.99%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.53,
-      "change": -2.68,
-      "changeStr": "-2.68%"
+      "price": 14.5,
+      "change": -2.88,
+      "changeStr": "-2.88%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.75,
-      "change": -0.91,
-      "changeStr": "-0.91%"
+      "price": 8.68,
+      "change": -1.7,
+      "changeStr": "-1.70%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.95,
-      "change": -0.6,
-      "changeStr": "-0.60%"
+      "price": 14.89,
+      "change": -1,
+      "changeStr": "-1.00%"
     },
     {
       "symbol": "WEGE3",
-      "price": 46.81,
-      "change": -1.74,
-      "changeStr": "-1.74%"
+      "price": 46.93,
+      "change": -1.49,
+      "changeStr": "-1.49%"
     }
   ],
   "news": [
+    {
+      "title": "Trabuco pode anunciar equipe do Minist\u00E9rio da Fazenda na quarta",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/22/trabuco-deve-anunciar-equipe-do-ministerio-da-fazenda-na-quarta.ghtml",
+      "date": "Tue, 22 Dec 2026 22:05:44 -0000"
+    },
+    {
+      "title": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
+      "date": "Tue, 22 Dec 2026 21:56:41 -0000"
+    },
+    {
+      "title": "F\u00E9lix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/especial-publicitario/felix-pago/noticia/2026/12/22/felix-usa-app-de-mensagens-para-facilitar-envio-de-dinheiro-dos-eua-para-o-brasil.ghtml",
+      "date": "Tue, 22 Dec 2026 20:57:50 -0000"
+    },
+    {
+      "title": "Carro voador da Embraer atinge velocidade de 157 km/h em voo in\u00E9dito no interior de SP",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/22/carro-voador-da-embraer-atinge-velocidade-de-157-kmh-em-voo-inedito-no-interior-de-sp.ghtml",
+      "date": "Tue, 22 Dec 2026 19:18:25 -0000"
+    },
+    {
+      "title": "X fora do ar? Rede social tem instabilidade nesta ter\u00E7a-feira\n",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/x-fora-do-ar-rede-social-tem-instabilidade-nesta-terca-feira.ghtml",
+      "date": "Tue, 22 Dec 2026 19:13:49 -0000"
+    },
     {
       "title": "It\u00E1lia intensifica cobran\u00E7a de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
       "source": "G1 Economia",
@@ -69,7 +99,7 @@
       "date": "Tue, 22 Dec 2026 13:06:57 -0000"
     },
     {
-      "title": "D\u00F3lar sobe a R$ 5,67 com adiamento da reforma tribut\u00E1ria e infla\u00E7\u00E3o no radar; Ibovespa cai mais de 1%",
+      "title": "D\u00F3lar fecha em leve queda, a R$ 5,655, com reforma tribut\u00E1ria no radar; Ibovespa recua 0,98%",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
       "date": "Tue, 22 Dec 2026 12:00:00 -0000"
@@ -85,36 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/carros/noticia/2026/12/22/cnh-do-brasil.ghtml",
       "date": "Tue, 22 Dec 2026 09:00:01 -0000"
-    },
-    {
-      "title": "Bancos ter\u00E3o hor\u00E1rios reduzidos no Natal e no Ano Novo; veja como ficam boletos e transfer\u00EAncias",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
-      "date": "Tue, 22 Dec 2026 08:00:01 -0000"
-    },
-    {
-      "title": "IPVA, IPTU e material escolar: veja como preparar o bolso para as despesas de janeiro",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/veja-como-preparar-o-bolso-para-as-despesas-de-janeiro.ghtml",
-      "date": "Tue, 22 Dec 2026 08:00:00 -0000"
-    },
-    {
-      "title": "Do brut ao moscatel: como escolher o espumante para as festas de fim de ano",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/22/como-escolher-o-espumante-para-as-festas-de-fim-de-ano.ghtml",
-      "date": "Tue, 22 Dec 2026 07:00:00 -0000"
-    },
-    {
-      "title": "Mais da metade dos profissionais qualificados quer mudar de emprego em 2027, diz pesquisa",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/mais-da-metade-dos-profissionais-qualificados-quer-mudar-de-emprego-em-2027-diz-pesquisa.ghtml",
-      "date": "Tue, 22 Dec 2026 07:00:00 -0000"
-    },
-    {
-      "title": "Escalado para trabalhar no Natal ou R\u00E9veillon? Veja quais s\u00E3o seus direitos",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml",
-      "date": "Tue, 22 Dec 2026 06:00:01 -0000"
     }
   ]
 }
