@@ -2,45 +2,45 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 166567.55,
-      "change": 0.38,
-      "changeStr": "\u002B0.38%"
+      "price": 166987.44,
+      "change": 0.63,
+      "changeStr": "\u002B0.63%"
     },
     {
       "symbol": "PETR4",
-      "price": 40.92,
+      "price": 41.04,
+      "change": 0.59,
+      "changeStr": "\u002B0.59%"
+    },
+    {
+      "symbol": "VALE3",
+      "price": 55.1,
       "change": 0.29,
       "changeStr": "\u002B0.29%"
     },
     {
-      "symbol": "VALE3",
-      "price": 55.06,
-      "change": 0.22,
-      "changeStr": "\u002B0.22%"
-    },
-    {
       "symbol": "ITUB4",
-      "price": 39.14,
-      "change": 0.72,
-      "changeStr": "\u002B0.72%"
+      "price": 39.23,
+      "change": 0.95,
+      "changeStr": "\u002B0.95%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.13,
-      "change": 0.5,
-      "changeStr": "\u002B0.50%"
+      "price": 14.22,
+      "change": 1.14,
+      "changeStr": "\u002B1.14%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.43,
-      "change": -0.48,
-      "changeStr": "-0.48%"
+      "price": 14.44,
+      "change": -0.41,
+      "changeStr": "-0.41%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.93,
-      "change": 2.88,
-      "changeStr": "\u002B2.88%"
+      "price": 8.96,
+      "change": 3.23,
+      "changeStr": "\u002B3.23%"
     },
     {
       "symbol": "ABEV3",
@@ -50,12 +50,24 @@
     },
     {
       "symbol": "WEGE3",
-      "price": 47.13,
-      "change": 0.43,
-      "changeStr": "\u002B0.43%"
+      "price": 47.09,
+      "change": 0.34,
+      "changeStr": "\u002B0.34%"
     }
   ],
   "news": [
+    {
+      "title": "EUA e China prorrogam tr\u00E9gua comercial por mais seis meses, at\u00E9 julho de 2027",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
+      "date": "Wed, 23 Dec 2026 23:22:32 -0000"
+    },
+    {
+      "title": "Conta de luz: Aneel mant\u00E9m bandeira tarif\u00E1ria verde em janeiro",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
+      "date": "Wed, 23 Dec 2026 23:21:20 -0000"
+    },
     {
       "title": "Novas bombas de combust\u00EDvel do Brasil prometem dificultar fraudes",
       "source": "G1 Economia",
@@ -103,18 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/carros/noticia/2026/12/23/renault-boreal-latin-ncap.ghtml",
       "date": "Wed, 23 Dec 2026 14:03:02 -0000"
-    },
-    {
-      "title": "Pre\u00E7o dos alimentos: o que ficou mais caro e o que barateou em 2026",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
-      "date": "Wed, 23 Dec 2026 13:48:54 -0000"
-    },
-    {
-      "title": "Trump diz \u0027vamos ver\u0027 sobre lei que restringe chips de IA \u00E0 China",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
-      "date": "Wed, 23 Dec 2026 12:11:03 -0000"
     }
   ]
 }
