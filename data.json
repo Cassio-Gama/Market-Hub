@@ -2,60 +2,96 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 166987.44,
-      "change": 0.63,
-      "changeStr": "\u002B0.63%"
+      "price": 166034.31,
+      "change": -0.57,
+      "changeStr": "-0.57%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.04,
-      "change": 0.59,
-      "changeStr": "\u002B0.59%"
+      "price": 41.17,
+      "change": 0.32,
+      "changeStr": "\u002B0.32%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.1,
-      "change": 0.29,
-      "changeStr": "\u002B0.29%"
+      "price": 54.72,
+      "change": -0.69,
+      "changeStr": "-0.69%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.23,
-      "change": 0.95,
-      "changeStr": "\u002B0.95%"
+      "price": 39.01,
+      "change": -0.56,
+      "changeStr": "-0.56%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.22,
-      "change": 1.14,
-      "changeStr": "\u002B1.14%"
+      "price": 14.18,
+      "change": -0.28,
+      "changeStr": "-0.28%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.44,
-      "change": -0.41,
-      "changeStr": "-0.41%"
+      "price": 14.46,
+      "change": 0.14,
+      "changeStr": "\u002B0.14%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.96,
-      "change": 3.23,
-      "changeStr": "\u002B3.23%"
+      "price": 8.5,
+      "change": -5.13,
+      "changeStr": "-5.13%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.99,
-      "change": 0.67,
-      "changeStr": "\u002B0.67%"
+      "price": 14.96,
+      "change": -0.2,
+      "changeStr": "-0.20%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.09,
-      "change": 0.34,
-      "changeStr": "\u002B0.34%"
+      "price": 47.2,
+      "change": 0.23,
+      "changeStr": "\u002B0.23%"
     }
   ],
   "news": [
+    {
+      "title": "D\u00F3lar oscila e Ibovespa recua em meio \u00E0s tens\u00F5es ap\u00F3s o ataque dos EUA a Cuba",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "date": "Mon, 28 Dec 2026 12:00:24 -0000"
+    },
+    {
+      "title": "Inadimpl\u00EAncia e endividamento batem recorde; uso do cart\u00E3o de cr\u00E9dito rotativo chega a in\u00E9ditos R$ 425 bilh\u00F5es na parcial do ano",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "date": "Mon, 28 Dec 2026 11:55:20 -0000"
+    },
+    {
+      "title": "\u0027Imposto do pecado\u0027: veja quando come\u00E7a a cobran\u00E7a e quais produtos ser\u00E3o taxados",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "date": "Mon, 28 Dec 2026 08:00:00 -0000"
+    },
+    {
+      "title": "Ajustes fiscais robustos ou gastos p\u00FAblicos como solu\u00E7\u00E3o? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
+      "date": "Mon, 28 Dec 2026 08:00:00 -0000"
+    },
+    {
+      "title": "GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2026/12/28/gwm-ora-5-entrega-mais-por-menos-e-acerta-onde-o-ora-03-falhou-veja-o-teste.ghtml",
+      "date": "Mon, 28 Dec 2026 07:00:01 -0000"
+    },
+    {
+      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: \u0027Empresas n\u00E3o est\u00E3o preparadas\u0027",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
+      "date": "Mon, 28 Dec 2026 06:00:00 -0000"
+    },
     {
       "title": "ANPD abre inscri\u00E7\u00F5es para primeiro concurso p\u00FAblico com sal\u00E1rios de R$ 17,7 mil; veja como participar",
       "source": "G1 Economia",
@@ -63,7 +99,7 @@
       "date": "Mon, 28 Dec 2026 03:00:01 -0000"
     },
     {
-      "title": "Trump diz que Fed \u00E9 o \u0022maior\u0022 inimigo dos EUA, \u00E0 frente de China e R\u00FAssia",
+      "title": "Trump diz que Fed \u00E9 o \u0027maior\u0027 inimigo dos EUA, \u00E0 frente de China e R\u00FAssia",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
       "date": "Mon, 28 Dec 2026 00:17:17 -0000"
@@ -79,42 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
       "date": "Sun, 27 Dec 2026 16:55:59 -0000"
-    },
-    {
-      "title": "\n\u0027Me aposentei\u0027: profissionais que abandonaram carreiras para produzir conte\u00FAdo er\u00F3tico",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
-      "date": "Sun, 27 Dec 2026 10:56:52 -0000"
-    },
-    {
-      "title": "Cavalos de competi\u00E7\u00E3o na regi\u00E3o de Itapetininga recebem tratamento de atletas para recupera\u00E7\u00E3o",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
-      "date": "Sun, 27 Dec 2026 10:30:00 -0000"
-    },
-    {
-      "title": "Fam\u00EDlia de Ara\u00E7atuba mant\u00E9m viva a cultura dos rel\u00F3gios cuco",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
-      "date": "Sun, 27 Dec 2026 10:30:00 -0000"
-    },
-    {
-      "title": "Do brinde ao churrasco do dia 1\u00BA: qual espumante servir no Ano-Novo",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
-      "date": "Sun, 27 Dec 2026 09:00:00 -0000"
-    },
-    {
-      "title": "Casal transforma tradi\u00E7\u00E3o de fam\u00EDlia em f\u00E1brica de chocolates e usa casca do cacau para fazer ch\u00E1 no ES",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/casal-transforma-tradicao-de-familia-em-fabrica-de-chocolates-e-aproveita-casca-do-cacau-para-fazer-cha-no-es.ghtml",
-      "date": "Sun, 27 Dec 2026 07:00:01 -0000"
-    },
-    {
-      "title": "Fachin d\u00E1 prazo para Mendon\u00E7a se manifestar sobre pedido da PGR para tir\u00E1-lo do caso Master",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-      "date": "Sat, 26 Dec 2026 14:06:27 -0000"
     }
   ]
 }
