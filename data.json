@@ -2,60 +2,96 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 166996.88,
-      "change": 0.01,
-      "changeStr": "\u002B0.01%"
+      "price": 168126.98,
+      "change": 0.68,
+      "changeStr": "\u002B0.68%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.63,
-      "change": 1.44,
-      "changeStr": "\u002B1.44%"
+      "price": 42.09,
+      "change": 1.1,
+      "changeStr": "\u002B1.10%"
     },
     {
       "symbol": "VALE3",
-      "price": 55.22,
-      "change": 0.22,
-      "changeStr": "\u002B0.22%"
+      "price": 54.81,
+      "change": -0.74,
+      "changeStr": "-0.74%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.34,
-      "change": 0.28,
-      "changeStr": "\u002B0.28%"
+      "price": 39.38,
+      "change": 0.1,
+      "changeStr": "\u002B0.10%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.34,
-      "change": 0.84,
-      "changeStr": "\u002B0.84%"
+      "price": 14.03,
+      "change": -2.16,
+      "changeStr": "-2.16%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.55,
-      "change": 0.76,
-      "changeStr": "\u002B0.76%"
+      "price": 14.85,
+      "change": 2.06,
+      "changeStr": "\u002B2.06%"
     },
     {
       "symbol": "MGLU3",
-      "price": 10.07,
-      "change": 12.39,
-      "changeStr": "\u002B12.39%"
+      "price": 9.03,
+      "change": -10.33,
+      "changeStr": "-10.33%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.03,
-      "change": 0.27,
-      "changeStr": "\u002B0.27%"
+      "price": 15.02,
+      "change": -0.07,
+      "changeStr": "-0.07%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.14,
-      "change": 0.11,
-      "changeStr": "\u002B0.11%"
+      "price": 47.48,
+      "change": 0.72,
+      "changeStr": "\u002B0.72%"
     }
   ],
   "news": [
+    {
+      "title": "A\u00E7\u00F5es do Magazine Luiza despencam mais de 10% ap\u00F3s empresa negar negocia\u00E7\u00F5es com gigante chinesa",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "date": "Tue, 29 Dec 2026 15:09:01 -0000"
+    },
+    {
+      "title": "Banco Central vai exigir autoriza\u00E7\u00E3o pr\u00E9via para oferecer empr\u00E9stimo no PIX",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "date": "Tue, 29 Dec 2026 14:55:53 -0000"
+    },
+    {
+      "title": "Desemprego fica em 5% no trimestre at\u00E9 novembro, menor taxa da s\u00E9rie, e ocupa\u00E7\u00E3o bate recorde",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+      "date": "Tue, 29 Dec 2026 12:00:23 -0000"
+    },
+    {
+      "title": "D\u00F3lar recua e Ibovespa avan\u00E7a de olho no cen\u00E1rio externo e nos dados de desemprego no Brasil",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
+      "date": "Tue, 29 Dec 2026 12:00:00 -0000"
+    },
+    {
+      "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+      "date": "Tue, 29 Dec 2026 11:08:04 -0000"
+    },
+    {
+      "title": "Licen\u00E7a-paternidade de 10 dias come\u00E7a a valer nesta sexta; veja quando chega a 20",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+      "date": "Tue, 29 Dec 2026 08:00:00 -0000"
+    },
     {
       "title": "Multas de tr\u00E2nsito: avisos pelo celular v\u00E3o substituir os enviados pelo correio em 2027; veja o que muda",
       "source": "G1 Economia",
@@ -79,42 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
       "date": "Mon, 28 Dec 2026 12:00:24 -0000"
-    },
-    {
-      "title": "Inadimpl\u00EAncia e endividamento batem recorde; uso do cart\u00E3o de cr\u00E9dito rotativo chega a in\u00E9ditos R$ 425 bilh\u00F5es na parcial do ano",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
-      "date": "Mon, 28 Dec 2026 11:55:20 -0000"
-    },
-    {
-      "title": "\u0027Imposto do pecado\u0027: veja quando come\u00E7a a cobran\u00E7a e quais produtos ser\u00E3o taxados",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-      "date": "Mon, 28 Dec 2026 08:00:00 -0000"
-    },
-    {
-      "title": "Ajustes fiscais robustos ou gastos p\u00FAblicos como solu\u00E7\u00E3o? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
-      "date": "Mon, 28 Dec 2026 08:00:00 -0000"
-    },
-    {
-      "title": "GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/28/gwm-ora-5-entrega-mais-por-menos-e-acerta-onde-o-ora-03-falhou-veja-o-teste.ghtml",
-      "date": "Mon, 28 Dec 2026 07:00:01 -0000"
-    },
-    {
-      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: \u0027Empresas n\u00E3o est\u00E3o preparadas\u0027",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
-      "date": "Mon, 28 Dec 2026 06:00:00 -0000"
-    },
-    {
-      "title": "ANPD abre inscri\u00E7\u00F5es para primeiro concurso p\u00FAblico com sal\u00E1rios de R$ 17,7 mil; veja como participar",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
-      "date": "Mon, 28 Dec 2026 03:00:01 -0000"
     }
   ]
 }
