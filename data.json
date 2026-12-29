@@ -2,62 +2,68 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 166034.31,
-      "change": -0.57,
-      "changeStr": "-0.57%"
+      "price": 166996.88,
+      "change": 0.01,
+      "changeStr": "\u002B0.01%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.17,
-      "change": 0.32,
-      "changeStr": "\u002B0.32%"
+      "price": 41.63,
+      "change": 1.44,
+      "changeStr": "\u002B1.44%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.72,
-      "change": -0.69,
-      "changeStr": "-0.69%"
+      "price": 55.22,
+      "change": 0.22,
+      "changeStr": "\u002B0.22%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.01,
-      "change": -0.56,
-      "changeStr": "-0.56%"
+      "price": 39.34,
+      "change": 0.28,
+      "changeStr": "\u002B0.28%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.18,
-      "change": -0.28,
-      "changeStr": "-0.28%"
+      "price": 14.34,
+      "change": 0.84,
+      "changeStr": "\u002B0.84%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.46,
-      "change": 0.14,
-      "changeStr": "\u002B0.14%"
+      "price": 14.55,
+      "change": 0.76,
+      "changeStr": "\u002B0.76%"
     },
     {
       "symbol": "MGLU3",
-      "price": 8.5,
-      "change": -5.13,
-      "changeStr": "-5.13%"
+      "price": 10.07,
+      "change": 12.39,
+      "changeStr": "\u002B12.39%"
     },
     {
       "symbol": "ABEV3",
-      "price": 14.96,
-      "change": -0.2,
-      "changeStr": "-0.20%"
+      "price": 15.03,
+      "change": 0.27,
+      "changeStr": "\u002B0.27%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.2,
-      "change": 0.23,
-      "changeStr": "\u002B0.23%"
+      "price": 47.14,
+      "change": 0.11,
+      "changeStr": "\u002B0.11%"
     }
   ],
   "news": [
     {
-      "title": "D\u00F3lar oscila e Ibovespa recua em meio \u00E0s tens\u00F5es ap\u00F3s o ataque dos EUA a Cuba",
+      "title": "Filipinas prorrogam proibi\u00E7\u00E3o de importa\u00E7\u00E3o de carne su\u00EDna, mas permitem isen\u00E7\u00F5es limitadas",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
+      "date": "Mon, 28 Dec 2026 19:50:18 -0000"
+    },
+    {
+      "title": "D\u00F3lar fecha em leve alta, a R$ 5,67, em meio \u00E0 tens\u00E3o ap\u00F3s ataque dos EUA a Cuba; Ibovespa avan\u00E7a",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
       "date": "Mon, 28 Dec 2026 12:00:24 -0000"
@@ -109,12 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
       "date": "Sun, 27 Dec 2026 21:56:15 -0000"
-    },
-    {
-      "title": "Presidente do Banco Central de Israel renuncia ap\u00F3s oito anos no cargo",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
-      "date": "Sun, 27 Dec 2026 16:55:59 -0000"
     }
   ]
 }
