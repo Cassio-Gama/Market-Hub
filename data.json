@@ -2,62 +2,92 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 168126.98,
-      "change": 0.68,
-      "changeStr": "\u002B0.68%"
+      "price": 168224.94,
+      "change": 0.74,
+      "changeStr": "\u002B0.74%"
     },
     {
       "symbol": "PETR4",
-      "price": 42.09,
-      "change": 1.1,
-      "changeStr": "\u002B1.10%"
+      "price": 42.11,
+      "change": 1.15,
+      "changeStr": "\u002B1.15%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.81,
-      "change": -0.74,
-      "changeStr": "-0.74%"
+      "price": 54.84,
+      "change": -0.69,
+      "changeStr": "-0.69%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.38,
-      "change": 0.1,
-      "changeStr": "\u002B0.10%"
+      "price": 39.32,
+      "change": -0.05,
+      "changeStr": "-0.05%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.03,
-      "change": -2.16,
-      "changeStr": "-2.16%"
+      "price": 14.02,
+      "change": -2.23,
+      "changeStr": "-2.23%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.85,
-      "change": 2.06,
-      "changeStr": "\u002B2.06%"
+      "price": 14.92,
+      "change": 2.54,
+      "changeStr": "\u002B2.54%"
     },
     {
       "symbol": "MGLU3",
-      "price": 9.03,
-      "change": -10.33,
-      "changeStr": "-10.33%"
+      "price": 8.08,
+      "change": -19.76,
+      "changeStr": "-19.76%"
     },
     {
       "symbol": "ABEV3",
-      "price": 15.02,
-      "change": -0.07,
-      "changeStr": "-0.07%"
+      "price": 15.03,
+      "change": 0,
+      "changeStr": "\u002B0.00%"
     },
     {
       "symbol": "WEGE3",
-      "price": 47.48,
-      "change": 0.72,
-      "changeStr": "\u002B0.72%"
+      "price": 47.29,
+      "change": 0.32,
+      "changeStr": "\u002B0.32%"
     }
   ],
   "news": [
     {
-      "title": "A\u00E7\u00F5es do Magazine Luiza despencam mais de 10% ap\u00F3s empresa negar negocia\u00E7\u00F5es com gigante chinesa",
+      "title": "Governo pede aplica\u00E7\u00E3o de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
+      "date": "Tue, 29 Dec 2026 19:50:28 -0000"
+    },
+    {
+      "title": "Banco do Brasil confirma que recebeu indica\u00E7\u00E3o de Rossano Maranh\u00E3o para presid\u00EAncia do banco",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+      "date": "Tue, 29 Dec 2026 19:12:20 -0000"
+    },
+    {
+      "title": "Morre Carlos Alberto Serpa de Oliveira, fundador da Funda\u00E7\u00E3o Cesgranrio",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/29/morre-carlos-alberto-serpa-de-oliveira-fundador-da-fundacao-cesgranrio.ghtml",
+      "date": "Tue, 29 Dec 2026 18:34:32 -0000"
+    },
+    {
+      "title": "Contas do governo t\u00EAm d\u00E9ficit de R$ 9 bilh\u00F5es em novembro, melhor saldo para o m\u00EAs em dois anos",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "date": "Tue, 29 Dec 2026 17:36:17 -0000"
+    },
+    {
+      "title": "A\u00E7\u00F5es do Banco do Brasil sobem 2,54% com confirma\u00E7\u00E3o de mudan\u00E7a no comando",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "date": "Tue, 29 Dec 2026 16:27:34 -0000"
+    },
+    {
+      "title": "A\u00E7\u00F5es do Magazine Luiza tombam quase 20% ap\u00F3s empresa negar negocia\u00E7\u00F5es com gigante chinesa",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
       "date": "Tue, 29 Dec 2026 15:09:01 -0000"
@@ -75,7 +105,7 @@
       "date": "Tue, 29 Dec 2026 12:00:23 -0000"
     },
     {
-      "title": "D\u00F3lar recua e Ibovespa avan\u00E7a de olho no cen\u00E1rio externo e nos dados de desemprego no Brasil",
+      "title": "D\u00F3lar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudan\u00E7a no BB no radar",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
       "date": "Tue, 29 Dec 2026 12:00:00 -0000"
@@ -85,36 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
       "date": "Tue, 29 Dec 2026 11:08:04 -0000"
-    },
-    {
-      "title": "Licen\u00E7a-paternidade de 10 dias come\u00E7a a valer nesta sexta; veja quando chega a 20",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
-      "date": "Tue, 29 Dec 2026 08:00:00 -0000"
-    },
-    {
-      "title": "Multas de tr\u00E2nsito: avisos pelo celular v\u00E3o substituir os enviados pelo correio em 2027; veja o que muda",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
-      "date": "Tue, 29 Dec 2026 06:00:19 -0000"
-    },
-    {
-      "title": "Mega da Virada 2026: entenda como funciona o bol\u00E3o e saiba como jogar",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/29/mega-da-virada-2026-entenda-como-funciona-o-bolao-e-saiba-como-jogar.ghtml",
-      "date": "Tue, 29 Dec 2026 03:00:00 -0000"
-    },
-    {
-      "title": "Filipinas prorrogam proibi\u00E7\u00E3o de importa\u00E7\u00E3o de carne su\u00EDna, mas permitem isen\u00E7\u00F5es limitadas",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
-      "date": "Mon, 28 Dec 2026 19:50:18 -0000"
-    },
-    {
-      "title": "D\u00F3lar fecha em leve alta, a R$ 5,67, em meio \u00E0 tens\u00E3o ap\u00F3s ataque dos EUA a Cuba; Ibovespa avan\u00E7a",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
-      "date": "Mon, 28 Dec 2026 12:00:24 -0000"
     }
   ]
 }
