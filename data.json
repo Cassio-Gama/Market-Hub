@@ -2,60 +2,90 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 168224.94,
-      "change": 0.74,
-      "changeStr": "\u002B0.74%"
+      "price": 168116.77,
+      "change": -0.06,
+      "changeStr": "-0.06%"
     },
     {
       "symbol": "PETR4",
-      "price": 42.11,
-      "change": 1.15,
-      "changeStr": "\u002B1.15%"
+      "price": 41.64,
+      "change": -1.12,
+      "changeStr": "-1.12%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.84,
-      "change": -0.69,
-      "changeStr": "-0.69%"
+      "price": 54.71,
+      "change": -0.24,
+      "changeStr": "-0.24%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.32,
-      "change": -0.05,
-      "changeStr": "-0.05%"
+      "price": 39.36,
+      "change": 0.1,
+      "changeStr": "\u002B0.10%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.02,
-      "change": -2.23,
-      "changeStr": "-2.23%"
+      "price": 14.04,
+      "change": 0.14,
+      "changeStr": "\u002B0.14%"
     },
     {
       "symbol": "BBAS3",
       "price": 14.92,
-      "change": 2.54,
-      "changeStr": "\u002B2.54%"
-    },
-    {
-      "symbol": "MGLU3",
-      "price": 8.08,
-      "change": -19.76,
-      "changeStr": "-19.76%"
-    },
-    {
-      "symbol": "ABEV3",
-      "price": 15.03,
       "change": 0,
       "changeStr": "\u002B0.00%"
     },
     {
+      "symbol": "MGLU3",
+      "price": 8.22,
+      "change": 1.73,
+      "changeStr": "\u002B1.73%"
+    },
+    {
+      "symbol": "ABEV3",
+      "price": 15.05,
+      "change": 0.13,
+      "changeStr": "\u002B0.13%"
+    },
+    {
       "symbol": "WEGE3",
-      "price": 47.29,
-      "change": 0.32,
-      "changeStr": "\u002B0.32%"
+      "price": 47.28,
+      "change": -0.02,
+      "changeStr": "-0.02%"
     }
   ],
   "news": [
+    {
+      "title": "Anunciado para compor Fazenda, Br\u00E1ulio Borges desiste de cargo; e futuro secret\u00E1rio assina artigo com cr\u00EDtica \u00E0 gest\u00E3o Dilma",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+      "date": "Wed, 30 Dec 2026 15:20:55 -0000"
+    },
+    {
+      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o m\u00EAs desde 2020, diz Minist\u00E9rio do Trabalho",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "date": "Wed, 30 Dec 2026 13:37:23 -0000"
+    },
+    {
+      "title": "Estatais federais acumulam d\u00E9ficit recorde de R$ 11,8 bilh\u00F5es at\u00E9 novembro, mais que o dobro de todo ano passado",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+      "date": "Wed, 30 Dec 2026 12:11:14 -0000"
+    },
+    {
+      "title": "Dia 31 de dezembro \u00E9 feriado? Entenda o que diz a lei",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
+      "date": "Wed, 30 Dec 2026 12:03:26 -0000"
+    },
+    {
+      "title": "D\u00F3lar opera em alta de olho em ata do Fed; Ibovespa avan\u00E7a",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "date": "Wed, 30 Dec 2026 12:00:11 -0000"
+    },
     {
       "title": "Contas p\u00FAblicas t\u00EAm d\u00E9ficit de R$ 12,4 bilh\u00F5es em novembro; d\u00EDvida sobe para 83,6% do PIB, maior n\u00EDvel em quase seis anos",
       "source": "G1 Economia",
@@ -85,36 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
       "date": "Wed, 30 Dec 2026 06:00:00 -0000"
-    },
-    {
-      "title": "Lei antidesmatamento da UE come\u00E7a a valer nesta quarta; veja o que muda para o agro brasileiro",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
-      "date": "Wed, 30 Dec 2026 03:00:01 -0000"
-    },
-    {
-      "title": "Mega da Virada 2026 paga R$ 1 bi: at\u00E9 quando posso jogar?",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
-      "date": "Wed, 30 Dec 2026 03:00:00 -0000"
-    },
-    {
-      "title": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
-      "date": "Wed, 30 Dec 2026 03:00:00 -0000"
-    },
-    {
-      "title": "Pagamento do INSS de janeiro: veja calend\u00E1rio e datas",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/30/pagamento-do-inss-de-janeiro-veja-calendario-e-datas.ghtml",
-      "date": "Wed, 30 Dec 2026 03:00:00 -0000"
-    },
-    {
-      "title": "Governo pede aplica\u00E7\u00E3o de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
-      "date": "Tue, 29 Dec 2026 19:50:28 -0000"
     }
   ]
 }
