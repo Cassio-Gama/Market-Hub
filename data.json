@@ -2,60 +2,72 @@
   "slider": [
     {
       "symbol": "^BVSP",
-      "price": 168116.77,
-      "change": -0.06,
-      "changeStr": "-0.06%"
+      "price": 168104.05,
+      "change": -0.07,
+      "changeStr": "-0.07%"
     },
     {
       "symbol": "PETR4",
-      "price": 41.64,
-      "change": -1.12,
-      "changeStr": "-1.12%"
+      "price": 41.8,
+      "change": -0.74,
+      "changeStr": "-0.74%"
     },
     {
       "symbol": "VALE3",
-      "price": 54.71,
-      "change": -0.24,
-      "changeStr": "-0.24%"
+      "price": 54.06,
+      "change": -1.42,
+      "changeStr": "-1.42%"
     },
     {
       "symbol": "ITUB4",
-      "price": 39.36,
-      "change": 0.1,
-      "changeStr": "\u002B0.10%"
+      "price": 39.47,
+      "change": 0.38,
+      "changeStr": "\u002B0.38%"
     },
     {
       "symbol": "BBDC4",
-      "price": 14.04,
-      "change": 0.14,
-      "changeStr": "\u002B0.14%"
+      "price": 14.01,
+      "change": -0.07,
+      "changeStr": "-0.07%"
     },
     {
       "symbol": "BBAS3",
-      "price": 14.92,
+      "price": 14.82,
+      "change": -0.67,
+      "changeStr": "-0.67%"
+    },
+    {
+      "symbol": "MGLU3",
+      "price": 8.29,
+      "change": 2.6,
+      "changeStr": "\u002B2.60%"
+    },
+    {
+      "symbol": "ABEV3",
+      "price": 15.03,
       "change": 0,
       "changeStr": "\u002B0.00%"
     },
     {
-      "symbol": "MGLU3",
-      "price": 8.22,
-      "change": 1.73,
-      "changeStr": "\u002B1.73%"
-    },
-    {
-      "symbol": "ABEV3",
-      "price": 15.05,
-      "change": 0.13,
-      "changeStr": "\u002B0.13%"
-    },
-    {
       "symbol": "WEGE3",
-      "price": 47.28,
-      "change": -0.02,
-      "changeStr": "-0.02%"
+      "price": 47.27,
+      "change": -0.04,
+      "changeStr": "-0.04%"
     }
   ],
   "news": [
+    {
+      "title": "Grupo P\u00E3o de A\u00E7\u00FAcar fecha acordo com a Uni\u00E3o e reduz d\u00EDvida de R$ 10,3 bilh\u00F5es para R$ 2,47 bilh\u00F5es",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
+      "date": "Thu, 31 Dec 2026 00:24:52 -0000"
+    },
+    {
+      "title": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/30/da-ordenha-ao-queijo-veja-os-cuidados-para-produzir-leite-de-qualidade.ghtml",
+      "date": "Wed, 30 Dec 2026 19:34:22 -0000"
+    },
     {
       "title": "Anunciado para compor Fazenda, Br\u00E1ulio Borges desiste de cargo; e futuro secret\u00E1rio assina artigo com cr\u00EDtica \u00E0 gest\u00E3o Dilma",
       "source": "G1 Economia",
@@ -81,7 +93,7 @@
       "date": "Wed, 30 Dec 2026 12:03:26 -0000"
     },
     {
-      "title": "D\u00F3lar opera em alta de olho em ata do Fed; Ibovespa avan\u00E7a",
+      "title": "D\u00F3lar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa tamb\u00E9m avan\u00E7a acima de 4% no ano",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
       "date": "Wed, 30 Dec 2026 12:00:11 -0000"
@@ -103,18 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
       "date": "Wed, 30 Dec 2026 11:04:06 -0000"
-    },
-    {
-      "title": "LISTA: veja 10 carros de at\u00E9 R$ 150 mil com os maiores porta-malas",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
-      "date": "Wed, 30 Dec 2026 08:00:00 -0000"
-    },
-    {
-      "title": "Aumento no faturamento, perd\u00E3o das d\u00EDvidas e mais: veja tudo o que muda para o MEI em 2027",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
-      "date": "Wed, 30 Dec 2026 06:00:00 -0000"
     }
   ]
 }
