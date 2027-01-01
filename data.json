@@ -57,6 +57,30 @@
   ],
   "news": [
     {
+      "title": "LISTA: veja os 10 carros de at\u00E9 R$ 200 mil com os maiores porta-malas",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/lista-veja-os-10-carros-de-ate-r-200-mil-com-os-maiores-porta-malas.ghtml",
+      "date": "Fri, 01 Jan 2027 08:00:00 -0000"
+    },
+    {
+      "title": "IPVA 2027: calend\u00E1rio j\u00E1 est\u00E1 dispon\u00EDvel em 21 estados; veja datas e quais t\u00EAm desconto",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
+      "date": "Fri, 01 Jan 2027 07:00:01 -0000"
+    },
+    {
+      "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, aut\u00F4nomos e quem quer se aposentar",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+      "date": "Fri, 01 Jan 2027 06:00:00 -0000"
+    },
+    {
+      "title": "China anuncia que tomar\u00E1 medidas contra EUA ap\u00F3s proibi\u00E7\u00E3o de carros chineses at\u00E9 2042",
+      "source": "G1 Economia",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+      "date": "Fri, 01 Jan 2027 04:37:12 -0000"
+    },
+    {
       "title": "Bolsa Fam\u00EDlia 2027: veja as datas de pagamento de janeiro e o calend\u00E1rio completo",
       "source": "G1 Economia",
       "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
@@ -91,30 +115,6 @@
       "source": "G1 Economia",
       "url": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-2026-que-horas-sera-o-sorteio-nesta-sexta-feira.ghtml",
       "date": "Fri, 01 Jan 2027 03:00:00 -0000"
-    },
-    {
-      "title": "Aposentadoria fica mais dif\u00EDcil em 2027? Entenda as novas regras e como calcular o benef\u00EDcio",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/aposentadoria-entenda-como-calcular.ghtml",
-      "date": "Fri, 01 Jan 2027 03:00:00 -0000"
-    },
-    {
-      "title": "Sal\u00E1rio m\u00EDnimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benef\u00EDcios",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml",
-      "date": "Fri, 01 Jan 2027 03:00:00 -0000"
-    },
-    {
-      "title": "Saque-anivers\u00E1rio FGTS janeiro: veja calend\u00E1rio e quem pode sacar",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/economia/noticia/2027/01/01/saque-aniversario-fgts-janeiro-veja-calendario-e-quem-pode-sacar.ghtml",
-      "date": "Fri, 01 Jan 2027 03:00:00 -0000"
-    },
-    {
-      "title": "Mega da Virada 2026: prazo para apostas regulares j\u00E1 acabou; bol\u00F5es v\u00E3o at\u00E9 as 9h de sexta",
-      "source": "G1 Economia",
-      "url": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-regulares-ja-acabou-boloes-vao-ate-as-9h-de-sexta.ghtml",
-      "date": "Fri, 01 Jan 2027 01:00:00 -0000"
     }
   ]
 }
